@@ -263,6 +263,13 @@ async def on_ready():
     print(f"Bot đã sẵn sàng với tên: {bot.user}")
 
 
+@bot.event
+async def on_command_error(ctx: commands.Context, error: commands.CommandError):
+    if isinstance(error, commands.CommandNotFound):
+        return
+    raise error
+
+
 @bot.tree.command(name="choi", description="Bắt đầu trò chơi đố vui")
 async def choi(interaction: discord.Interaction):
     channel_id = interaction.channel_id
