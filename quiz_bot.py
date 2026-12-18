@@ -3,11 +3,13 @@ from discord import app_commands
 from discord.ext import commands
 import asyncio
 import random
+import os
+from aiohttp import web
 
 # Định nghĩa bot với intents cần thiết
 intents = discord.Intents.default()
 intents.message_content = True
-bot = commands.Bot(command_code="!", intents=intents)
+bot = commands.Bot(command_prefix="!", intents=intents)
 
 # Danh sách câu hỏi đố vui mẫu (Bạn có thể thêm nhiều câu hỏi tùy ý ở đây)
 # Format: {"question": "Câu hỏi?", "options": ["A", "B", "C", "D"], "answer": "Đáp án đúng (A/B/C/D)"}
@@ -228,7 +230,21 @@ async def bxh(interaction: discord.Interaction):
         leaderboard_text += f"{medal} {username} — **{score}đ**\n"
 
     embed.description = leaderboard_text
-    await interaction.response.send_message(embed=embed)
+    await interaction.response.send_message(embed=async def _start_web_server():
+    app = web.Application()
+    app.router.add_get("/", lambda req: web.Response(text="OK"))
+    runner = web.AppRunner(app)
+    await runner.setup()
+    port = int(os.environ.get("PORT", 10000))
+    await web.TCPSite(runner, "0.0.0.0", port).start()
 
-# Thay TOKEN_CUA_BAN bằng Token Bot Discord của bạn
-bot.run("TOKEN_CUA_BAN")
+_old_setup_hook = bot.setup_hook
+async def _setup_hook():
+    await _old_setup_hook()
+    await _start_web_server()
+bot.setup_hook = _setup_hook
+
+token = os.getenv("DISCORD_TOKEN")
+if not token:
+    raise RuntimeError("Thiếu biến môi trường DISCORD_TOKEN")
+bot.run(token)
