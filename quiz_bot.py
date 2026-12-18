@@ -3,6 +3,7 @@ import json
 import os
 import random
 import re
+from pathlib import Path
 
 import discord
 from aiohttp import web
@@ -17,6 +18,36 @@ DIEM_TRU = 5     # Điểm trừ khi trả lời sai
 DELAY_NEXT = 3   # Thời gian thông báo (giây) trước khi sang câu mới
 # ============================================
 
+BASE_DIR = Path(__file__).resolve().parent
+
+DEFAULT_QUESTIONS = [
+    {
+        "question": "Thủ đô của Việt Nam là gì?",
+        "options": ["TP. Hồ Chí Minh", "Hà Nội", "Đà Nẵng", "Huế"],
+        "answer": 1,
+    },
+    {
+        "question": "Vua Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long vào năm nào?",
+        "options": ["1009", "1010", "1015", "938"],
+        "answer": 1,
+    },
+    {
+        "question": "Hành tinh nào lớn nhất trong Hệ Mặt Trời?",
+        "options": ["Trái Đất", "Sao Hỏa", "Sao Mộc", "Sao Thổ"],
+        "answer": 2,
+    },
+    {
+        "question": "Trong bảng tuần hoàn hóa học, ký hiệu 'O' là nguyên tố nào?",
+        "options": ["Oxy", "Vàng", "Bạc", "Sắt"],
+        "answer": 0,
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất thế giới?",
+        "options": ["Trung Quốc", "Mỹ", "Canada", "Nga"],
+        "answer": 3,
+    },
+]
+
 
 def get_discord_token() -> str:
     raw = (
@@ -29,8 +60,7 @@ def get_discord_token() -> str:
     if not token or re.fullmatch(r"[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+", token) is None:
         raise RuntimeError(
             "Token Discord không hợp lệ hoặc đang trống! "
-            "Hãy mở Render -> Environment, đặt DISCORD_TOKEN là Bot Token thật "
-            "(Discord Developer Portal -> Bot -> Reset Token), rồi Save Changes và deploy lại."
+            "Hãy đặt DISCORD_TOKEN trong Render -> Environment rồi deploy lại."
         )
     return token
 
@@ -41,14 +71,11 @@ intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-# Lưu trạng thái game đang chạy theo từng kênh {channel_id: bool}
 active_games: dict[int, bool] = {}
-# Lưu lịch sử câu hỏi gần nhất theo kênh để hạn chế lặp liên tục
 recent_questions: dict[int, list[str]] = {}
 webserver_started = False
 
 
-# Server HTTP mini để Render Web Service nhận open port
 async def health(request: web.Request) -> web.Response:
     return web.Response(text="OK")
 
@@ -64,20 +91,58 @@ async def start_webserver() -> None:
     print(f"Webserver đang chạy ở port {port}")
 
 
-# Hàm đọc/ghi file JSON
+def resolve_file_path(filename: str) -> Path:
+    cwd_path = Path.cwd() / filename
+    if cwd_path.exists():
+        return cwd_path
+    return BASE_DIR / filename
+
+
 def load_json(filename: str, default):
-    if not os.path.exists(filename):
+    path = resolve_file_path(filename)
+    if not path.exists():
+        print(f"[WARN] Không tìm thấy file: {path}")
         return default
-    with open(filename, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8-sig") as f:
         try:
             return json.load(f)
-        except json.JSONDecodeError:
+        except json.JSONDecodeError as e:
+            print(f"[ERROR] Lỗi JSON ở {path}: {e}")
             return default
 
 
 def save_json(filename: str, data) -> None:
-    with open(filename, "w", encoding="utf-8") as f:
+    path = resolve_file_path(filename)
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=4)
+
+
+def is_valid_question(item) -> bool:
+    if not isinstance(item, dict):
+        return False
+    q = item.get("question")
+    opts = item.get("options")
+    ans = item.get("answer")
+    return (
+        isinstance(q, str)
+        and q.strip() != ""
+        and isinstance(opts, list)
+        and len(opts) >= 2
+        and isinstance(ans, int)
+        and 0 <= ans < len(opts)
+    )
+
+
+def load_questions() -> tuple[list[dict], bool]:
+    raw_data = load_json(QUESTIONS_FILE, None)
+    if isinstance(raw_data, list):
+        valid = [q for q in raw_data if is_valid_question(q)]
+        if valid:
+            if len(valid) < len(raw_data):
+                print(f"[WARN] Bỏ qua {len(raw_data) - len(valid)} câu hỏi sai cấu trúc trong {QUESTIONS_FILE}")
+            return valid, False
+    print("[WARN] Dùng bộ câu hỏi dự phòng do questions.json thiếu/trống/lỗi JSON.")
+    return DEFAULT_QUESTIONS, True
 
 
 def update_score(guild_id: int, user_id: int, delta: int) -> int:
@@ -89,13 +154,12 @@ def update_score(guild_id: int, user_id: int, delta: int) -> int:
         scores[g_id] = {}
 
     current = scores[g_id].get(u_id, 0)
-    new_score = current + delta  # Cho phép điểm âm
+    new_score = current + delta
     scores[g_id][u_id] = new_score
     save_json(SCORES_FILE, scores)
     return new_score
 
 
-# Giao diện nút bấm A, B, C, D
 class QuizView(discord.ui.View):
     def __init__(self, channel_id: int, question_data: dict):
         super().__init__(timeout=None)
@@ -104,9 +168,9 @@ class QuizView(discord.ui.View):
         self.answered = False
 
         labels = ["A", "B", "C", "D"]
-        for i, option_text in enumerate(question_data["options"]):
+        for i, option_text in enumerate(question_data["options"][:4]):
             btn = discord.ui.Button(
-                label=f"{labels[i]}. {option_text}",
+                label=f"{labels[i]}. {option_text}"[:80],
                 style=discord.ButtonStyle.primary,
                 custom_id=f"quiz_{i}",
             )
@@ -161,27 +225,26 @@ def pick_question(channel_id: int, questions: list[dict]) -> dict:
         pool = questions
 
     chosen = random.choice(pool)
-    history.append(chosen.get("question", ""))
+    history.append(chosen["question"])
     max_history = max(1, len(questions) // 2)
     if len(history) > max_history:
         del history[:-max_history]
     return chosen
 
 
-async def send_next_question(channel: discord.abc.Messageable) -> None:
-    questions = load_json(QUESTIONS_FILE, [])
-    if not questions:
-        active_games[channel.id] = False
-        await channel.send("⚠️ Kho câu hỏi (`questions.json`) đang trống! Hãy thêm câu hỏi.")
-        return
-
+async def send_next_question(channel: discord.abc.Messageable, show_fallback_note: bool = False) -> None:
+    questions, used_fallback = load_questions()
     q = pick_question(channel.id, questions)
+
     embed = discord.Embed(
         title="🎯 CÂU HỎI ĐỐ VUI",
         description=f"**{q['question']}**",
         color=discord.Color.blue(),
     )
-    embed.set_footer(text=f"Đúng +{DIEM_CONG} | Sai -{DIEM_TRU} | Dùng /dung để dừng chơi")
+    footer = f"Đúng +{DIEM_CONG} | Sai -{DIEM_TRU} | Dùng /dung để dừng chơi"
+    if used_fallback or show_fallback_note:
+        footer += " | Đang dùng bộ câu hỏi dự phòng (kiểm tra log JSON)"
+    embed.set_footer(text=footer)
 
     view = QuizView(channel.id, q)
     await channel.send(embed=embed, view=view)
@@ -194,6 +257,8 @@ async def on_ready():
         webserver_started = True
         asyncio.create_task(start_webserver())
 
+    questions, used_fallback = load_questions()
+    print(f"Đã tải {len(questions)} câu hỏi (fallback={used_fallback})")
     await bot.tree.sync()
     print(f"Bot đã sẵn sàng với tên: {bot.user}")
 
