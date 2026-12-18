@@ -1,250 +1,211 @@
 import discord
-from discord import app_commands
 from discord.ext import commands
-import asyncio
+from discord import app_commands
 import random
+import asyncio
+import json
 import os
-from aiohttp import web
 
-# Định nghĩa bot với intents cần thiết
+# ==================== CẤU HÌNH ====================
+# Lấy Token từ biến môi trường (nên dùng khi host trên Render/Railway/Koyeb)
+# Hoặc thay trực tiếp: TOKEN = "TOKEN_CUA_BAN_O_DAY" (nhưng KHÔNG nên push token lên GitHub công khai)
+TOKEN = os.getenv("DISCORD_TOKEN", "DÁN_TOKEN_BOT_CỦA_BẠN_VÀO_ĐÂY")
+
+SCORE_FILE = "scores.json"
+CONG_DIEM = 10   # Trả lời đúng +10 điểm
+TRU_DIEM = 5     # Trả lời sai -5 điểm (có thể bị điểm âm)
+
+# ==================== NGÂN HÀNG CÂU HỎI ====================
+# Bạn có thể tự thêm bao nhiêu câu hỏi tùy thích vào đây
+QUESTIONS = [
+    {
+        "q": "Thủ đô của Việt Nam là gì?",
+        "options": ["TP. Hồ Chí Minh", "Hà Nội", "Đà Nẵng", "Huế"],
+        "answer": 1  # Vị trí đáp án đúng tính từ 0 (0=A, 1=B, 2=C, 3=D)
+    },
+    {
+        "q": "Sông nào dài nhất Việt Nam?",
+        "options": ["Sông Hồng", "Sông Đà", "Sông Mê Kông", "Sông Đồng Nai"],
+        "answer": 2
+    },
+    {
+        "q": "1 + 1 x 0 = ?",
+        "options": ["0", "1", "2", "10"],
+        "answer": 1
+    },
+    {
+        "q": "Quốc gia nào có diện tích lớn nhất thế giới?",
+        "options": ["Mỹ", "Trung Quốc", "Canada", "Nga"],
+        "answer": 3
+    },
+    {
+        "q": "Đỉnh núi nào cao nhất Đông Dương?",
+        "options": ["Fansipan", "Pu Ta Leng", "Bà Đen", "Langbiang"],
+        "answer": 0
+    },
+    {
+        "q": "Màu nào KHÔNG có trong cầu vồng?",
+        "options": ["Chàm", "Hồng", "Vàng", "Tím"],
+        "answer": 1
+    }
+]
+
+# ==================== LƯU & ĐỌC ĐIỂM ====================
+def load_scores():
+    if os.path.exists(SCORE_FILE):
+        with open(SCORE_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+def save_scores(scores):
+    with open(SCORE_FILE, "w", encoding="utf-8") as f:
+        json.dump(scores, f, ensure_ascii=False, indent=4)
+
+scores = load_scores()
+active_games = set()  # Lưu danh sách channel_id đang mở game
+
+# ==================== KHỞI TẠO BOT ====================
 intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-# Danh sách câu hỏi đố vui mẫu (Bạn có thể thêm nhiều câu hỏi tùy ý ở đây)
-# Format: {"question": "Câu hỏi?", "options": ["A", "B", "C", "D"], "answer": "Đáp án đúng (A/B/C/D)"}
-QUIZ_BANK = [
-    {
-        "question": "Con gì đập thì sống, không đập thì chết?",
-        "options": ["Con tim", "Con muỗi", "Con cá", "Con gà"],
-        "answer": "Con tim"
-    },
-    {
-        "question": "Thủ đô của Việt Nam là thành phố nào?",
-        "options": ["TP. Hồ Chí Minh", "Hà Nội", "Đà Nẵng", "Huế"],
-        "answer": "Hà Nội"
-    },
-    {
-        "question": "Trái Đất quay quanh mặt trời mất bao nhiêu ngày?",
-        "options": ["365 ngày", "30 ngày", "366 ngày", "24 ngày"],
-        "answer": "365 ngày"
-    },
-    {
-        "question": "Có bao nhiêu chữ C trong câu sau: 'Cơm, canh, cá, món nào cũng ngon'?",
-        "options": ["3 chữ", "4 chữ", "5 chữ", "2 chữ"],
-        "answer": "3 chữ"
-    },
-    {
-        "question": "Nước nào có diện tích lớn nhất thế giới?",
-        "options": ["Trung Quốc", "Mỹ", "Nga", "Canada"],
-        "answer": "Nga"
-    },
-    {
-        "question": "Cái gì người mua biết, người bán biết, người xài không bao giờ biết?",
-        "options": ["Quan tài", "Quần áo", "Xe máy", "Đồng hồ"],
-        "answer": "Quan tài"
-    },
-    {
-        "question": "Bánh mì kẹp gì nổi tiếng nhất Việt Nam khi ra thế giới?",
-        "options": ["Bánh mì thịt", "Bánh mì pate", "Bánh mì chả", "Bánh mì Việt Nam"],
-        "answer": "Bánh mì Việt Nam"
-    }
-]
-
-# Lưu trữ điểm người chơi: {user_id: score} (cho phép điểm âm)
-scores = {}
-
-# Lưu trữ trạng thái chơi của từng người: {user_id: {active: bool, task: Task}}
-active_sessions = {}
-
-class QuizView(discord.ui.View):
-    def __init__(self, user: discord.User, question_data: dict, timeout=20):
-        super().__init__(timeout=timeout)
-        self.user = user
-        self.question_data = question_data
-        self.answered = False
-        self.chosen_answer = None
-
-        # Tạo nút cho từng đáp án
-        for option in question_data["options"]:
-            button = discord.ui.Button(label=option, style=discord.ButtonStyle.primary, custom_id=option)
-            button.callback = self.button_callback
-            self.add_item(button)
-
-    async def interaction_check(self, interaction: discord.Interaction) -> bool:
-        # Chỉ người bắt đầu câu đố mới được bấm nút
-        if interaction.user.id != self.user.id:
-            await interaction.response.send_message("❌ Đây không phải là lượt chơi của bạn!", ephemeral=True)
-            return False
-        return True
-
-    async def button_callback(self, interaction: discord.Interaction):
-        self.answered = True
-        self.chosen_answer = interaction.custom_id
-        self.stop()
-        await interaction.response.defer()
-
 @bot.event
 async def on_ready():
-    print(f"🤖 Bot {bot.user.name} đã sẵn sàng hoạt động!")
-    try:
-        synced = await bot.tree.sync()
-        print(f"✅ Đã đồng bộ {len(synced)} lệnh Slash thành công!")
-    except Exception as e:
-        print(f"❌ Lỗi đồng bộ lệnh: {e}")
+    await bot.tree.sync()
+    print(f"✅ Bot đã sẵn sàng với tên: {bot.user}")
 
-# Hàm chạy vòng lặp câu đố liên tục cho người chơi
-async def quiz_loop(interaction: discord.Interaction, user_id: int):
-    user = interaction.user
-    channel = interaction.channel
+# ==================== GIAO DIỆN NÚT BẤM TRẢ LỜI ====================
+class QuizView(discord.ui.View):
+    def __init__(self, channel_id, question_data):
+        super().__init__(timeout=None)
+        self.channel_id = channel_id
+        self.question_data = question_data
+        self.answered = False
 
-    while active_sessions.get(user_id, {}).get("active", False):
-        # Chọn ngẫu nhiên câu hỏi
-        q_data = random.choice(QUIZ_BANK)
-        
-        embed = discord.Embed(
-            title="🧠 CÂU HỎI ĐỐ VUI!",
-            description=f"**{q_data['question']}**\n\n*Bạn có 20 giây để trả lời bằng cách nhấn nút dưới đây:*",
-            color=discord.Color.blue()
-        )
-        embed.set_footer(text=f"Người chơi: {user.display_name} | Điểm hiện tại: {scores.get(user_id, 0)}đ")
+        labels = ["A", "B", "C", "D"]
+        for i, option in enumerate(question_data["options"]):
+            btn = discord.ui.Button(
+                label=f"{labels[i]}. {option}",
+                style=discord.ButtonStyle.primary,
+                custom_id=f"ans_{i}"
+            )
+            btn.callback = self.make_callback(i)
+            self.add_item(btn)
 
-        view = QuizView(user, q_data, timeout=20)
-        
-        # Gửi câu hỏi
-        msg = await channel.send(embed=embed, view=view)
+    def make_callback(self, choice_index):
+        async def callback(interaction: discord.Interaction):
+            # Nếu trò chơi đã bị dừng hoặc câu này đã có người trả lời
+            if self.channel_id not in active_games:
+                await interaction.response.send_message("Trò chơi đã kết thúc rồi!", ephemeral=True, delete_after=3)
+                return
+            if self.answered:
+                await interaction.response.send_message("Câu hỏi này đã có người trả lời rồi!", ephemeral=True, delete_after=3)
+                return
 
-        # Đợi người chơi trả lời hoặc hết giờ
-        await view.wait()
+            self.answered = True
+            # Vô hiệu hóa tất cả nút sau khi đã có người trả lời
+            for child in self.children:
+                child.disabled = True
+            await interaction.message.edit(view=self)
 
-        # Kiểm tra xem người chơi đã dừng game trong lúc đang chờ hay chưa
-        if not active_sessions.get(user_id, {}).get("active", False):
-            break
+            user_id = str(interaction.user.id)
+            if user_id not in scores:
+                scores[user_id] = 0
 
-        # Khởi tạo điểm nếu chưa có
-        if user_id not in scores:
-            scores[user_id] = 0
+            correct_index = self.question_data["answer"]
+            correct_text = self.question_data["options"][correct_index]
 
-        # Vô hiệu hóa tất cả các nút sau khi trả lời/hết giờ
-        for item in view.children:
-            item.disabled = True
-
-        if view.answered:
-            if view.chosen_answer == q_data["answer"]:
-                scores[user_id] += 10
-                result_text = f"✅ **Đúng rồi!** 🎉\nBạn được **+10 điểm**.\nĐiểm hiện tại: **{scores[user_id]} điểm**."
-                embed_color = discord.Color.green()
+            if choice_index == correct_index:
+                scores[user_id] += CONG_DIEM
+                save_scores(scores)
+                msg = (
+                    f"🎉 **Chính xác!** {interaction.user.mention} được **+{CONG_DIEM} điểm**.\n"
+                    f"Tổng điểm hiện tại: **{scores[user_id]} điểm**"
+                )
             else:
-                scores[user_id] -= 5
-                result_text = f"❌ **Sai rồi!** 😢\nĐáp án đúng là: **{q_data['answer']}**.\nBạn bị **-5 điểm**.\nĐiểm hiện tại: **{scores[user_id]} điểm**."
-                embed_color = discord.Color.red()
-        else:
-            scores[user_id] -= 5
-            result_text = f"⏰ **Hết giờ rồi!** ⏳\nĐáp án đúng là: **{q_data['answer']}**.\nBạn bị **-5 điểm** vì không trả lời.\nĐiểm hiện tại: **{scores[user_id]} điểm**."
-            embed_color = discord.Color.orange()
+                scores[user_id] -= TRU_DIEM
+                save_scores(scores)
+                msg = (
+                    f"❌ **Sai rồi!** {interaction.user.mention} bị **-{TRU_DIEM} điểm**.\n"
+                    f"Đáp án đúng là: **{correct_text}**\n"
+                    f"Tổng điểm hiện tại: **{scores[user_id]} điểm**"
+                )
 
-        # Cập nhật kết quả vào tin nhắn cũ
-        result_embed = discord.Embed(
-            title="💡 KẾT QUẢ",
-            description=result_text,
-            color=embed_color
-        )
-        await msg.edit(embed=result_embed, view=view)
+            # Thông báo kết quả và tự động xóa sau 4 giây (delete_after=4)
+            await interaction.response.send_message(msg, delete_after=4)
 
-        # Chờ 3 giây thông báo trước khi qua câu tiếp theo
-        await asyncio.sleep(3)
+            # Chờ 4 giây rồi tự động hỏi câu tiếp theo nếu chưa gõ /dung
+            await asyncio.sleep(4)
+            if self.channel_id in active_games:
+                await send_next_question(interaction.channel)
 
-        # Xóa tin nhắn cũ để kênh không bị ngập tin nhắn (tùy chọn)
-        try:
-            await msg.delete()
-        except Exception:
-            pass
+        return callback
 
-        # Chờ thêm 1 giây chuẩn bị câu mới
-        await asyncio.sleep(1)
-
-# LỆNH /choi
-@bot.tree.command(name="choi", description="Bắt đầu chơi đố vui liên tục!")
-async def choi(interaction: discord.Interaction):
-    user_id = interaction.user.id
-    
-    if active_sessions.get(user_id, {}).get("active", False):
-        await interaction.response.send_message("⚠️ Bạn đang trong một lượt chơi rồi! Gõ `/dung` nếu muốn dừng.", ephemeral=True)
+async def send_next_question(channel):
+    if channel.id not in active_games:
         return
-
-    await interaction.response.send_message("🎮 **Bắt đầu trò chơi đố vui!** Câu hỏi đầu tiên sẽ xuất hiện ngay sau đây...", ephemeral=True)
-    
-    # Kích hoạt session và chạy loop bất đồng bộ
-    active_sessions[user_id] = {
-        "active": True,
-        "task": asyncio.create_task(quiz_loop(interaction, user_id))
-    }
-
-# LỆNH /dung
-@bot.tree.command(name="dung", description="Dừng chơi đố vui")
-async def dung(interaction: discord.Interaction):
-    user_id = interaction.user.id
-
-    if not active_sessions.get(user_id, {}).get("active", False):
-        await interaction.response.send_message("⚠️ Bạn hiện tại không tham gia lượt chơi nào cả!", ephemeral=True)
-        return
-
-    # Tắt cờ hoạt động và hủy task loop
-    active_sessions[user_id]["active"] = False
-    task = active_sessions[user_id].get("task")
-    if task:
-        task.cancel()
-    
-    current_score = scores.get(user_id, 0)
-    await interaction.response.send_message(f"⏹️ **Bạn đã dừng chơi!**\nTổng điểm của bạn: **{current_score} điểm**.", ephemeral=False)
-
-# LỆNH /diem
-@bot.tree.command(name="diem", description="Xem điểm số hiện tại của bạn")
-async def diem(interaction: discord.Interaction):
-    user_id = interaction.user.id
-    score = scores.get(user_id, 0)
-    await interaction.response.send_message(f"📊 {interaction.user.mention}, bạn đang có: **{score} điểm**.", ephemeral=False)
-
-# LỆNH /bxh
-@bot.tree.command(name="bxh", description="Xem bảng xếp hạng điểm số cao nhất server")
-async def bxh(interaction: discord.Interaction):
-    if not scores:
-        await interaction.response.send_message("📉 Hiện tại chưa có ai có điểm trên bảng xếp hạng!", ephemeral=False)
-        return
-
-    # Sắp xếp người chơi theo điểm giảm dần
-    sorted_scores = sorted(scores.items(), key=lambda item: item[1], reverse=True)
-    
+    q_data = random.choice(QUESTIONS)
     embed = discord.Embed(
-        title="🏆 BẢNG XẾP HẠNG ĐỐ VUI 🏆",
-        color=discord.Color.gold()
+        title="🧠 CÂU HỎI ĐỐ VUI",
+        description=f"**{q_data['q']}**",
+        color=discord.Color.blue()
+    )
+    embed.set_footer(text=f"Đúng: +{CONG_DIEM}đ | Sai: -{TRU_DIEM}đ | Gõ /dung để kết thúc")
+    view = QuizView(channel.id, q_data)
+    await channel.send(embed=embed, view=view)
+
+# ==================== CÁC LỆNH SLASH COMMAND ====================
+@bot.tree.command(name="choi", description="Bắt đầu trò chơi đố vui")
+async def choi(interaction: discord.Interaction):
+    channel_id = interaction.channel.id
+    if channel_id in active_games:
+        await interaction.response.send_message("⚠️ Trò chơi đang diễn ra ở kênh này rồi!", ephemeral=True)
+        return
+
+    active_games.add(channel_id)
+    await interaction.response.send_message("🎮 **Bắt đầu trò chơi đố vui!** Chuẩn bị trả lời nhé...")
+    await send_next_question(interaction.channel)
+
+@bot.tree.command(name="dung", description="Dừng trò chơi đố vui")
+async def dung(interaction: discord.Interaction):
+    channel_id = interaction.channel.id
+    if channel_id not in active_games:
+        await interaction.response.send_message("Hiện không có trò chơi nào đang chạy ở kênh này.", ephemeral=True)
+        return
+
+    active_games.remove(channel_id)
+    await interaction.response.send_message("🛑 **Đã dừng trò chơi đố vui!** Cảm ơn mọi người đã tham gia.")
+
+@bot.tree.command(name="diem", description="Xem điểm hiện tại của bạn")
+async def diem(interaction: discord.Interaction):
+    user_id = str(interaction.user.id)
+    user_score = scores.get(user_id, 0)
+    await interaction.response.send_message(
+        f"📊 Điểm hiện tại của {interaction.user.mention} là: **{user_score} điểm**",
+        ephemeral=False
     )
 
-    leaderboard_text = ""
-    medals = ["🥇", "🥈", "🥉"]
+@bot.tree.command(name="bxh", description="Xem bảng xếp hạng điểm cao nhất")
+async def bxh(interaction: discord.Interaction):
+    if not scores:
+        await interaction.response.send_message("Chưa có ai ghi điểm cả! Gõ `/choi` để bắt đầu nhé.")
+        return
+
+    # Sắp xếp từ cao xuống thấp, lấy top 10
+    sorted_scores = sorted(scores.items(), key=lambda x: x[1], reverse=True)[:10]
     
-    for rank, (uid, score) in enumerate(sorted_scores[:10], start=1):
-        user = bot.get_user(uid)
-        username = user.display_name if user else f"Người chơi {uid}"
-        medal = medals[rank-1] if rank <= 3 else f"**#{rank}**"
-        leaderboard_text += f"{medal} {username} — **{score}đ**\n"
+    description = ""
+    medals = ["🥇", "🥈", "🥉"]
+    for i, (user_id, score) in enumerate(sorted_scores):
+        prefix = medals[i] if i < 3 else f"**#{i+1}**"
+        description += f"{prefix} <@{user_id}>: **{score} điểm**\n"
 
-    embed.description = leaderboard_text
-    await interaction.response.send_message(embed=async def _start_web_server():
-    app = web.Application()
-    app.router.add_get("/", lambda req: web.Response(text="OK"))
-    runner = web.AppRunner(app)
-    await runner.setup()
-    port = int(os.environ.get("PORT", 10000))
-    await web.TCPSite(runner, "0.0.0.0", port).start()
+    embed = discord.Embed(
+        title="🏆 BẢNG XẾP HẠNG ĐỐ VUI",
+        description=description,
+        color=discord.Color.gold()
+    )
+    await interaction.response.send_message(embed=embed)
 
-_old_setup_hook = bot.setup_hook
-async def _setup_hook():
-    await _old_setup_hook()
-    await _start_web_server()
-bot.setup_hook = _setup_hook
-
-token = os.getenv("DISCORD_TOKEN")
-if not token:
-    raise RuntimeError("Thiếu biến môi trường DISCORD_TOKEN")
-bot.run(token)
+# ==================== CHẠY BOT ====================
+bot.run(TOKEN)
