@@ -8,7 +8,9 @@ import asyncio
 import os
 
 # ================= CẤU HÌNH =================
-TOKEN = "DAN_TOKEN_BOT_CUA_BAN_VAO_DAY"
+TOKEN = os.getenv("DISCORD_TOKEN", "").strip()
+if not TOKEN:
+    raise RuntimeError("Thiếu biến môi trường DISCORD_TOKEN!")
 QUESTIONS_FILE = "questions.json"
 SCORES_FILE = "scores.json"
 DIEM_CONG = 10   # Điểm cộng khi trả lời đúng
