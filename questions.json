@@ -1,0 +1,27 @@
+[
+    {
+        "question": "Thủ đô của Việt Nam là gì?",
+        "options": ["TP. Hồ Chí Minh", "Hà Nội", "Đà Nẵng", "Huế"],
+        "answer": 1
+    },
+    {
+        "question": "Vua Lý Thái Tổ dời đô từ Hoa Lư về Thăng Long vào năm nào?",
+        "options": ["1009", "1010", "1015", "938"],
+        "answer": 1
+    },
+    {
+        "question": "Hành tinh nào lớn nhất trong Hệ Mặt Trời?",
+        "options": ["Trái Đất", "Sao Hỏa", "Sao Mộc", "Sao Thổ"],
+        "answer": 2
+    },
+    {
+        "question": "Trong bảng tuần hoàn hóa học, ký hiệu 'O' là nguyên tố nào?",
+        "options": ["Oxy", "Vàng", "Bạc", "Sắt"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất thế giới?",
+        "options": ["Trung Quốc", "Mỹ", "Canada", "Nga"],
+        "answer": 3
+    }
+]
