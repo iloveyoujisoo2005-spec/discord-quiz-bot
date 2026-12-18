@@ -24,4 +24,283 @@
         "options": ["Trung Quốc", "Mỹ", "Canada", "Nga"],
         "answer": 3
     }
+    [
+    {
+        "question": "Ai là người lãnh đạo cuộc khởi nghĩa Lam Sơn chống quân Minh?",
+        "options": ["Nguyễn Trãi", "Lê Lợi", "Trần Hưng Đạo", "Quang Trung"],
+        "answer": 1
+    },
+    {
+        "question": "Sông nào dài nhất chảy qua lãnh thổ Việt Nam?",
+        "options": ["Sông Hồng", "Sông Đà", "Sông Mê Công", "Sông Đồng Nai"],
+        "answer": 2
+    },
+    {
+        "question": "Nguyên tố hóa học nào có ký hiệu là 'Fe'?",
+        "options": ["Flo", "Sắt", "Kẽm", "Chì"],
+        "answer": 1
+    },
+    {
+        "question": "Tác phẩm 'Nhật ký trong tù' là của tác giả nào?",
+        "options": ["Tố Hữu", "Hồ Chí Minh", "Nam Cao", "Xuân Diệu"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo cường độ dòng điện trong hệ SI là gì?",
+        "options": ["Volt", "Ohm", "Ampere", "Watt"],
+        "answer": 2
+    },
+    {
+        "question": "Tỉnh nào ở Việt Nam có đường bờ biển dài nhất?",
+        "options": ["Quảng Ninh", "Khánh Hòa", "Cà Mau", "Thanh Hóa"],
+        "answer": 2
+    },
+    {
+        "question": "Chiến thắng Bạch Đằng năm 938 gắn liền với vị tướng nào?",
+        "options": ["Ngô Quyền", "Lê Hoàn", "Lý Thường Kiệt", "Trần Quốc Tuấn"],
+        "answer": 0
+    },
+    {
+        "question": "Loại khí nào chiếm tỷ lệ lớn nhất trong khí quyển Trái Đất?",
+        "options": ["Oxy", "Carbon dioxide", "Nitơ", "Argon"],
+        "answer": 2
+    },
+    {
+        "question": "Vịnh Hạ Long thuộc tỉnh/thành nào?",
+        "options": ["Hải Phòng", "Quảng Ninh", "Ninh Bình", "Đà Nẵng"],
+        "answer": 1
+    },
+    {
+        "question": "Châu lục nào có diện tích nhỏ nhất thế giới?",
+        "options": ["Châu Âu", "Châu Úc (Châu Đại Dương)", "Châu Nam Cực", "Châu Mỹ"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là tác giả của 'Truyện Kiều'?",
+        "options": ["Nguyễn Du", "Đoàn Thị Điểm", "Hồ Xuân Hương", "Nguyễn Khuyến"],
+        "answer": 0
+    },
+    {
+        "question": "Nước sôi ở bao nhiêu độ C ở áp suất tiêu chuẩn?",
+        "options": ["90°C", "95°C", "100°C", "110°C"],
+        "answer": 2
+    },
+    {
+        "question": "Kinh đô của nhà nước Âu Lạc đặt tại đâu?",
+        "options": ["Hoa Lư", "Cổ Loa", "Phú Xuân", "Thăng Long"],
+        "answer": 1
+    },
+    {
+        "question": "Động vật có vú nào có khả năng bay thực sự?",
+        "options": ["Sóc bay", "Dơi", "Cú mèo", "Chồn bay"],
+        "answer": 1
+    },
+    {
+        "question": "Nhạc cụ truyền thống nào có một dây?",
+        "options": ["Đàn tranh", "Đàn bầu", "Đàn nguyệt", "Đàn tỳ bà"],
+        "answer": 1
+    },
+    {
+        "question": "Đại dương nào sâu nhất thế giới?",
+        "options": ["Đại Tây Dương", "Ấn Độ Dương", "Thái Bình Dương", "Bắc Băng Dương"],
+        "answer": 2
+    },
+    {
+        "question": "Vitamin nào được cơ thể tổng hợp chủ yếu khi tiếp xúc ánh nắng sáng?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "answer": 2
+    },
+    {
+        "question": "Thành phố nào được mệnh danh là 'Thành phố ngàn hoa' ở Việt Nam?",
+        "options": ["Huế", "Đà Lạt", "Nha Trang", "Sa Pa"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 15 × 4 + 12 bằng bao nhiêu?",
+        "options": ["62", "72", "82", "92"],
+        "answer": 1
+    },
+    {
+        "question": "Ngôn ngữ lập trình nào có biểu tượng con rắn?",
+        "options": ["Java", "C++", "Python", "Ruby"],
+        "answer": 2
+    },
+    {
+        "question": "Bộ phận nào của cây có chức năng quang hợp chính?",
+        "options": ["Rễ", "Thân", "Lá", "Hoa"],
+        "answer": 2
+    },
+    {
+        "question": "Ngày Quốc khánh Việt Nam là ngày nào?",
+        "options": ["30/4", "19/5", "2/9", "10/10"],
+        "answer": 2
+    },
+    {
+        "question": "Hành tinh nào gần Mặt Trời nhất?",
+        "options": ["Sao Kim", "Sao Thủy", "Sao Hỏa", "Trái Đất"],
+        "answer": 1
+    },
+    {
+        "question": "Cầu Tràng Tiền bắc qua dòng sông nào?",
+        "options": ["Sông Hàn", "Sông Hương", "Sông Thu Bồn", "Sông Gianh"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cờ vua, quân nào có thể đi theo hình chữ L?",
+        "options": ["Tượng", "Xe", "Mã", "Tốt"],
+        "answer": 2
+    }
+    [
+    {
+        "question": "Ai là vị vua đầu tiên của triều đại nhà Lý?",
+        "options": ["Lý Nhân Tông", "Lý Thái Tổ", "Lý Thánh Tông", "Lý Anh Tông"],
+        "answer": 1
+    },
+    {
+        "question": "Di tích Cố đô Hoa Lư nằm ở tỉnh nào?",
+        "options": ["Nam Định", "Ninh Bình", "Hà Nam", "Thanh Hóa"],
+        "answer": 1
+    },
+    {
+        "question": "Kim loại nào dẫn điện tốt nhất trong tự nhiên?",
+        "options": ["Vàng", "Đồng", "Bạc", "Nhôm"],
+        "answer": 2
+    },
+    {
+        "question": "Tác phẩm 'Lão Hạc' là của nhà văn nào?",
+        "options": ["Ngô Tất Tố", "Nam Cao", "Vũ Trọng Phụng", "Tô Hoài"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo tần số trong hệ SI là gì?",
+        "options": ["Joule", "Pascal", "Hertz", "Tesla"],
+        "answer": 2
+    },
+    {
+        "question": "Đỉnh núi nào cao nhất Đông Dương?",
+        "options": ["Pu Si Lung", "Fansipan", "Tà Xùa", "Ngọc Linh"],
+        "answer": 1
+    },
+    {
+        "question": "Trận Chi Lăng – Xương Giang diễn ra vào thế kỷ nào?",
+        "options": ["Thế kỷ XIII", "Thế kỷ XIV", "Thế kỷ XV", "Thế kỷ XVIII"],
+        "answer": 2
+    },
+    {
+        "question": "Cơ quan nào của con người sản xuất ra insulin?",
+        "options": ["Gan", "Thận", "Tụy", "Lá lách"],
+        "answer": 2
+    },
+    {
+        "question": "Quần đảo Hoàng Sa và Trường Sa thuộc chủ quyền của quốc gia nào?",
+        "options": ["Việt Nam", "Philippines", "Malaysia", "Indonesia"],
+        "answer": 0
+    },
+    {
+        "question": "Nhạc sĩ nào là tác giả của ca khúc 'Tiến quân ca'?",
+        "options": ["Lưu Hữu Phước", "Văn Cao", "Hoàng Việt", "Trịnh Công Sơn"],
+        "answer": 1
+    },
+    {
+        "question": "Ánh sáng Mặt Trời mất khoảng bao nhiêu phút để truyền tới Trái Đất?",
+        "options": ["Khoảng 2 phút", "Khoảng 8 phút", "Khoảng 30 phút", "Khoảng 60 phút"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 25 × 8 bằng bao nhiêu?",
+        "options": ["150", "180", "200", "220"],
+        "answer": 2
+    },
+    {
+        "question": "Lễ hội nào gắn liền với truyền thuyết Thánh Gióng?",
+        "options": ["Hội Lim", "Hội Gióng", "Hội Đền Hùng", "Hội Yên Tử"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tin học, 1 byte bằng bao nhiêu bit?",
+        "options": ["4 bit", "8 bit", "16 bit", "32 bit"],
+        "answer": 1
+    },
+    {
+        "question": "Loài chim nào không biết bay nhưng bơi lội rất giỏi?",
+        "options": ["Đà điểu", "Chim cánh cụt", "Bồ câu", "Hải âu"],
+        "answer": 1
+    },
+    {
+        "question": "Thành phố nào được mệnh danh là 'Thành phố cảng' ở miền Bắc Việt Nam?",
+        "options": ["Hạ Long", "Hải Phòng", "Nam Định", "Nha Trang"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào làm cho lá cây có màu xanh lục?",
+        "options": ["Caroten", "Diệp lục", "Melanin", "Tanin"],
+        "answer": 1
+    },
+    {
+        "question": "Ngày Nhà giáo Việt Nam là ngày nào?",
+        "options": ["20/10", "20/11", "27/2", "1/6"],
+        "answer": 1
+    },
+    {
+        "question": "Hành tinh nào được gọi là 'Hành tinh Đỏ'?",
+        "options": ["Sao Kim", "Sao Hỏa", "Sao Mộc", "Sao Thủy"],
+        "answer": 1
+    },
+    {
+        "question": "Trong hệ thập phân, số lớn nhất có 2 chữ số là số nào?",
+        "options": ["90", "98", "99", "100"],
+        "answer": 2
+    },
+    {
+        "question": "Bức tranh 'Thiếu nữ bên hoa huệ' là của họa sĩ nào?",
+        "options": ["Bùi Xuân Phái", "Tô Ngọc Vân", "Nguyễn Sáng", "Trần Văn Cẩn"],
+        "answer": 1
+    },
+    {
+        "question": "Khi đun nước ở áp suất thường, hiện tượng nước chuyển từ lỏng sang khí gọi là gì?",
+        "options": ["Ngưng tụ", "Đông đặc", "Bay hơi / Sôi", "Thăng hoa"],
+        "answer": 2
+    },
+    {
+        "question": "Đèo nào nổi tiếng nằm giữa tỉnh Thừa Thiên Huế và TP. Đà Nẵng?",
+        "options": ["Đèo Ngang", "Đèo Hải Vân", "Đèo Cả", "Đèo Pha Đin"],
+        "answer": 1
+    },
+    {
+        "question": "Phím tắt phổ biến để sao chép (Copy) trên Windows là gì?",
+        "options": ["Ctrl + X", "Ctrl + V", "Ctrl + C", "Ctrl + Z"],
+        "answer": 2
+    },
+    {
+        "question": "Loài vật nào được mệnh danh là 'Chúa sơn lâm'?",
+        "options": ["Sư tử", "Hổ", "Báo", "Gấu"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có tháp Eiffel?",
+        "options": ["Ý", "Tây Ban Nha", "Pháp", "Đức"],
+        "answer": 2
+    },
+    {
+        "question": "Trong cơ thể người, xương nào dài và khỏe nhất?",
+        "options": ["Xương cánh tay", "Xương đùi", "Xương chày", "Xương sườn"],
+        "answer": 1
+    },
+    {
+        "question": "Tết Nguyên Đán được tính theo loại lịch nào?",
+        "options": ["Dương lịch", "Âm lịch", "Phật lịch", "Lịch Do Thái"],
+        "answer": 1
+    },
+    {
+        "question": "Vật liệu chính dùng để sản xuất thủy tinh là gì?",
+        "options": ["Đất sét", "Cát thạch anh (silica)", "Đá vôi", "Than chì"],
+        "answer": 1
+    },
+    {
+        "question": "Chữ cái nào đứng ở vị trí thứ 13 trong bảng chữ cái tiếng Anh?",
+        "options": ["L", "M", "N", "O"],
+        "answer": 1
+    }
+]    
+]
 ]
