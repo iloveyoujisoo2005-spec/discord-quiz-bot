@@ -1,6 +1,7 @@
 import discord
 from discord.ext import commands
 from discord import app_commands
+from aiohttp import web
 import json
 import random
 import asyncio
@@ -21,6 +22,21 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 
 # Lưu trạng thái game đang chạy theo từng kênh {channel_id: bool}
 active_games = {}
+webserver_started = False
+
+# Server HTTP mini để Render Web Service nhận open port
+async def health(request):
+    return web.Response(text="OK")
+
+async def start_webserver():
+    app = web.Application()
+    app.router.add_get("/", health)
+    runner = web.AppRunner(app)
+    await runner.setup()
+    port = int(os.environ.get("PORT", 10000))
+    site = web.TCPSite(runner, "0.0.0.0", port)
+    await site.start()
+    print(f"Webserver đang chạy ở port {port}")
 
 # Hàm đọc/ghi file JSON
 def load_json(filename, default):
@@ -40,12 +56,12 @@ def update_score(guild_id, user_id, delta):
     scores = load_json(SCORES_FILE, {})
     g_id = str(guild_id)
     u_id = str(user_id)
-    
+
     if g_id not in scores:
         scores[g_id] = {}
-    
+
     current = scores[g_id].get(u_id, 0)
-    new_score = current + delta # Cho phép điểm âm
+    new_score = current + delta  # Cho phép điểm âm
     scores[g_id][u_id] = new_score
     save_json(SCORES_FILE, scores)
     return new_score
@@ -131,6 +147,11 @@ async def send_next_question(channel):
 
 @bot.event
 async def on_ready():
+    global webserver_started
+    if not webserver_started:
+        webserver_started = True
+        asyncio.create_task(start_webserver())
+
     await bot.tree.sync()
     print(f"Bot đã sẵn sàng với tên: {bot.user}")
 
