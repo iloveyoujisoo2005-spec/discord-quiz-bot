@@ -2,7 +2,6 @@ import asyncio
 import json
 import os
 import random
-import re
 from pathlib import Path
 
 import discord
@@ -57,10 +56,10 @@ def get_discord_token() -> str:
         or ""
     )
     token = raw.strip().strip('"').strip("'")
-    if not token or re.fullmatch(r"[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+", token) is None:
+    if not token or len(token.split(".")) < 3:
         raise RuntimeError(
             "Token Discord không hợp lệ hoặc đang trống! "
-            "Hãy đặt DISCORD_TOKEN trong Render -> Environment rồi deploy lại."
+            "Hãy đặt DISCORD_TOKEN trong Environment rồi deploy lại."
         )
     return token
 
@@ -73,6 +72,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 
 active_games: dict[int, bool] = {}
 recent_questions: dict[int, list[str]] = {}
+file_lock = asyncio.Lock()
 webserver_started = False
 
 
@@ -98,10 +98,9 @@ def resolve_file_path(filename: str) -> Path:
     return BASE_DIR / filename
 
 
-def load_json(filename: str, default):
+def load_json_sync(filename: str, default):
     path = resolve_file_path(filename)
     if not path.exists():
-        print(f"[WARN] Không tìm thấy file: {path}")
         return default
     with open(path, "r", encoding="utf-8-sig") as f:
         try:
@@ -111,7 +110,7 @@ def load_json(filename: str, default):
             return default
 
 
-def save_json(filename: str, data) -> None:
+def save_json_sync(filename: str, data) -> None:
     path = resolve_file_path(filename)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=4)
@@ -134,7 +133,7 @@ def is_valid_question(item) -> bool:
 
 
 def load_questions() -> tuple[list[dict], bool]:
-    raw_data = load_json(QUESTIONS_FILE, None)
+    raw_data = load_json_sync(QUESTIONS_FILE, None)
     if isinstance(raw_data, list):
         valid = [q for q in raw_data if is_valid_question(q)]
         if valid:
@@ -145,63 +144,66 @@ def load_questions() -> tuple[list[dict], bool]:
     return DEFAULT_QUESTIONS, True
 
 
-def update_score(guild_id: int, user_id: int, delta: int) -> int:
-    scores = load_json(SCORES_FILE, {})
-    g_id = str(guild_id)
-    u_id = str(user_id)
+async def update_score(guild_id: int, user_id: int, delta: int) -> int:
+    async with file_lock:
+        scores = load_json_sync(SCORES_FILE, {})
+        g_id = str(guild_id)
+        u_id = str(user_id)
 
-    if g_id not in scores:
-        scores[g_id] = {}
-
-    current = scores[g_id].get(u_id, 0)
-    new_score = current + delta
-    scores[g_id][u_id] = new_score
-    save_json(SCORES_FILE, scores)
-    return new_score
+        scores.setdefault(g_id, {})
+        new_score = scores[g_id].get(u_id, 0) + delta
+        scores[g_id][u_id] = new_score
+        save_json_sync(SCORES_FILE, scores)
+        return new_score
 
 
 class QuizView(discord.ui.View):
-    def __init__(self, channel_id: int, question_data: dict):
-        super().__init__(timeout=None)
+    def __init__(self, channel_id: int, guild_id: int, question_data: dict):
+        super().__init__(timeout=300)
         self.channel_id = channel_id
+        self.guild_id = guild_id
         self.question_data = question_data
         self.answered = False
+        self._lock = asyncio.Lock()
 
         labels = ["A", "B", "C", "D"]
         for i, option_text in enumerate(question_data["options"][:4]):
             btn = discord.ui.Button(
                 label=f"{labels[i]}. {option_text}"[:80],
                 style=discord.ButtonStyle.primary,
-                custom_id=f"quiz_{i}",
             )
             btn.callback = self.make_callback(i)
             self.add_item(btn)
 
     def make_callback(self, choice_index: int):
         async def callback(interaction: discord.Interaction):
-            if self.answered or not active_games.get(self.channel_id, False):
-                await interaction.response.send_message(
-                    "Câu hỏi này đã kết thúc hoặc trò chơi đã dừng!", ephemeral=True
-                )
-                return
+            async with self._lock:
+                if self.answered or not active_games.get(self.channel_id, False):
+                    await interaction.response.send_message(
+                        "Câu hỏi này đã kết thúc hoặc trò chơi đã dừng!", ephemeral=True
+                    )
+                    return
+                self.answered = True
 
-            self.answered = True
             for item in self.children:
                 item.disabled = True
-            await interaction.message.edit(view=self)
+            try:
+                await interaction.message.edit(view=self)
+            except discord.HTTPException:
+                pass
 
             correct_index = self.question_data["answer"]
             correct_text = self.question_data["options"][correct_index]
             user = interaction.user
 
             if choice_index == correct_index:
-                new_score = update_score(interaction.guild_id, user.id, DIEM_CONG)
+                new_score = await update_score(self.guild_id, user.id, DIEM_CONG)
                 msg = (
                     f"✅ {user.mention} trả lời **CHÍNH XÁC**! "
                     f"(+{DIEM_CONG} điểm | Tổng điểm: **{new_score}**)"
                 )
             else:
-                new_score = update_score(interaction.guild_id, user.id, -DIEM_TRU)
+                new_score = await update_score(self.guild_id, user.id, -DIEM_TRU)
                 msg = (
                     f"❌ {user.mention} trả lời **SAI**! "
                     f"Đáp án đúng là: **{correct_text}** "
@@ -210,9 +212,12 @@ class QuizView(discord.ui.View):
 
             await interaction.response.send_message(msg, delete_after=DELAY_NEXT + 1)
 
-            await asyncio.sleep(DELAY_NEXT)
-            if active_games.get(self.channel_id, False):
-                await send_next_question(interaction.channel)
+            async def _next_after_delay():
+                await asyncio.sleep(DELAY_NEXT)
+                if active_games.get(self.channel_id, False) and interaction.channel is not None:
+                    await send_next_question(interaction.channel, self.channel_id, self.guild_id)
+
+            asyncio.create_task(_next_after_delay())
 
         return callback
 
@@ -232,9 +237,14 @@ def pick_question(channel_id: int, questions: list[dict]) -> dict:
     return chosen
 
 
-async def send_next_question(channel: discord.abc.Messageable, show_fallback_note: bool = False) -> None:
+async def send_next_question(
+    channel: discord.abc.Messageable,
+    channel_id: int,
+    guild_id: int,
+    show_fallback_note: bool = False,
+) -> None:
     questions, used_fallback = load_questions()
-    q = pick_question(channel.id, questions)
+    q = pick_question(channel_id, questions)
 
     embed = discord.Embed(
         title="🎯 CÂU HỎI ĐỐ VUI",
@@ -246,7 +256,7 @@ async def send_next_question(channel: discord.abc.Messageable, show_fallback_not
         footer += " | Đang dùng bộ câu hỏi dự phòng (kiểm tra log JSON)"
     embed.set_footer(text=footer)
 
-    view = QuizView(channel.id, q)
+    view = QuizView(channel_id, guild_id, q)
     await channel.send(embed=embed, view=view)
 
 
@@ -272,6 +282,10 @@ async def on_command_error(ctx: commands.Context, error: commands.CommandError):
 
 @bot.tree.command(name="choi", description="Bắt đầu trò chơi đố vui")
 async def choi(interaction: discord.Interaction):
+    if interaction.guild_id is None or interaction.channel is None:
+        await interaction.response.send_message("Lệnh này chỉ dùng trong kênh máy chủ.", ephemeral=True)
+        return
+
     channel_id = interaction.channel_id
     if active_games.get(channel_id, False):
         await interaction.response.send_message(
@@ -281,7 +295,7 @@ async def choi(interaction: discord.Interaction):
 
     active_games[channel_id] = True
     await interaction.response.send_message("🚀 **Bắt đầu trò chơi đố vui!** Chúc các bạn chơi vui vẻ!")
-    await send_next_question(interaction.channel)
+    await send_next_question(interaction.channel, channel_id, interaction.guild_id)
 
 
 @bot.tree.command(name="dung", description="Dừng trò chơi đố vui hiện tại")
@@ -297,9 +311,13 @@ async def dung(interaction: discord.Interaction):
 
 @bot.tree.command(name="diem", description="Xem điểm đố vui của bạn hoặc người khác")
 @app_commands.describe(nguoi_choi="Chọn người muốn xem điểm (để trống nếu xem của bạn)")
-async def diem(interaction: discord.Interaction, nguoi_choi: discord.Member = None):
+async def diem(interaction: discord.Interaction, nguoi_choi: discord.Member | None = None):
+    if interaction.guild_id is None:
+        await interaction.response.send_message("Lệnh này chỉ dùng trong máy chủ.", ephemeral=True)
+        return
+
     target = nguoi_choi or interaction.user
-    scores = load_json(SCORES_FILE, {})
+    scores = load_json_sync(SCORES_FILE, {})
     user_score = scores.get(str(interaction.guild_id), {}).get(str(target.id), 0)
 
     await interaction.response.send_message(f"📊 Điểm hiện tại của {target.mention}: **{user_score}** điểm.")
@@ -307,7 +325,11 @@ async def diem(interaction: discord.Interaction, nguoi_choi: discord.Member = No
 
 @bot.tree.command(name="bxh", description="Xem bảng xếp hạng Top 10 server")
 async def bxh(interaction: discord.Interaction):
-    scores = load_json(SCORES_FILE, {})
+    if interaction.guild_id is None:
+        await interaction.response.send_message("Lệnh này chỉ dùng trong máy chủ.", ephemeral=True)
+        return
+
+    scores = load_json_sync(SCORES_FILE, {})
     guild_scores = scores.get(str(interaction.guild_id), {})
 
     if not guild_scores:
