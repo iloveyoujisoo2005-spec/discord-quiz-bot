@@ -23,7 +23,7 @@
         "question": "Quốc gia nào có diện tích lớn nhất thế giới?",
         "options": ["Trung Quốc", "Mỹ", "Canada", "Nga"],
         "answer": 3
-    }
+    },
     {
         "question": "Ai là người lãnh đạo cuộc khởi nghĩa Lam Sơn chống quân Minh?",
         "options": ["Nguyễn Trãi", "Lê Lợi", "Trần Hưng Đạo", "Quang Trung"],
@@ -148,8 +148,7 @@
         "question": "Trong cờ vua, quân nào có thể đi theo hình chữ L?",
         "options": ["Tượng", "Xe", "Mã", "Tốt"],
         "answer": 2
-    }
-    [
+    },
     {
         "question": "Ai là vị vua đầu tiên của triều đại nhà Lý?",
         "options": ["Lý Nhân Tông", "Lý Thái Tổ", "Lý Thánh Tông", "Lý Anh Tông"],
@@ -300,4 +299,4 @@
         "options": ["L", "M", "N", "O"],
         "answer": 1
     }
-]    
+]
