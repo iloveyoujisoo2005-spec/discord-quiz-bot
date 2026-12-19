@@ -66,14 +66,38 @@ def get_discord_token() -> str:
 
 TOKEN = get_discord_token()
 
-intents = discord.Intents.default()
-intents.message_content = True
-bot = commands.Bot(command_prefix="!", intents=intents)
+
+class QuizBot(commands.Bot):
+    def __init__(self):
+        intents = discord.Intents.default()
+        intents.message_content = True
+        super().__init__(command_prefix="!", intents=intents)
+        self.webserver_started = False
+
+    async def setup_hook(self):
+        guild_id_raw = os.getenv("GUILD_ID", "").strip()
+        try:
+            if guild_id_raw.isdigit():
+                guild = discord.Object(id=int(guild_id_raw))
+                self.tree.copy_global_to(guild=guild)
+                synced = await self.tree.sync(guild=guild)
+                print(f"[SYNC] Đã đồng bộ {len(synced)} lệnh cho guild {guild_id_raw}")
+            else:
+                synced = await self.tree.sync()
+                print(f"[SYNC] Đã đồng bộ {len(synced)} lệnh global")
+        except Exception as e:
+            print(f"[ERROR] Lỗi sync slash command: {e}")
+
+        if not self.webserver_started:
+            self.webserver_started = True
+            asyncio.create_task(start_webserver())
+
+
+bot = QuizBot()
 
 active_games: dict[int, bool] = {}
 recent_questions: dict[int, list[str]] = {}
 file_lock = asyncio.Lock()
-webserver_started = False
 
 
 async def health(request: web.Request) -> web.Response:
@@ -188,7 +212,8 @@ class QuizView(discord.ui.View):
             for item in self.children:
                 item.disabled = True
             try:
-                await interaction.message.edit(view=self)
+                if interaction.message is not None:
+                    await interaction.message.edit(view=self)
             except discord.HTTPException:
                 pass
 
@@ -210,12 +235,15 @@ class QuizView(discord.ui.View):
                     f"(-{DIEM_TRU} điểm | Tổng điểm: **{new_score}**)"
                 )
 
-            await interaction.response.send_message(msg, delete_after=DELAY_NEXT + 1)
+            await interaction.response.send_message(msg)
 
             async def _next_after_delay():
-                await asyncio.sleep(DELAY_NEXT)
-                if active_games.get(self.channel_id, False) and interaction.channel is not None:
-                    await send_next_question(interaction.channel, self.channel_id, self.guild_id)
+                try:
+                    await asyncio.sleep(DELAY_NEXT)
+                    if active_games.get(self.channel_id, False) and interaction.channel is not None:
+                        await send_next_question(interaction.channel, self.channel_id, self.guild_id)
+                except Exception as e:
+                    print(f"[ERROR] Lỗi gửi câu hỏi tiếp theo: {e}")
 
             asyncio.create_task(_next_after_delay())
 
@@ -262,14 +290,8 @@ async def send_next_question(
 
 @bot.event
 async def on_ready():
-    global webserver_started
-    if not webserver_started:
-        webserver_started = True
-        asyncio.create_task(start_webserver())
-
     questions, used_fallback = load_questions()
     print(f"Đã tải {len(questions)} câu hỏi (fallback={used_fallback})")
-    await bot.tree.sync()
     print(f"Bot đã sẵn sàng với tên: {bot.user}")
 
 
