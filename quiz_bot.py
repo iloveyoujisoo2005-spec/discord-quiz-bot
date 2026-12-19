@@ -162,7 +162,9 @@ def load_questions() -> tuple[list[dict], bool]:
         valid = [q for q in raw_data if is_valid_question(q)]
         if valid:
             if len(valid) < len(raw_data):
-                print(f"[WARN] Bỏ qua {len(raw_data) - len(valid)} câu hỏi sai cấu trúc trong {QUESTIONS_FILE}")
+                print(
+                    f"[WARN] Bỏ qua {len(raw_data) - len(valid)} câu hỏi sai cấu trúc trong {QUESTIONS_FILE}"
+                )
             return valid, False
     print("[WARN] Dùng bộ câu hỏi dự phòng do questions.json thiếu/trống/lỗi JSON.")
     return DEFAULT_QUESTIONS, True
@@ -187,6 +189,7 @@ class QuizView(discord.ui.View):
         self.channel_id = channel_id
         self.guild_id = guild_id
         self.question_data = question_data
+        self.message: discord.Message | None = None
         self.answered = False
         self._lock = asyncio.Lock()
 
@@ -198,6 +201,17 @@ class QuizView(discord.ui.View):
             )
             btn.callback = self.make_callback(i)
             self.add_item(btn)
+
+    async def on_timeout(self) -> None:
+        if self.answered:
+            return
+        for item in self.children:
+            item.disabled = True
+        if self.message is not None:
+            try:
+                await self.message.edit(view=self)
+            except discord.HTTPException:
+                pass
 
     def make_callback(self, choice_index: int):
         async def callback(interaction: discord.Interaction):
@@ -212,8 +226,9 @@ class QuizView(discord.ui.View):
             for item in self.children:
                 item.disabled = True
             try:
-                if interaction.message is not None:
-                    await interaction.message.edit(view=self)
+                target_msg = interaction.message or self.message
+                if target_msg is not None:
+                    await target_msg.edit(view=self)
             except discord.HTTPException:
                 pass
 
@@ -237,11 +252,15 @@ class QuizView(discord.ui.View):
 
             await interaction.response.send_message(msg)
 
+            channel = interaction.channel
+            if channel is None and self.message is not None:
+                channel = self.message.channel
+
             async def _next_after_delay():
                 try:
                     await asyncio.sleep(DELAY_NEXT)
-                    if active_games.get(self.channel_id, False) and interaction.channel is not None:
-                        await send_next_question(interaction.channel, self.channel_id, self.guild_id)
+                    if active_games.get(self.channel_id, False) and channel is not None:
+                        await send_next_question(channel, self.channel_id, self.guild_id)
                 except Exception as e:
                     print(f"[ERROR] Lỗi gửi câu hỏi tiếp theo: {e}")
 
@@ -285,7 +304,8 @@ async def send_next_question(
     embed.set_footer(text=footer)
 
     view = QuizView(channel_id, guild_id, q)
-    await channel.send(embed=embed, view=view)
+    msg = await channel.send(embed=embed, view=view)
+    view.message = msg
 
 
 @bot.event
@@ -305,57 +325,87 @@ async def on_command_error(ctx: commands.Context, error: commands.CommandError):
 @bot.tree.command(name="choi", description="Bắt đầu trò chơi đố vui")
 async def choi(interaction: discord.Interaction):
     if interaction.guild_id is None or interaction.channel is None:
-        await interaction.response.send_message("Lệnh này chỉ dùng trong kênh máy chủ.", ephemeral=True)
+        await interaction.response.send_message(
+            "Lệnh này chỉ dùng trong kênh máy chủ.", ephemeral=True
+        )
         return
 
     channel_id = interaction.channel_id
     if active_games.get(channel_id, False):
         await interaction.response.send_message(
-            "Trò chơi đang chạy ở kênh này rồi! Dùng `/dung` nếu muốn kết thúc.", ephemeral=True
+            "Trò chơi đang chạy ở kênh này rồi! Dùng `/dung` nếu muốn kết thúc.",
+            ephemeral=True,
         )
         return
 
     active_games[channel_id] = True
-    await interaction.response.send_message("🚀 **Bắt đầu trò chơi đố vui!** Chúc các bạn chơi vui vẻ!")
-    await send_next_question(interaction.channel, channel_id, interaction.guild_id)
+    await interaction.response.send_message(
+        "🚀 **Bắt đầu trò chơi đố vui!** Chúc các bạn chơi vui vẻ!"
+    )
+    try:
+        await send_next_question(interaction.channel, channel_id, interaction.guild_id)
+    except discord.Forbidden:
+        active_games[channel_id] = False
+        await interaction.followup.send(
+            "❌ Bot thiếu quyền **Send Messages** hoặc **Embed Links** ở kênh này.",
+            ephemeral=True,
+        )
+    except Exception as e:
+        active_games[channel_id] = False
+        print(f"[ERROR] /choi thất bại: {e}")
+        await interaction.followup.send(
+            f"❌ Có lỗi khi gửi câu hỏi: `{e}`", ephemeral=True
+        )
 
 
 @bot.tree.command(name="dung", description="Dừng trò chơi đố vui hiện tại")
 async def dung(interaction: discord.Interaction):
     channel_id = interaction.channel_id
     if not active_games.get(channel_id, False):
-        await interaction.response.send_message("Hiện không có trò chơi nào đang chạy ở kênh này.", ephemeral=True)
+        await interaction.response.send_message(
+            "Hiện không có trò chơi nào đang chạy ở kênh này.", ephemeral=True
+        )
         return
 
     active_games[channel_id] = False
-    await interaction.response.send_message("🛑 **Đã dừng trò chơi đố vui!** Dùng `/bxh` để xem bảng xếp hạng.")
+    await interaction.response.send_message(
+        "🛑 **Đã dừng trò chơi đố vui!** Dùng `/bxh` để xem bảng xếp hạng."
+    )
 
 
 @bot.tree.command(name="diem", description="Xem điểm đố vui của bạn hoặc người khác")
 @app_commands.describe(nguoi_choi="Chọn người muốn xem điểm (để trống nếu xem của bạn)")
 async def diem(interaction: discord.Interaction, nguoi_choi: discord.Member | None = None):
     if interaction.guild_id is None:
-        await interaction.response.send_message("Lệnh này chỉ dùng trong máy chủ.", ephemeral=True)
+        await interaction.response.send_message(
+            "Lệnh này chỉ dùng trong máy chủ.", ephemeral=True
+        )
         return
 
     target = nguoi_choi or interaction.user
     scores = load_json_sync(SCORES_FILE, {})
     user_score = scores.get(str(interaction.guild_id), {}).get(str(target.id), 0)
 
-    await interaction.response.send_message(f"📊 Điểm hiện tại của {target.mention}: **{user_score}** điểm.")
+    await interaction.response.send_message(
+        f"📊 Điểm hiện tại của {target.mention}: **{user_score}** điểm."
+    )
 
 
 @bot.tree.command(name="bxh", description="Xem bảng xếp hạng Top 10 server")
 async def bxh(interaction: discord.Interaction):
     if interaction.guild_id is None:
-        await interaction.response.send_message("Lệnh này chỉ dùng trong máy chủ.", ephemeral=True)
+        await interaction.response.send_message(
+            "Lệnh này chỉ dùng trong máy chủ.", ephemeral=True
+        )
         return
 
     scores = load_json_sync(SCORES_FILE, {})
     guild_scores = scores.get(str(interaction.guild_id), {})
 
     if not guild_scores:
-        await interaction.response.send_message("Chưa có ai có điểm trong bảng xếp hạng!")
+        await interaction.response.send_message(
+            "Chưa có ai có điểm trong bảng xếp hạng!"
+        )
         return
 
     sorted_scores = sorted(guild_scores.items(), key=lambda x: x[1], reverse=True)[:10]
