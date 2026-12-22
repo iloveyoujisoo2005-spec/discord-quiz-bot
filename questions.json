@@ -299,7 +299,7 @@
         "options": ["L", "M", "N", "O"],
         "answer": 1
     },
-        {
+    {
         "question": "Quốc gia nào có dân số đông nhất thế giới hiện nay?",
         "options": ["Trung Quốc", "Ấn Độ", "Mỹ", "Indonesia"],
         "answer": 1
@@ -499,7 +499,7 @@
         "options": ["Thiên hà Tiên Nữ (Andromeda)", "Ngân Hà (Milky Way)", "Thiên hà Tam Giác", "Thiên hà Sombrero"],
         "answer": 1
     },
-        {
+    {
         "question": "Trong bảng tuần hoàn hóa học, ký hiệu 'Ag' là nguyên tố nào?",
         "options": ["Vàng", "Bạc", "Nhôm", "Thủy ngân"],
         "answer": 1
@@ -699,7 +699,7 @@
         "options": ["Biển Đông", "Biển Đỏ", "Biển Đen", "Biển Nhật Bản"],
         "answer": 0
     },
-        {
+    {
         "question": "Trong bảng tuần hoàn hóa học, ký hiệu 'K' là nguyên tố nào?",
         "options": ["Canxi", "Kali", "Kẽm", "Krypton"],
         "answer": 1
@@ -899,7 +899,7 @@
         "options": ["Châu Úc", "Châu Nam Cực", "Châu Mỹ", "Châu Phi"],
         "answer": 1
     },
-        {
+    {
         "question": "Trong bảng tuần hoàn hóa học, ký hiệu 'He' là nguyên tố nào?",
         "options": ["Hydro", "Heli", "Hafni", "Holi"],
         "answer": 1
@@ -998,5 +998,3297 @@
         "question": "Tổ chức Quỹ Nhi đồng Liên Hợp Quốc viết tắt là gì?",
         "options": ["UNESCO", "WHO", "UNICEF", "FAO"],
         "answer": 2
+    },
+        {
+        "question": "Thủ đô của Nhật Bản là thành phố nào?",
+        "options": ["Osaka", "Kyoto", "Tokyo", "Nagoya"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Pháp là gì?",
+        "options": ["Lyon", "Marseille", "Paris", "Nice"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Đức là gì?",
+        "options": ["Munich", "Hamburg", "Frankfurt", "Berlin"],
+        "answer": 3
+    },
+    {
+        "question": "Thủ đô của Ý là gì?",
+        "options": ["Milan", "Venice", "Rome", "Naples"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Tây Ban Nha là gì?",
+        "options": ["Barcelona", "Madrid", "Sevilla", "Valencia"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Anh là gì?",
+        "options": ["Manchester", "Liverpool", "London", "Edinburgh"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Nga là gì?",
+        "options": ["Saint Petersburg", "Moskva", "Kazan", "Sochi"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Trung Quốc là gì?",
+        "options": ["Thượng Hải", "Quảng Châu", "Bắc Kinh", "Thâm Quyến"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Ấn Độ là gì?",
+        "options": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Úc là gì?",
+        "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Canada là gì?",
+        "options": ["Toronto", "Vancouver", "Montreal", "Ottawa"],
+        "answer": 3
+    },
+    {
+        "question": "Thủ đô của Mỹ là gì?",
+        "options": ["New York", "Los Angeles", "Washington, D.C.", "Chicago"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Thái Lan là gì?",
+        "options": ["Chiang Mai", "Phuket", "Bangkok", "Pattaya"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Indonesia là gì?",
+        "options": ["Bali", "Surabaya", "Jakarta", "Bandung"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Malaysia là gì?",
+        "options": ["Penang", "Johor Bahru", "Kuala Lumpur", "Malacca"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Philippines là gì?",
+        "options": ["Cebu", "Davao", "Manila", "Quezon"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Lào là gì?",
+        "options": ["Luang Prabang", "Viêng Chăn", "Pakse", "Savannakhet"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Campuchia là gì?",
+        "options": ["Siem Reap", "Phnôm Pênh", "Sihanoukville", "Battambang"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Myanmar là gì?",
+        "options": ["Yangon", "Mandalay", "Naypyidaw", "Bagan"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Ai Cập là gì?",
+        "options": ["Alexandria", "Cairo", "Giza", "Luxor"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Brazil là gì?",
+        "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Argentina là gì?",
+        "options": ["Córdoba", "Buenos Aires", "Rosario", "Mendoza"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Thụy Sĩ là gì?",
+        "options": ["Zurich", "Geneva", "Bern", "Basel"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Thụy Điển là gì?",
+        "options": ["Gothenburg", "Malmö", "Stockholm", "Uppsala"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Na Uy là gì?",
+        "options": ["Bergen", "Oslo", "Trondheim", "Tromsø"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Phần Lan là gì?",
+        "options": ["Turku", "Tampere", "Helsinki", "Espoo"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Hà Lan là gì?",
+        "options": ["Rotterdam", "The Hague", "Amsterdam", "Utrecht"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Bỉ là gì?",
+        "options": ["Antwerp", "Bruges", "Brussels", "Ghent"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Áo là gì?",
+        "options": ["Salzburg", "Vienna", "Graz", "Innsbruck"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Ba Lan là gì?",
+        "options": ["Kraków", "Gdańsk", "Warsaw", "Wrocław"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Hy Lạp là gì?",
+        "options": ["Thessaloniki", "Athens", "Patras", "Rhodes"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Thổ Nhĩ Kỳ là gì?",
+        "options": ["Istanbul", "Ankara", "Izmir", "Antalya"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Ai-len (Ireland) là gì?",
+        "options": ["Cork", "Galway", "Dublin", "Limerick"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Bồ Đào Nha là gì?",
+        "options": ["Porto", "Lisbon", "Faro", "Coimbra"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của México là gì?",
+        "options": ["Guadalajara", "Monterrey", "Mexico City", "Cancún"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Chile là gì?",
+        "options": ["Valparaíso", "Santiago", "Concepción", "Antofagasta"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Peru là gì?",
+        "options": ["Cusco", "Lima", "Arequipa", "Trujillo"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Nam Phi (thủ đô hành pháp) là gì?",
+        "options": ["Cape Town", "Johannesburg", "Pretoria", "Durban"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Kenya là gì?",
+        "options": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của New Zealand là gì?",
+        "options": ["Auckland", "Christchurch", "Wellington", "Hamilton"],
+        "answer": 2
+    },
+    {
+        "question": "Ký hiệu hóa học 'C' là nguyên tố nào?",
+        "options": ["Canxi", "Carbon", "Clo", "Coban"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'N' là nguyên tố nào?",
+        "options": ["Neon", "Nitơ", "Niken", "Natri"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'S' là nguyên tố nào?",
+        "options": ["Silic", "Lưu huỳnh", "Natri", "Scandi"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'P' là nguyên tố nào?",
+        "options": ["Kali", "Phospho", "Chì", "Platin"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Ca' là nguyên tố nào?",
+        "options": ["Cadmi", "Canxi", "Carbon", "Cesi"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Mg' là nguyên tố nào?",
+        "options": ["Mangan", "Magie", "Thủy ngân", "Molypden"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Al' là nguyên tố nào?",
+        "options": ["Argon", "Nhôm", "Actini", "Asen"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Si' là nguyên tố nào?",
+        "options": ["Bạc", "Silic", "Lưu huỳnh", "Stronti"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Cl' là nguyên tố nào?",
+        "options": ["Carbon", "Clo", "Coban", "Crom"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Zn' là nguyên tố nào?",
+        "options": ["Zirconi", "Kẽm", "Xenon", "Chì"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Pb' là nguyên tố nào?",
+        "options": ["Phospho", "Chì", "Palladi", "Bari"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Hg' là nguyên tố nào?",
+        "options": ["Hydro", "Thủy ngân", "Heli", "Holmi"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Ne' là nguyên tố nào?",
+        "options": ["Nitơ", "Neon", "Neodymi", "Niken"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Ar' là nguyên tố nào?",
+        "options": ["Asen", "Argon", "Bạc", "Actini"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'I' là nguyên tố nào?",
+        "options": ["Indi", "Iod", "Iridi", "Sắt"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'F' là nguyên tố nào?",
+        "options": ["Sắt", "Flo", "Fermi", "Franc"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Ba' là nguyên tố nào?",
+        "options": ["Bạc", "Bari", "Bo", "Bismut"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'Ti' là nguyên tố nào?",
+        "options": ["Thali", "Titan", "Teli", "Thori"],
+        "answer": 1
+    },
+    {
+        "question": "Ký hiệu hóa học 'U' là nguyên tố nào?",
+        "options": ["Urani", "Ununbi", "Iod", "Ytteri"],
+        "answer": 0
+    },
+    {
+        "question": "Ký hiệu hóa học 'Sn' là nguyên tố nào?",
+        "options": ["Lưu huỳnh", "Thiếc", "Stronti", "Scandi"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 7 × 8 bằng bao nhiêu?",
+        "options": ["54", "56", "58", "64"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 9 × 9 bằng bao nhiêu?",
+        "options": ["72", "81", "89", "91"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 13 × 5 bằng bao nhiêu?",
+        "options": ["55", "60", "65", "70"],
+        "answer": 2
+    },
+    {
+        "question": "Phép tính 100 - 37 bằng bao nhiêu?",
+        "options": ["53", "63", "67", "73"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 81 : 9 bằng bao nhiêu?",
+        "options": ["7", "8", "9", "11"],
+        "answer": 2
+    },
+    {
+        "question": "Phép tính 2^3 bằng bao nhiêu?",
+        "options": ["6", "8", "9", "16"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 3^4 bằng bao nhiêu?",
+        "options": ["12", "27", "64", "81"],
+        "answer": 3
+    },
+    {
+        "question": "Căn bậc hai số học của 64 là bao nhiêu?",
+        "options": ["6", "7", "8", "9"],
+        "answer": 2
+    },
+    {
+        "question": "Căn bậc hai số học của 121 là bao nhiêu?",
+        "options": ["10", "11", "12", "13"],
+        "answer": 1
+    },
+    {
+        "question": "Số nào là bội của cả 2 và 3 nhỏ nhất (số nguyên dương)?",
+        "options": ["4", "6", "8", "12"],
+        "answer": 1
+    },
+    {
+        "question": "1 giờ bằng bao nhiêu phút?",
+        "options": ["30 phút", "50 phút", "60 phút", "100 phút"],
+        "answer": 2
+    },
+    {
+        "question": "1 phút bằng bao nhiêu giây?",
+        "options": ["30 giây", "50 giây", "60 giây", "100 giây"],
+        "answer": 2
+    },
+    {
+        "question": "1 km bằng bao nhiêu mét?",
+        "options": ["100 m", "500 m", "1.000 m", "10.000 m"],
+        "answer": 2
+    },
+    {
+        "question": "1 kg bằng bao nhiêu gam?",
+        "options": ["100 g", "500 g", "1.000 g", "10.000 g"],
+        "answer": 2
+    },
+    {
+        "question": "Hình vuông có mấy cạnh bằng nhau?",
+        "options": ["2", "3", "4", "6"],
+        "answer": 2
+    },
+    {
+        "question": "Góc vuông có số đo bằng bao nhiêu độ?",
+        "options": ["45°", "60°", "90°", "180°"],
+        "answer": 2
+    },
+    {
+        "question": "Góc bẹt có số đo bằng bao nhiêu độ?",
+        "options": ["90°", "120°", "180°", "360°"],
+        "answer": 2
+    },
+    {
+        "question": "Chu vi hình vuông cạnh 5 cm là bao nhiêu?",
+        "options": ["10 cm", "20 cm", "25 cm", "30 cm"],
+        "answer": 1
+    },
+    {
+        "question": "Diện tích hình chữ nhật dài 6 cm, rộng 4 cm là bao nhiêu?",
+        "options": ["10 cm²", "20 cm²", "24 cm²", "36 cm²"],
+        "answer": 2
+    },
+    {
+        "question": "Số 0 có phải là số nguyên tố không?",
+        "options": ["Có", "Không", "Tùy hệ", "Chỉ khi âm"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Sun' có nghĩa là gì?",
+        "options": ["Mặt Trăng", "Mặt Trời", "Ngôi sao", "Đám mây"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Book' có nghĩa là gì?",
+        "options": ["Bút", "Sách", "Bàn", "Ghế"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Water' có nghĩa là gì?",
+        "options": ["Lửa", "Đất", "Nước", "Gió"],
+        "answer": 2
+    },
+    {
+        "question": "Trong tiếng Anh, 'Green' là màu gì?",
+        "options": ["Đỏ", "Xanh lá cây", "Vàng", "Tím"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Dog' là con gì?",
+        "options": ["Mèo", "Chó", "Chim", "Cá"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Winter' là mùa nào?",
+        "options": ["Mùa xuân", "Mùa hạ", "Mùa thu", "Mùa đông"],
+        "answer": 3
+    },
+    {
+        "question": "Trong tiếng Anh, 'Monday' là thứ mấy?",
+        "options": ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Apple' là quả gì?",
+        "options": ["Cam", "Chuối", "Táo", "Nho"],
+        "answer": 2
+    },
+    {
+        "question": "Trong tiếng Anh, 'Teacher' có nghĩa là gì?",
+        "options": ["Bác sĩ", "Giáo viên", "Kỹ sư", "Phi công"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Library' là địa điểm nào?",
+        "options": ["Bệnh viện", "Thư viện", "Siêu thị", "Rạp chiếu phim"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tin học, 'RAM' chủ yếu dùng để làm gì?",
+        "options": ["Lưu trữ vĩnh viễn", "Lưu trữ tạm thời khi chạy chương trình", "In tài liệu", "Kết nối Wi-Fi"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tin học, 'USB' là viết tắt của cụm từ nào?",
+        "options": ["Universal Serial Bus", "Unified System Board", "Ultra Speed Backup", "User Storage Bridge"],
+        "answer": 0
+    },
+    {
+        "question": "Phần mở rộng mặc định của tệp ảnh PNG là gì?",
+        "options": [".mp3", ".png", ".docx", ".xlsx"],
+        "answer": 1
+    },
+    {
+        "question": "Phím tắt chọn toàn bộ (Select All) trên Windows là gì?",
+        "options": ["Ctrl + A", "Ctrl + C", "Ctrl + V", "Ctrl + Z"],
+        "answer": 0
+    },
+    {
+        "question": "Phím tắt cắt (Cut) trên Windows là gì?",
+        "options": ["Ctrl + X", "Ctrl + C", "Ctrl + V", "Ctrl + S"],
+        "answer": 0
+    },
+    {
+        "question": "Trong mạng máy tính, 'IP' thường chỉ điều gì?",
+        "options": ["Giao thức âm thanh", "Địa chỉ định danh thiết bị trên mạng", "Cổng sạc", "Tên miền"],
+        "answer": 1
+    },
+    {
+        "question": "Ngôn ngữ nào thường dùng để tạo kiểu dáng cho trang web?",
+        "options": ["CSS", "SQL", "Bash", "Assembly"],
+        "answer": 0
+    },
+    {
+        "question": "Trong Excel, hàm nào dùng để tính tổng?",
+        "options": ["AVERAGE", "SUM", "COUNT", "IF"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Excel, hàm nào dùng để tính trung bình cộng?",
+        "options": ["MAX", "MIN", "AVERAGE", "SUM"],
+        "answer": 2
+    },
+    {
+        "question": "Thiết bị nào dùng để chuyển đổi tín hiệu số sang tương tự/mạng gia đình phổ biến?",
+        "options": ["Modem/Router", "Chuột", "Loa", "Webcam"],
+        "answer": 0
+    },
+    [
+    {
+        "question": "Quốc gia nào có dân số đông nhất Đông Nam Á?",
+        "options": ["Việt Nam", "Thái Lan", "Indonesia", "Philippines"],
+        "answer": 2
+    },
+    {
+        "question": "Đảo nào lớn nhất thế giới (không tính lục địa)?",
+        "options": ["Madagascar", "Borneo", "Greenland", "New Guinea"],
+        "answer": 2
+    },
+    {
+        "question": "Núi lửa Phú Sĩ nằm ở quốc gia nào?",
+        "options": ["Trung Quốc", "Nhật Bản", "Hàn Quốc", "Indonesia"],
+        "answer": 1
+    },
+    {
+        "question": "Dòng sông nào chảy qua thủ đô Paris?",
+        "options": ["Sông Thames", "Sông Seine", "Sông Danube", "Sông Rhine"],
+        "answer": 1
+    },
+    {
+        "question": "Dòng sông nào chảy qua thủ đô London?",
+        "options": ["Sông Seine", "Sông Thames", "Sông Elbe", "Sông Tagus"],
+        "answer": 1
+    },
+    {
+        "question": "Dãy núi nào phân chia ranh giới tự nhiên giữa châu Á và châu Âu (một phần)?",
+        "options": ["Dãy Andes", "Dãy Alps", "Dãy Ural", "Dãy Rockies"],
+        "answer": 2
+    },
+    {
+        "question": "Dãy núi nào dài nhất trên cạn của thế giới?",
+        "options": ["Himalaya", "Andes", "Rockies", "Alps"],
+        "answer": 1
+    },
+    {
+        "question": "Hồ nước sâu nhất thế giới là hồ nào?",
+        "options": ["Hồ Victoria", "Hồ Baikal", "Hồ Superior", "Hồ Tanganyika"],
+        "answer": 1
+    },
+    {
+        "question": "Biển Chết nằm giữa khu vực nào?",
+        "options": ["Trung Đông", "Bắc Âu", "Đông Á", "Nam Mỹ"],
+        "answer": 0
+    },
+    {
+        "question": "Vịnh Cam Ranh thuộc tỉnh nào của Việt Nam?",
+        "options": ["Phú Yên", "Khánh Hòa", "Ninh Thuận", "Bình Thuận"],
+        "answer": 1
+    },
+    {
+        "question": "Cao nguyên nào nổi tiếng với cà phê ở Tây Nguyên Việt Nam?",
+        "options": ["Cao nguyên Mộc Châu", "Cao nguyên Buôn Ma Thuột (Đắk Lắk)", "Cao nguyên Đồng Văn", "Cao nguyên Sìn Hồ"],
+        "answer": 1
+    },
+    {
+        "question": "Vườn quốc gia Cúc Phương nằm ở khu vực nào của Việt Nam?",
+        "options": ["Miền Trung", "Tây Nguyên", "Miền Bắc (Ninh Bình, Hòa Bình, Thanh Hóa)", "Miền Nam"],
+        "answer": 2
+    },
+    {
+        "question": "Cửa khẩu quốc tế Móng Cái thuộc tỉnh nào?",
+        "options": ["Lạng Sơn", "Quảng Ninh", "Cao Bằng", "Hà Giang"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có nhiều múi giờ nhất thế giới (tính cả lãnh thổ hải ngoại)?",
+        "options": ["Nga", "Mỹ", "Pháp", "Anh"],
+        "answer": 2
+    },
+    {
+        "question": "Quốc gia nào nằm ở cả hai bán cầu Đông và Tây, cũng như Bắc và Nam?",
+        "options": ["Kiribati", "Brazil", "Ai Cập", "Tây Ban Nha"],
+        "answer": 0
+    },
+    {
+        "question": "Đường Xích đạo có vĩ độ bằng bao nhiêu?",
+        "options": ["0°", "45°", "90°", "180°"],
+        "answer": 0
+    },
+    {
+        "question": "Tuyến đường sắt xuyên Siberia thuộc quốc gia nào?",
+        "options": ["Canada", "Trung Quốc", "Nga", "Mông Cổ"],
+        "answer": 2
+    },
+    {
+        "question": "Thành phố nào được gọi là 'Thành phố không ngủ' nổi tiếng ở Mỹ?",
+        "options": ["Miami", "New York", "Seattle", "Boston"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào ở Đông Nam Á không có đường bờ biển?",
+        "options": ["Campuchia", "Lào", "Myanmar", "Brunei"],
+        "answer": 1
+    },
+    {
+        "question": "Eo biển nào nối liền Thái Bình Dương và Bắc Băng Dương?",
+        "options": ["Eo biển Dover", "Eo biển Bering", "Eo biển Hormuz", "Eo biển Bosporus"],
+        "answer": 1
+    },
+    {
+        "question": "Vị tướng nào chỉ huy quân dân nhà Trần trong 3 lần kháng chiến chống quân Nguyên – Mông?",
+        "options": ["Lê Lợi", "Trần Quốc Tuấn (Hưng Đạo Vương)", "Lý Thường Kiệt", "Nguyễn Huệ"],
+        "answer": 1
+    },
+    {
+        "question": "Chiến thắng Như Nguyệt (sông Cầu) năm 1077 gắn với danh tướng nào?",
+        "options": ["Ngô Quyền", "Lý Thường Kiệt", "Trần Quang Khải", "Đinh Bộ Lĩnh"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là người dẹp loạn 12 sứ quân, lập ra nhà Đinh?",
+        "options": ["Lê Hoàn", "Đinh Bộ Lĩnh", "Ngô Quyền", "Lý Công Uẩn"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc hiệu của nước ta dưới thời nhà Đinh và Tiền Lê là gì?",
+        "options": ["Văn Lang", "Âu Lạc", "Đại Cồ Việt", "Đại Việt"],
+        "answer": 2
+    },
+    {
+        "question": "Hội nghị Diên Hồng diễn ra dưới triều đại nào?",
+        "options": ["Nhà Lý", "Nhà Trần", "Nhà Hậu Lê", "Nhà Nguyễn"],
+        "answer": 1
+    },
+    {
+        "question": "Chiến thắng Ngọc Hồi – Đống Đa diễn ra vào mùa xuân năm nào?",
+        "options": ["1771", "1785", "1789", "1802"],
+        "answer": 2
+    },
+    {
+        "question": "Cách mạng Tháng Tám ở Việt Nam diễn ra vào năm nào?",
+        "options": ["1930", "1945", "1954", "1975"],
+        "answer": 1
+    },
+    {
+        "question": "Sự kiện 30/4/1975 ở Việt Nam gắn với tên gọi nào?",
+        "options": ["Chiến dịch Điện Biên Phủ", "Chiến dịch Hồ Chí Minh", "Chiến dịch Việt Bắc", "Chiến dịch Tây Nguyên"],
+        "answer": 1
+    },
+    {
+        "question": "Cuộc chiến tranh thế giới thứ hai kết thúc vào năm nào?",
+        "options": ["1939", "1943", "1945", "1950"],
+        "answer": 2
+    },
+    {
+        "question": "Bức tường Berlin sụp đổ vào năm nào?",
+        "options": ["1985", "1989", "1991", "1995"],
+        "answer": 1
+    },
+    {
+        "question": "Nhà bác học nào phát triển thuyết tương đối?",
+        "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Michael Faraday"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là người đặt nền móng cho cơ học cổ điển với 3 định luật chuyển động?",
+        "options": ["Kepler", "Isaac Newton", "Copernicus", "Tesla"],
+        "answer": 1
+    },
+    {
+        "question": "Người đầu tiên dùng kính viễn vọng quan sát các vệ tinh của Sao Mộc là ai?",
+        "options": ["Galileo Galilei", "Johannes Kepler", "Tycho Brahe", "Edmond Halley"],
+        "answer": 0
+    },
+    {
+        "question": "Nhà khoa học nữ nào hai lần đoạt giải Nobel ở hai lĩnh vực khoa học khác nhau?",
+        "options": ["Rosalind Franklin", "Marie Curie", "Ada Lovelace", "Barbara McClintock"],
+        "answer": 1
+    },
+    {
+        "question": "Cuộc cách mạng công nghiệp lần thứ nhất bắt đầu chủ yếu ở quốc gia nào?",
+        "options": ["Đức", "Anh", "Mỹ", "Nhật Bản"],
+        "answer": 1
+    },
+    {
+        "question": "Tác phẩm 'Hịch tướng sĩ' là của ai?",
+        "options": ["Nguyễn Trãi", "Trần Quốc Tuấn", "Lý Thường Kiệt", "Phan Bội Châu"],
+        "answer": 1
+    },
+    {
+        "question": "Tác phẩm 'Dế Mèn' xuất hiện trong truyện dài nào của Tô Hoài?",
+        "options": ["Đất rừng phương Nam", "Dế Mèn phiêu lưu ký", "Tuổi thơ dữ dội", "Mắt biếc"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là tác giả của tiểu thuyết 'Mắt biếc'?",
+        "options": ["Nguyễn Nhật Ánh", "Tô Hoài", "Nam Cao", "Xuân Quỳnh"],
+        "answer": 0
+    },
+    {
+        "question": "Ai là tác giả của tập thơ 'Nhật ký trong tù' đã được nhắc ở phần đầu—còn bài 'Sóng' là của ai?",
+        "options": ["Hồ Xuân Hương", "Xuân Quỳnh", "Đoàn Thị Điểm", "Bà Huyện Thanh Quan"],
+        "answer": 1
+    },
+    {
+        "question": "Nhân vật Thúy Kiều có người em gái tên là gì?",
+        "options": ["Thúy Vân", "Hoạn Thư", "Đạm Tiên", "Từ Hải"],
+        "answer": 0
+    },
+    {
+        "question": "Trong văn học dân gian Việt Nam, Tấm và Cám gắn với câu chuyện nào?",
+        "options": ["Sọ Dừa", "Tấm Cám", "Thạch Sanh", "Sự tích Trầu Cau"],
+        "answer": 1
+    },
+    {
+        "question": "Tác phẩm 'Đất nước' trích từ trường ca 'Mặt đường khát vọng' là của nhà thơ nào?",
+        "options": ["Chế Lan Viên", "Nguyễn Khoa Điềm", "Phạm Tiến Duật", "Huy Cận"],
+        "answer": 1
+    },
+    {
+        "question": "Vở kịch nổi tiếng 'Hồn Trương Ba, da hàng thịt' là của tác giả nào?",
+        "options": ["Lưu Quang Vũ", "Nguyễn Huy Tưởng", "Vũ Bằng", "Bùi Hiển"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Việt, từ 'nhà cửa' thuộc loại từ ghép nào?",
+        "options": ["Từ ghép phân loại", "Từ ghép đẳng lập", "Từ láy", "Từ đơn"],
+        "answer": 1
+    },
+    {
+        "question": "Câu tục ngữ 'Có công mài sắt, có ngày nên kim' khuyên điều gì?",
+        "options": ["Tiết kiệm chi tiêu", "Kiên trì, nhẫn nại", "Đi lại cẩn thận", "Giữ gìn sức khỏe"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cơ thể người, xương nhỏ nhất nằm ở đâu?",
+        "options": ["Ngón út", "Tai giữa", "Mũi", "Cổ tay"],
+        "answer": 1
+    },
+    {
+        "question": "Hệ tuần hoàn có nhiệm vụ chính nào?",
+        "options": ["Tiêu hóa thức ăn", "Vận chuyển máu và chất dinh dưỡng", "Điều khiển phản xạ", "Trao đổi khí qua da"],
+        "answer": 1
+    },
+    {
+        "question": "Bộ phận nào nối miệng với dạ dày?",
+        "options": ["Khí quản", "Thực quản", "Tá tràng", "Đại tràng"],
+        "answer": 1
+    },
+    {
+        "question": "Nhóm máu nào được gọi là 'nhóm máu cho hồng cầu phổ quát' trong cấp cứu (nguyên tắc chung)?",
+        "options": ["A", "B", "AB", "O"],
+        "answer": 3
+    },
+    {
+        "question": "Vitamin nào có vai trò quan trọng trong việc đông máu?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "answer": 3
+    },
+    {
+        "question": "Bệnh thiếu máu do thiếu sắt thường liên quan đến thành phần nào?",
+        "options": ["Hemoglobin", "Insulin", "Melatonin", "Adrenaline"],
+        "answer": 0
+    },
+    {
+        "question": "Cơ quan nào đóng vai trò chính trong trao đổi khí oxy và CO2 ở người?",
+        "options": ["Tim", "Phổi", "Gan", "Thận"],
+        "answer": 1
+    },
+    {
+        "question": "Tuyến nội tiết nào nằm ở vùng cổ có dạng hình cánh bướm?",
+        "options": ["Tuyến yên", "Tuyến giáp", "Tuyến thượng thận", "Tuyến ức"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị cấu tạo và chức năng cơ bản của sinh vật sống là gì?",
+        "options": ["Mô", "Cơ quan", "Tế bào", "Hệ cơ quan"],
+        "answer": 2
+    },
+    {
+        "question": "ADN lưu trữ thông tin di truyền chủ yếu dưới dạng cấu trúc nào?",
+        "options": ["Mạch đơn thẳng", "Chuỗi xoắn kép", "Vòng tròn đơn", "Sợi tinh bột"],
+        "answer": 1
+    },
+    {
+        "question": "Quá trình phân bào tạo ra giao tử (tinh trùng, trứng) ở sinh vật nhân thực gọi là gì?",
+        "options": ["Nguyên phân", "Giảm phân", "Trực phân", "Thụ tinh"],
+        "answer": 1
+    },
+    {
+        "question": "Bào quan nào được gọi là 'nhà máy năng lượng' của tế bào?",
+        "options": ["Ribosome", "Ti thể", "Lưới nội chất", "Bộ máy Golgi"],
+        "answer": 1
+    },
+    {
+        "question": "Loài vật nào thuộc lớp côn trùng?",
+        "options": ["Nhện", "Bọ cạp", "Ong mật", "Tôm càng"],
+        "answer": 2
+    },
+    {
+        "question": "Thực vật hạt kín khác thực vật hạt trần ở đặc điểm nào?",
+        "options": ["Không có rễ", "Có hoa và hạt nằm trong quả", "Sống hoàn toàn dưới nước", "Không có mạch dẫn"],
+        "answer": 1
+    },
+    {
+        "question": "Hiện tượng cá heo dùng âm thanh để định vị con mồi gọi là gì?",
+        "options": ["Cộng hưởng từ", "Định vị bằng tiếng vang (echolocation)", "Quang điện", "Khúc xạ âm"],
+        "answer": 1
+    },
+    {
+        "question": "Trong vật lý, hiện tượng ánh sáng đổi hướng khi đi qua mặt phân cách hai môi trường gọi là gì?",
+        "options": ["Phản xạ", "Khúc xạ", "Nhiễu xạ", "Tán sắc"],
+        "answer": 1
+    },
+    {
+        "question": "Âm thanh KHÔNG thể truyền qua môi trường nào sau đây?",
+        "options": ["Chất rắn", "Chất lỏng", "Chất khí", "Chân không"],
+        "answer": 3
+    },
+    {
+        "question": "Nhiệt độ không tuyệt đối (0 Kelvin) tương đương khoảng bao nhiêu độ C?",
+        "options": ["-100°C", "-173°C", "-273,15°C", "-373°C"],
+        "answer": 2
+    },
+    {
+        "question": "Dụng cụ nào dùng để đo cường độ dòng điện?",
+        "options": ["Vôn kế", "Ampe kế", "Nhiệt kế", "Áp kế"],
+        "answer": 1
+    },
+    {
+        "question": "Dụng cụ nào dùng để đo hiệu điện thế?",
+        "options": ["Ampe kế", "Vôn kế", "Tốc kế", "Lực kế"],
+        "answer": 1
+    },
+    {
+        "question": "Khi đun nóng một thanh kim loại thông thường, chiều dài của nó sẽ ra sao?",
+        "options": ["Giảm đi", "Tăng lên", "Không đổi", "Biến mất"],
+        "answer": 1
+    },
+    {
+        "question": "Cầu vồng thường xuất hiện khi nào?",
+        "options": ["Có tuyết rơi dày", "Ánh sáng Mặt Trời chiếu qua giọt nước trong không khí", "Đêm trăng tròn", "Nhật thực toàn phần"],
+        "answer": 1
+    },
+    {
+        "question": "Nam châm có mấy cực cơ bản?",
+        "options": ["1 cực", "2 cực", "3 cực", "4 cực"],
+        "answer": 1
+    },
+    {
+        "question": "Trong điện từ học, các cực cùng tên của hai nam châm sẽ thế nào?",
+        "options": ["Hút nhau", "Đẩy nhau", "Trung hòa nhau", "Quay tròn"],
+        "answer": 1
+    },
+    {
+        "question": "Thiết bị nào biến đổi cơ năng thành điện năng?",
+        "options": ["Động cơ điện", "Máy phát điện", "Biến áp", "Tụ điện"],
+        "answer": 1
+    },
+    {
+        "question": "Muối ăn phổ biến có công thức hóa học là gì?",
+        "options": ["KCl", "NaCl", "CaCO3", "NaOH"],
+        "answer": 1
+    },
+    {
+        "question": "Khí nào gây ra hiệu ứng nhà kính chính được nhắc đến nhiều nhất khi đốt nhiên liệu hóa thạch?",
+        "options": ["Nitơ", "Carbon dioxide (CO2)", "Heli", "Neon"],
+        "answer": 1
+    },
+    {
+        "question": "Dung dịch có pH nhỏ hơn 7 ở 25°C có tính gì?",
+        "options": ["Bazơ (kiềm)", "Axit", "Trung tính", "Muối"],
+        "answer": 1
+    },
+    {
+        "question": "Dung dịch có pH lớn hơn 7 ở 25°C có tính gì?",
+        "options": ["Axit", "Bazơ (kiềm)", "Trung tính", "Hỗn hợp khí"],
+        "answer": 1
+    },
+    {
+        "question": "Quá trình sắt bị gỉ trong không khí ẩm là phản ứng gì?",
+        "options": ["Đông đặc", "Oxy hóa – ăn mòn kim loại", "Thăng hoa", "Trung hòa"],
+        "answer": 1
+    },
+    {
+        "question": "Thành phần chính của khí tự nhiên (thường dùng đun nấu) là gì?",
+        "options": ["Metan (CH4)", "Ozon (O3)", "Amoniac (NH3)", "Clo (Cl2)"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hóa học, nguyên tử gồm hạt nhân và lớp vỏ gì?",
+        "options": ["Proton", "Electron", "Neutron", "Photon"],
+        "answer": 1
+    },
+    {
+        "question": "Hạt nào trong hạt nhân nguyên tử KHÔNG mang điện?",
+        "options": ["Proton", "Neutron", "Electron", "Positron"],
+        "answer": 1
+    },
+    {
+        "question": "Đá vôi có thành phần chính là hợp chất nào?",
+        "options": ["CaCO3", "Na2CO3", "SiO2", "Fe2O3"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình chưng cất rượu dựa trên sự khác nhau về tính chất nào?",
+        "options": ["Khối lượng riêng", "Nhiệt độ sôi", "Màu sắc", "Độ cứng"],
+        "answer": 1
+    },
+    {
+        "question": "Trong toán học, số nào là ước chung lớn nhất của 12 và 18?",
+        "options": ["3", "6", "9", "12"],
+        "answer": 1
+    },
+    {
+        "question": "Bội chung nhỏ nhất của 4 và 6 là bao nhiêu?",
+        "options": ["10", "12", "18", "24"],
+        "answer": 1
+    },
+    {
+        "question": "Giá trị của 15% của 200 là bao nhiêu?",
+        "options": ["20", "25", "30", "35"],
+        "answer": 2
+    },
+    {
+        "question": "Số La Mã 'IX' tương ứng với số nào?",
+        "options": ["4", "6", "9", "11"],
+        "answer": 2
+    },
+    {
+        "question": "Số La Mã 'XL' tương ứng với số nào?",
+        "options": ["40", "60", "90", "110"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hệ nhị phân, số 5 được viết là gì?",
+        "options": ["101", "110", "111", "100"],
+        "answer": 0
+    },
+    {
+        "question": "Tổng các số nguyên từ 1 đến 10 là bao nhiêu?",
+        "options": ["45", "50", "55", "60"],
+        "answer": 2
+    },
+    {
+        "question": "Hình tròn có bán kính 7 cm thì đường kính bằng bao nhiêu?",
+        "options": ["3,5 cm", "14 cm", "21 cm", "49 cm"],
+        "answer": 1
+    },
+    {
+        "question": "Tam giác đều có bao nhiêu góc bằng nhau?",
+        "options": ["1", "2", "3", "4"],
+        "answer": 2
+    },
+    {
+        "question": "Một khối lập phương có bao nhiêu mặt?",
+        "options": ["4", "6", "8", "12"],
+        "answer": 1
+    },
+    {
+        "question": "Một khối lập phương có bao nhiêu cạnh?",
+        "options": ["6", "8", "10", "12"],
+        "answer": 3
+    },
+    {
+        "question": "Phép tính 3/4 + 1/4 bằng bao nhiêu?",
+        "options": ["1/2", "1", "4/8", "2"],
+        "answer": 1
+    },
+    {
+        "question": "Nếu một chiếc áo giảm giá 20% từ 100.000đ thì giá mới là bao nhiêu?",
+        "options": ["70.000đ", "80.000đ", "85.000đ", "90.000đ"],
+        "answer": 1
+    },
+    {
+        "question": "Trong xác suất, tung một đồng xu cân đối thì xác suất ra mặt ngửa là bao nhiêu?",
+        "options": ["0,25", "0,5", "0,75", "1"],
+        "answer": 1
+    },
+    {
+        "question": "Giai thừa của 4 (4!) bằng bao nhiêu?",
+        "options": ["8", "12", "24", "48"],
+        "answer": 2
+    },
+    {
+        "question": "Trong lập trình Python, từ khóa nào dùng để định nghĩa hàm?",
+        "options": ["function", "def", "fn", "func"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Python, kiểu dữ liệu nào lưu danh sách có thứ tự và có thể thay đổi?",
+        "options": ["tuple", "list", "set", "int"],
+        "answer": 1
+    },
+    {
+        "question": "Giao thức nào dùng để truyền tải trang web có mã hóa bảo mật?",
+        "options": ["FTP", "HTTP", "HTTPS", "SMTP"],
+        "answer": 2
+    },
+    {
+        "question": "Trong SQL, câu lệnh nào dùng để lấy dữ liệu từ bảng?",
+        "options": ["INSERT", "SELECT", "DELETE", "DROP"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Git, lệnh nào dùng để tải bản cập nhật từ kho từ xa về nhánh hiện tại?",
+        "options": ["git init", "git pull", "git clone", "git reset"],
+        "answer": 1
+    },
+    {
+        "question": "Định dạng nào thường dùng để trao đổi dữ liệu dạng cấu trúc nhẹ trên web?",
+        "options": ["JSON", "BMP", "WAV", "AVI"],
+        "answer": 0
+    },
+    {
+        "question": "Mã trạng thái HTTP nào báo hiệu yêu cầu thành công (OK)?",
+        "options": ["200", "301", "404", "500"],
+        "answer": 0
+    },
+    {
+        "question": "Mã trạng thái HTTP nào báo hiệu không tìm thấy tài nguyên?",
+        "options": ["200", "401", "403", "404"],
+        "answer": 3
+    },
+    {
+        "question": "Trong Discord, tính năng nào cho phép người dùng tự chọn vai trò qua nút bấm hoặc menu?",
+        "options": ["Reaction/Component Roles", "Audit Log", "Boost Level", "Vanity URL"],
+        "answer": 0
+    },
+    {
+        "question": "Trong Excel, hàm nào trả về giá trị lớn nhất trong một vùng ô?",
+        "options": ["MIN", "MAX", "COUNT", "MEDIAN"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Excel, hàm nào trả về giá trị nhỏ nhất trong một vùng ô?",
+        "options": ["MIN", "MAX", "SUM", "IF"],
+        "answer": 0
+    },
+    {
+        "question": "Phím tắt nào mở trình quản lý tác vụ (Task Manager) nhanh trên Windows?",
+        "options": ["Ctrl + Shift + Esc", "Alt + F4", "Win + L", "Ctrl + H"],
+        "answer": 0
+    },
+    {
+        "question": "Khái niệm '2FA' trong bảo mật tài khoản có nghĩa là gì?",
+        "options": ["Xác thực hai yếu tố", "Tự động sao lưu", "Nén tệp hai lần", "Đổi mật khẩu định kỳ"],
+        "answer": 0
+    },
+    {
+        "question": "Công cụ nào trên Windows giúp gõ tiếng Việt có dấu phổ biến?",
+        "options": ["UniKey", "Paint", "Notepad", "Calculator"],
+        "answer": 0
+    },
+    {
+        "question": "Định dạng ảnh nào hỗ trợ nền trong suốt phổ biến trên web?",
+        "options": ["JPG", "PNG", "BMP", "RAW"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Morning' có nghĩa là gì?",
+        "options": ["Buổi sáng", "Buổi chiều", "Buổi tối", "Nửa đêm"],
+        "answer": 0
+    },
+    {
+        "question": "Từ trái nghĩa với 'Hot' trong tiếng Anh là gì?",
+        "options": ["Warm", "Cold", "Tall", "Fast"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Thank you' dùng để làm gì?",
+        "options": ["Xin lỗi", "Cảm ơn", "Chào tạm biệt", "Hỏi đường"],
+        "answer": 1
+    },
+    {
+        "question": "Từ nào sau đây là danh từ chỉ nghề nghiệp trong tiếng Anh?",
+        "options": ["Run", "Doctor", "Blue", "Quickly"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, số 'Twelve' tương ứng với chữ số nào?",
+        "options": ["2", "10", "12", "20"],
+        "answer": 2
+    },
+    {
+        "question": "Bóng chuyền tiêu chuẩn (trong nhà) có bao nhiêu cầu thủ trên sân mỗi đội?",
+        "options": ["5", "6", "7", "8"],
+        "answer": 1
+    },
+    {
+        "question": "Bóng rổ tiêu chuẩn có bao nhiêu cầu thủ trên sân mỗi đội?",
+        "options": ["5", "6", "7", "11"],
+        "answer": 0
+    },
+    {
+        "question": "Trong cầu lông, vật được đánh qua lưới gọi là gì?",
+        "options": ["Quả bóng", "Quả cầu lông", "Trái banh", "Đĩa ném"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Olympic, cờ biểu tượng gồm mấy vòng tròn lồng vào nhau?",
+        "options": ["4", "5", "6", "7"],
+        "answer": 1
+    },
+    {
+        "question": "Giải đấu quần vợt nào thuộc hệ thống Grand Slam?",
+        "options": ["Wimbledon", "Thomas Cup", " Ryder Cup", "Davis Cup"],
+        "answer": 0
+    },
+    {
+        "question": "Trong âm nhạc, khuông nhạc chuẩn có mấy dòng kẻ?",
+        "options": ["4", "5", "6", "7"],
+        "answer": 1
+    },
+    {
+        "question": "Đàn piano chuẩn thường có bao nhiêu phím?",
+        "options": ["66", "76", "88", "96"],
+        "answer": 2
+    },
+    {
+        "question": "Nhạc cụ nào thuộc bộ dây kéo?",
+        "options": ["Kèn trumpet", "Violin", "Sáo trúc", "Trống jazz"],
+        "answer": 1
+    },
+    {
+        "question": "Thể loại phim hoạt hình xuất phát từ Nhật Bản thường gọi là gì?",
+        "options": ["Comic", "Anime", "Sitcom", "Western"],
+        "answer": 1
+    },
+    {
+        "question": "Trong điện ảnh, 'CGI' là kỹ xảo tạo ra bằng gì?",
+        "options": ["Máy tính", "Phim nhựa đen trắng", "Đèn sân khấu", "Gương phẳng"],
+        "answer": 0
+    },
+    {
+        "question": "Ngày Quốc tế Thiếu nhi là ngày nào?",
+        "options": ["1/5", "1/6", "2/9", "20/11"],
+        "answer": 1
+    },
+    {
+        "question": "Ngày Thương binh – Liệt sĩ ở Việt Nam là ngày nào?",
+        "options": ["27/7", "19/8", "20/10", "22/12"],
+        "answer": 0
+    },
+    {
+        "question": "Ngày thành lập Quân đội Nhân dân Việt Nam là ngày nào?",
+        "options": ["19/5", "2/9", "22/12", "30/4"],
+        "answer": 2
+    },
+    {
+        "question": "Món ăn nào là đặc sản nổi tiếng gắn với Hà Nội?",
+        "options": ["Bánh canh cá lóc", "Phở", "Cơm tấm", "Hủ tiếu"],
+        "answer": 1
+    },
+    {
+        "question": "Món ăn nào là đặc sản nổi tiếng của Huế?",
+        "options": ["Bún bò Huế", "Mì Quảng", "Cao lầu", "Bánh xèo miền Tây"],
+        "answer": 0
+    },
+    {
+        "question": "Món nào là đặc sản nổi tiếng của Hội An (Quảng Nam)?",
+        "options": ["Cao lầu", "Phở cuốn", "Bún chả", "Nem chua Thanh Hóa"],
+        "answer": 0
+    },
+    {
+        "question": "Trái cây nào thường được gọi là 'vua trái cây' ở nhiều nước Đông Nam Á?",
+        "options": ["Xoài", "Sầu riêng", "Ổi", "Thanh long"],
+        "answer": 1
+    },
+    {
+        "question": "Gia vị nào làm từ nụ hoa chưa nở của cây đinh hương hoặc nhụy nghệ tây đắt đỏ?",
+        "options": ["Saffron (nhụy nghệ tây)", "Muối iot", "Đường phèn", "Giấm gạo"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hội họa, tranh sơn mài truyền thống Việt Nam thường dùng chất liệu sơn nào?",
+        "options": ["Sơn ta", "Sơn dầu công nghiệp", "Màu nước", "Màu phấn"],
+        "answer": 0
+    },
+    {
+        "question": "Đền Hùng (nơi thờ các vua Hùng) nằm ở tỉnh nào?",
+        "options": ["Vĩnh Phúc", "Phú Thọ", "Tuyên Quang", "Yên Bái"],
+        "answer": 1
+    },
+    {
+        "question": "Chùa Một Cột nằm ở thành phố nào?",
+        "options": ["Huế", "Hà Nội", "Đà Nẵng", "Ninh Bình"],
+        "answer": 1
+    },
+    {
+        "question": "Nhà thờ Đức Bà nổi tiếng ở trung tâm TP. Hồ Chí Minh nằm ở quận nào?",
+        "options": ["Quận 1", "Quận 3", "Quận 5", "Quận 10"],
+        "answer": 0
+    },
+    {
+        "question": "Lễ hội Chùa Hương diễn ra ở khu vực nào của Hà Nội?",
+        "options": ["Sóc Sơn", "Mỹ Đức", "Ba Vì", "Đông Anh"],
+        "answer": 1
+    },
+    {
+        "question": "Cầu Nhật Tân bắc qua con sông nào ở Hà Nội?",
+        "options": ["Sông Đuống", "Sông Hồng", "Sông Nhuệ", "Sông Tô Lịch"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có tháp đôi Petronas nổi tiếng?",
+        "options": ["Singapore", "Malaysia", "Thái Lan", "Indonesia"],
+        "answer": 1
+    },
+    {
+        "question": "Tượng Nữ thần Tự do nằm ở thành phố nào của Mỹ?",
+        "options": ["Los Angeles", "New York", "San Francisco", "Chicago"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào được mệnh danh là 'Đất nước của những chiếc cối xay gió'?",
+        "options": ["Bỉ", "Hà Lan", "Đan Mạch", "Thụy Sĩ"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị tiền tệ của Hàn Quốc là gì?",
+        "options": ["Yên", "Won", "Yuan", "Ringgit"],
+        "answer": 1
+    },
+    {
+        "question": "Trong văn hóa Nhật Bản, nghi lễ pha trà truyền thống gọi là gì?",
+        "options": ["Ikebana", "Chanoyu (Trà đạo)", "Origami", "Kabuki"],
+        "answer": 1
+    },
+    {
+        "question": "Nghệ thuật gấp giấy truyền thống của Nhật Bản gọi là gì?",
+        "options": ["Origami", "Haiku", "Manga", "Bonsai"],
+        "answer": 0
+    },
+    {
+        "question": "Bức tượng đá khổng lồ Moai nằm trên đảo Phục Sinh thuộc quyền quản lý của quốc gia nào?",
+        "options": ["Peru", "Chile", "Ecuador", "Argentina"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có diện tích rừng nhiệt đới Amazon lớn nhất?",
+        "options": ["Colombia", "Peru", "Brazil", "Venezuela"],
+        "answer": 2
+    },
+    {
+        "question": "Trong thiên văn học, hiện tượng Mặt Trăng che khuất Mặt Trời nhìn từ Trái Đất gọi là gì?",
+        "options": ["Nguyệt thực", "Nhật thực", "Giao hội", "Sao băng"],
+        "answer": 1
+    },
+    {
+        "question": "Trong thiên văn học, hiện tượng Trái Đất che khuất ánh sáng Mặt Trời chiếu lên Mặt Trăng gọi là gì?",
+        "options": ["Nhật thực", "Nguyệt thực", "Nhật hoa", "Bão từ"],
+        "answer": 1
+    },
+    {
+        "question": "Hành tinh nào có kích thước nhỏ hơn Trái Đất trong 8 hành tinh chính?",
+        "options": ["Sao Hải Vương", "Sao Hỏa", "Sao Thiên Vương", "Sao Thổ"],
+        "answer": 1
+    },
+    {
+        "question": "Bầu khí quyển của hành tinh nào chứa chủ yếu là CO2 và có áp suất rất lớn?",
+        "options": ["Sao Kim", "Sao Thủy", "Sao Mộc", "Sao Thiên Vương"],
+        "answer": 0
+    },
+    {
+        "question": "Đơn vị đo khoảng cách thiên văn phổ biến giữa Trái Đất và Mặt Trời gọi là gì?",
+        "options": ["Năm ánh sáng", "Đơn vị thiên văn (AU)", "Parsec", "Hải lý"],
+        "answer": 1
+    },
+    {
+        "question": "Trong đời sống, loại gương nào thường dùng làm gương chiếu hậu xe máy để mở rộng tầm nhìn?",
+        "options": ["Gương phẳng", "Gương cầu lồi", "Gương cầu lõm", "Gương bán mạ"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào thường được thêm vào nước máy để khử trùng ở nhiều nơi?",
+        "options": ["Clo/hợp chất clo", "Đường glucozơ", "Dầu thực vật", "Cồn etylic"],
+        "answer": 0
+    },
+    [
+    {
+        "question": "Thủ đô của Na Uy là gì?",
+        "options": ["Bergen", "Oslo", "Trondheim", "Stavanger"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có nhiều hồ tự nhiên nhất thế giới?",
+        "options": ["Phần Lan", "Canada", "Nga", "Mỹ"],
+        "answer": 1
+    },
+    {
+        "question": "Eo biển nào nằm giữa đảo Anh và lục địa châu Âu?",
+        "options": ["Eo biển Dover", "Eo biển Hormuz", "Eo biển Bering", "Eo biển Malacca"],
+        "answer": 0
+    },
+    {
+        "question": "Cao nguyên nào ở Việt Nam nổi tiếng với chè và khí hậu mát mẻ?",
+        "options": ["Cao nguyên Mộc Châu", "Cao nguyên Kon Tum", "Cao nguyên Vân Hòa", "Cao nguyên Pleiku"],
+        "answer": 0
+    },
+    {
+        "question": "Quần đảo nào thuộc tỉnh Khánh Hòa của Việt Nam?",
+        "options": ["Côn Đảo", "Trường Sa", "Phú Quốc", "Cát Bà"],
+        "answer": 1
+    },
+    {
+        "question": "Cửa sông Cửu Long đổ ra biển qua bao nhiêu nhánh chính (truyền thống gọi là Cửu Long)?",
+        "options": ["5 nhánh", "7 nhánh", "9 nhánh", "11 nhánh"],
+        "answer": 2
+    },
+    {
+        "question": "Núi Bà Đen nằm ở tỉnh nào của Việt Nam?",
+        "options": ["Bình Dương", "Tây Ninh", "Đồng Nai", "Bình Phước"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất châu Phi?",
+        "options": ["Algeria", "CHDC Congo", "Sudan", "Libya"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất Nam Mỹ?",
+        "options": ["Argentina", "Brazil", "Peru", "Colombia"],
+        "answer": 1
+    },
+    {
+        "question": "Thành phố cổ Machu Picchu nằm ở quốc gia nào?",
+        "options": ["Chile", "Peru", "Bolivia", "Ecuador"],
+        "answer": 1
+    },
+    {
+        "question": "Hồ nước mặn lớn nhất thế giới (thường xếp loại hồ) là gì?",
+        "options": ["Biển Chết", "Biển Caspi", "Hồ Aral", "Hồ Eyre"],
+        "answer": 1
+    },
+    {
+        "question": "Đường Kinh tuyến gốc (0°) đi qua đài thiên văn nào?",
+        "options": ["Paris", "Greenwich", "Bern", "Rome"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào nằm ở phía nam của châu Âu và có hình dạng giống chiếc ủng?",
+        "options": ["Hy Lạp", "Ý", "Bồ Đào Nha", "Croatia"],
+        "answer": 1
+    },
+    {
+        "question": "Bán đảo nào lớn nhất thế giới?",
+        "options": ["Bán đảo Đông Dương", "Bán đảo Ả Rập", "Bán đảo Iberia", "Bán đảo Triều Tiên"],
+        "answer": 1
+    },
+    {
+        "question": "Sông nào chảy qua nhiều thủ đô nhất ở châu Âu?",
+        "options": ["Sông Rhine", "Sông Danube", "Sông Volga", "Sông Elbe"],
+        "answer": 1
+    },
+    {
+        "question": "Khu dự trữ sinh quyển thế giới Rừng ngập mặn Cần Giờ thuộc thành phố nào?",
+        "options": ["Bà Rịa – Vũng Tàu", "TP. Hồ Chí Minh", "Tiền Giang", "Bến Tre"],
+        "answer": 1
+    },
+    {
+        "question": "Đèo Pha Đin nối liền hai tỉnh nào của Tây Bắc?",
+        "options": ["Sơn La và Điện Biên", "Lào Cai và Yên Bái", "Hòa Bình và Sơn La", "Lai Châu và Điện Biên"],
+        "answer": 0
+    },
+    {
+        "question": "Thác Bản Giốc nằm ở tỉnh nào của Việt Nam?",
+        "options": ["Lạng Sơn", "Cao Bằng", "Bắc Kạn", "Hà Giang"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có lãnh thổ trải dài trên cả hai lục địa Á và Âu (nổi tiếng nhất)?",
+        "options": ["Nga", "Ai Cập", "Ấn Độ", "Mông Cổ"],
+        "answer": 0
+    },
+    {
+        "question": "Vịnh nào ở Việt Nam được UNESCO công nhận là Di sản thiên nhiên thế giới cùng Hạ Long (mở rộng)?",
+        "options": ["Vịnh Xuân Đài", "Quần đảo Cát Bà", "Vịnh Nha Trang", "Vịnh Vân Phong"],
+        "answer": 1
+    },
+    {
+        "question": "Vị vua nào của nhà Lý ban chiếu dời đô sang Thăng Long?",
+        "options": ["Lý Thái Tổ", "Lý Thái Tông", "Lý Thánh Tông", "Lý Nhân Tông"],
+        "answer": 0
+    },
+    {
+        "question": "Nguyên phi Ỷ Lan là hoàng hậu/nhiếp chính nổi tiếng dưới thời vua nào?",
+        "options": ["Lý Thái Tổ", "Lý Thánh Tông", "Lý Anh Tông", "Lý Cao Tông"],
+        "answer": 1
+    },
+    {
+        "question": "Nhà Trần lãnh đạo nhân dân Đại Việt chống quân Nguyên – Mông tổng cộng mấy lần?",
+        "options": ["2 lần", "3 lần", "4 lần", "5 lần"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là người sáng lập nhà Hậu Lê?",
+        "options": ["Nguyễn Trãi", "Lê Lợi", "Lê Thánh Tông", "Lê Hoàn"],
+        "answer": 1
+    },
+    {
+        "question": "Bộ luật nổi tiếng thời Lê sơ là gì?",
+        "options": ["Luật Gia Long", "Quốc triều hình luật (Luật Hồng Đức)", "Hoàng Việt luật lệ", "Hình thư"],
+        "answer": 1
+    },
+    {
+        "question": "Tây Sơn khởi nghĩa bùng nổ vào năm nào?",
+        "options": ["1771", "1785", "1789", "1802"],
+        "answer": 0
+    },
+    {
+        "question": "Trận Rạch Gầm – Xoài Mút diễn ra năm 1785 đánh bại quân xâm lược nào?",
+        "options": ["Quân Thanh", "Quân Xiêm", "Quân Minh", "Quân Nguyên"],
+        "answer": 1
+    },
+    {
+        "question": "Triều đại phong kiến cuối cùng của Việt Nam là triều đại nào?",
+        "options": ["Nhà Tây Sơn", "Nhà Nguyễn", "Nhà Mạc", "Nhà Lê trung hưng"],
+        "answer": 1
+    },
+    {
+        "question": "Hiệp định Giơnevơ về Đông Dương được ký kết vào năm nào?",
+        "options": ["1945", "1954", "1968", "1973"],
+        "answer": 1
+    },
+    {
+        "question": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam ký năm nào?",
+        "options": ["1968", "1972", "1973", "1975"],
+        "answer": 2
+    },
+    {
+        "question": "Tổ chức Liên Hợp Quốc (UN) được thành lập vào năm nào?",
+        "options": ["1919", "1945", "1950", "1961"],
+        "answer": 1
+    },
+    {
+        "question": "Cuộc Cách mạng Pháp bắt đầu vào năm nào?",
+        "options": ["1776", "1789", "1815", "1848"],
+        "answer": 1
+    },
+    {
+        "question": "Đế chế La Mã cổ đại sụp đổ ở Tây Âu vào khoảng thế kỷ nào?",
+        "options": ["Thế kỷ III", "Thế kỷ V", "Thế kỷ X", "Thế kỷ XV"],
+        "answer": 1
+    },
+    {
+        "question": "Người phát minh ra bảng chữ cái mã Morse cùng cộng sự là ai?",
+        "options": ["Samuel Morse", "Guglielmo Marconi", "Nikola Tesla", "James Clerk Maxwell"],
+        "answer": 0
+    },
+    {
+        "question": "Chiếc máy bay có động cơ bay thành công đầu tiên do anh em nhà Wright thực hiện năm nào?",
+        "options": ["1893", "1903", "1913", "1923"],
+        "answer": 1
+    },
+    {
+        "question": "Tác phẩm 'Tây Tiến' là của nhà thơ nào?",
+        "options": ["Quang Dũng", "Chính Hữu", "Tố Hữu", "Hoàng Cầm"],
+        "answer": 0
+    },
+    {
+        "question": "Tác phẩm 'Đồng chí' là của nhà thơ nào?",
+        "options": ["Chính Hữu", "Quang Dũng", "Phạm Tiến Duật", "Hữu Thỉnh"],
+        "answer": 0
+    },
+    {
+        "question": "Truyện ngắn 'Vợ chồng A Phủ' nằm trong tập truyện nào của Tô Hoài?",
+        "options": ["Truyện Tây Bắc", "Vang bóng một thời", "Đoàn thuyền đánh cá", "Gió đầu mùa"],
+        "answer": 0
+    },
+    {
+        "question": "Nhà văn nào nổi tiếng với tập tùy bút 'Vang bóng một thời'?",
+        "options": ["Nguyễn Tuân", "Thạch Lam", "Vũ Bằng", "Nam Cao"],
+        "answer": 0
+    },
+    {
+        "question": "Tác phẩm 'Kiều' của Nguyễn Du được viết theo thể thơ nào?",
+        "options": ["Thất ngôn bát cú", "Lục bát", "Song thất lục bát", "Thơ tự do"],
+        "answer": 1
+    },
+    {
+        "question": "Trong ngữ pháp tiếng Việt, từ 'đẹp đẽ' thuộc loại từ nào?",
+        "options": ["Từ láy", "Từ ghép đẳng lập", "Từ ghép phân loại", "Danh từ"],
+        "answer": 0
+    },
+    {
+        "question": "Từ 'nhanh chóng' và 'mau lẹ' có quan hệ ngữ nghĩa gì?",
+        "options": ["Trái nghĩa", "Đồng nghĩa", "Đồng âm", "Trái dấu"],
+        "answer": 1
+    },
+    {
+        "question": "Thành ngữ 'Nước đổ đầu vịt' thường dùng để chỉ điều gì?",
+        "options": ["Khuyên bảo không có tác dụng", "Mưa lớn kéo dài", "Nấu ăn khéo léo", "Đi lại vất vả"],
+        "answer": 0
+    },
+    {
+        "question": "Tác giả của vở kịch nổi tiếng 'Romeo và Juliet' là ai?",
+        "options": ["Charles Dickens", "William Shakespeare", "Leo Tolstoy", "Victor Hugo"],
+        "answer": 1
+    },
+    {
+        "question": "Tiểu thuyết 'Chiến tranh và hòa bình' là của nhà văn nào?",
+        "options": ["Fyodor Dostoevsky", "Leo Tolstoy", "Anton Chekhov", "Mark Twain"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cơ thể người, enzyme tiêu hóa tinh bột có nhiều đầu tiên ở đâu?",
+        "options": ["Dạ dày", "Nước bọt (miệng)", "Ruột già", "Túi mật"],
+        "answer": 1
+    },
+    {
+        "question": "Thành phần nào giúp bảo vệ đầu các xương khớp và giảm ma sát?",
+        "options": ["Gân", "Sụn", "Dây chằng", "Tủy xương"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào tạo nên màu đỏ cho tế bào hồng cầu?",
+        "options": ["Clorophyl", "Hemoglobin", "Melanin", "Keratin"],
+        "answer": 1
+    },
+    {
+        "question": "Bệnh tiểu đường (đái tháo đường) liên quan trực tiếp đến sự rối loạn của hormone nào?",
+        "options": ["Insulin", "Thyroxine", "Estrogen", "Cortisol"],
+        "answer": 0
+    },
+    {
+        "question": "Vitamin nào giúp cải thiện thị lực và bảo vệ niêm mạc?",
+        "options": ["Vitamin A", "Vitamin B12", "Vitamin D", "Vitamin E"],
+        "answer": 0
+    },
+    {
+        "question": "Cơ quan nào sản xuất mật để hỗ trợ tiêu hóa chất béo?",
+        "options": ["Dạ dày", "Gan", "Lá lách", "Ruột non"],
+        "answer": 1
+    },
+    {
+        "question": "Số lượng nhiễm sắc thể lưỡng bội đặc trưng ở người bình thường là bao nhiêu?",
+        "options": ["23", "44", "46", "48"],
+        "answer": 2
+    },
+    {
+        "question": "Trong sinh học, sinh vật tự tổng hợp chất hữu cơ từ chất vô cơ nhờ ánh sáng gọi là gì?",
+        "options": ["Dị dưỡng", "Quang tự dưỡng", "Hoại sinh", "Ký sinh"],
+        "answer": 1
+    },
+    {
+        "question": "Loài vật nào thuộc lớp thú nhưng sống hoàn toàn dưới nước?",
+        "options": ["Cá mập", "Cá heo", "Cá đuối", "Cá ngựa"],
+        "answer": 1
+    },
+    {
+        "question": "Quá trình ấu trùng biến đổi hình thái thành con trưởng thành ở côn trùng/lưỡng cư gọi là gì?",
+        "options": ["Biến thái", "Thụ phấn", "Hô hấp", "Khuếch tán"],
+        "answer": 0
+    },
+    {
+        "question": "Bộ phận nào của hoa chứa hạt phấn?",
+        "options": ["Nhị", "Nhụy", "Đài hoa", "Đế hoa"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hệ sinh thái, nấm và vi khuẩn phân giải xác sinh vật thuộc nhóm nào?",
+        "options": ["Sinh vật sản xuất", "Sinh vật tiêu thụ", "Sinh vật phân giải", "Sinh vật ký sinh"],
+        "answer": 2
+    },
+    {
+        "question": "Hiện tượng thực vật hướng ngọn về phía ánh sáng gọi là gì?",
+        "options": ["Hướng trọng lực", "Hướng sáng", "Hướng nước", "Hướng hóa"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cơ thể người, van tim có chức năng chính là gì?",
+        "options": ["Tạo xung điện", "Giữ máu chảy theo một chiều", "Lọc độc tố", "Sinh hồng cầu"],
+        "answer": 1
+    },
+    {
+        "question": "Dây thần kinh thị giác truyền tín hiệu từ mắt đến vùng nào của não?",
+        "options": ["Thùy chẩm", "Thùy thái dương", "Tiểu não", "Hành tủy"],
+        "answer": 0
+    },
+    {
+        "question": "Trong vật lý, công thức tính vận tốc trung bình là gì?",
+        "options": ["v = s × t", "v = s / t", "v = t / s", "v = F / m"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo lực trong hệ SI là gì?",
+        "options": ["Pascal", "Newton", "Joule", "Watt"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo công suất trong hệ SI là gì?",
+        "options": ["Joule", "Watt", "Volt", "Ampere"],
+        "answer": 1
+    },
+    {
+        "question": "Hiện tượng ánh sáng trắng bị tách thành nhiều màu khi đi qua lăng kính gọi là gì?",
+        "options": ["Phản xạ", "Tán sắc ánh sáng", "Khúc xạ", "Giao thoa"],
+        "answer": 1
+    },
+    {
+        "question": "Thiết bị nào dùng để đo nhiệt độ?",
+        "options": ["Áp kế", "Nhiệt kế", "Ampe kế", "Tốc kế"],
+        "answer": 1
+    },
+    {
+        "question": "Khối lượng riêng của nước tinh khiết ở khoảng 4°C xấp xỉ bao nhiêu?",
+        "options": ["0,5 g/cm³", "1 g/cm³", "2 g/cm³", "10 g/cm³"],
+        "answer": 1
+    },
+    {
+        "question": "Trong mạch điện mắc nối tiếp, đại lượng nào luôn bằng nhau ở mọi điện trở?",
+        "options": ["Hiệu điện thế", "Cường độ dòng điện", "Công suất", "Điện áp đỉnh"],
+        "answer": 1
+    },
+    {
+        "question": "Sóng điện từ nào có bước sóng dài nhất trong các lựa chọn sau?",
+        "options": ["Tia X", "Ánh sáng nhìn thấy", "Sóng vô tuyến", "Tia tử ngoại"],
+        "answer": 2
+    },
+    {
+        "question": "Trong vật lý, quán tính của một vật phụ thuộc chủ yếu vào đại lượng nào?",
+        "options": ["Vận tốc", "Khối lượng", "Nhiệt độ", "Áp suất"],
+        "answer": 1
+    },
+    {
+        "question": "Khi phanh gấp ô tô, hành khách có xu hướng ngả về phía nào?",
+        "options": ["Về phía sau", "Về phía trước", "Sang trái", "Sang phải"],
+        "answer": 1
+    },
+    {
+        "question": "Axit nào có trong dịch vị dạ dày giúp hỗ trợ tiêu hóa?",
+        "options": ["Axit sunfuric", "Axit clohydric (HCl)", "Axit nitric", "Axit axetic"],
+        "answer": 1
+    },
+    {
+        "question": "Giấm ăn thông thường chứa axit hữu cơ nào?",
+        "options": ["Axit citric", "Axit axetic", "Axit lactic", "Axit oxalic"],
+        "answer": 1
+    },
+    {
+        "question": "Khí nào làm đục nước vôi trong khi sục qua?",
+        "options": ["Oxy", "CO2", "Nitơ", "Hydro"],
+        "answer": 1
+    },
+    {
+        "question": "Kim loại nào nhẹ nhất trong các kim loại phổ biến sau đây?",
+        "options": ["Sắt", "Đồng", "Nhôm", "Chì"],
+        "answer": 2
+    },
+    {
+        "question": "Hợp kim của sắt và carbon (thường dưới 2,14% C) gọi là gì?",
+        "options": ["Đồng thau", "Thép", "Bronze", "Amalgam"],
+        "answer": 1
+    },
+    {
+        "question": "Phản ứng giữa axit và bazơ tạo thành muối và nước gọi là gì?",
+        "options": ["Phản ứng phân hủy", "Phản ứng trung hòa", "Phản ứng thế", "Phản ứng oxi hóa khử"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào là thành phần chính của đường ăn thông thường?",
+        "options": ["Glucose", "Saccarozơ", "Fructose", "Lactose"],
+        "answer": 1
+    },
+    {
+        "question": "Nước cứng thường chứa nhiều ion nào?",
+        "options": ["Na+ và K+", "Ca2+ và Mg2+", "Fe3+ và Cu2+", "Ag+ và Cl-"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bảng tuần hoàn, nguyên tố nào có số hiệu nguyên tử là 1?",
+        "options": ["Heli", "Hydro", "Lithi", "Carbon"],
+        "answer": 1
+    },
+    {
+        "question": "Quá trình đốt cháy hoàn toàn hydrocarbon tạo ra sản phẩm chính nào?",
+        "options": ["CO2 và H2O", "CO và H2", "C và O2", "CH4 và N2"],
+        "answer": 0
+    },
+    {
+        "question": "Trong toán học, số nào là số nguyên tố nhỏ nhất?",
+        "options": ["0", "1", "2", "3"],
+        "answer": 2
+    },
+    {
+        "question": "Giá trị tuyệt đối của -15 là bao nhiêu?",
+        "options": ["-15", "0", "15", "30"],
+        "answer": 2
+    },
+    {
+        "question": "Trong dãy Fibonacci (1, 1, 2, 3, 5, 8, ...), số tiếp theo là bao nhiêu?",
+        "options": ["11", "12", "13", "14"],
+        "answer": 2
+    },
+    {
+        "question": "Diện tích hình vuông có cạnh 9 cm là bao nhiêu?",
+        "options": ["18 cm²", "36 cm²", "81 cm²", "90 cm²"],
+        "answer": 2
+    },
+    {
+        "question": "Một tam giác có đáy 10 cm và chiều cao 6 cm thì diện tích là bao nhiêu?",
+        "options": ["16 cm²", "30 cm²", "60 cm²", "120 cm²"],
+        "answer": 1
+    },
+    {
+        "question": "Phép tính 5! (5 giai thừa) bằng bao nhiêu?",
+        "options": ["25", "60", "100", "120"],
+        "answer": 3
+    },
+    {
+        "question": "Trung bình cộng của 10, 20 và 30 là bao nhiêu?",
+        "options": ["15", "20", "25", "30"],
+        "answer": 1
+    },
+    {
+        "question": "Số La Mã 'XC' tương ứng với số nào?",
+        "options": ["80", "90", "110", "190"],
+        "answer": 1
+    },
+    {
+        "question": "Một hình chữ nhật có chu vi 24 cm, chiều rộng 4 cm thì chiều dài là bao nhiêu?",
+        "options": ["6 cm", "8 cm", "10 cm", "12 cm"],
+        "answer": 1
+    },
+    {
+        "question": "Nếu 3x = 27 thì x bằng bao nhiêu?",
+        "options": ["3", "6", "9", "81"],
+        "answer": 2
+    },
+    {
+        "question": "Trong hệ thập phân, 0,25 bằng phân số tối giản nào?",
+        "options": ["1/2", "1/4", "2/5", "3/4"],
+        "answer": 1
+    },
+    {
+        "question": "Một giờ rưỡi bằng bao nhiêu phút?",
+        "options": ["75 phút", "80 phút", "90 phút", "100 phút"],
+        "answer": 2
+    },
+    {
+        "question": "Trong hệ tọa độ 2D, trục hoành thường ký hiệu là chữ gì?",
+        "options": ["Ox", "Oy", "Oz", "Ot"],
+        "answer": 0
+    },
+    {
+        "question": "Số 1.000.000 được gọi là gì?",
+        "options": ["Một nghìn", "Một triệu", "Một tỷ", "Một vạn"],
+        "answer": 1
+    },
+    {
+        "question": "Trong lập trình, toán tử nào thường dùng để kiểm tra bằng nhau về giá trị (như ở Python)?",
+        "options": ["=", "==", "!=", "<>"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Python, cấu trúc nào dùng để lưu cặp key-value?",
+        "options": ["list", "tuple", "dict", "int"],
+        "answer": 2
+    },
+    {
+        "question": "Trong Git, lệnh nào lưu thay đổi vào lịch sử cục bộ?",
+        "options": ["git push", "git commit", "git status", "git fetch"],
+        "answer": 1
+    },
+    {
+        "question": "Hệ điều hành nào là mã nguồn mở phổ biến cho máy chủ?",
+        "options": ["Windows Server", "Linux", "macOS", "iOS"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Excel, lỗi `#DIV/0!` thường xảy ra khi nào?",
+        "options": ["Sai tên hàm", "Chia cho 0 hoặc ô trống", "Không đủ độ rộng cột", "Sai định dạng ngày"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Excel, hàm nào dùng để đếm số ô chứa số trong một vùng?",
+        "options": ["COUNTA", "COUNT", "COUNTIF", "SUM"],
+        "answer": 1
+    },
+    {
+        "question": "Thuật ngữ 'Phishing' trong an ninh mạng chủ yếu chỉ điều gì?",
+        "options": ["Tăng tốc RAM", "Lừa đảo đánh cắp thông tin", "Ép xung GPU", "Nén dữ liệu"],
+        "answer": 1
+    },
+    {
+        "question": "Trong mạng máy tính, 'DNS' có chức năng chính nào?",
+        "options": ["Mã hóa ổ cứng", "Phân giải tên miền thành địa chỉ IP", "Cấp nguồn qua mạng", "Quét virus"],
+        "answer": 1
+    },
+    {
+        "question": "Định dạng tài liệu nào giữ nguyên bố cục cố định trên nhiều thiết bị?",
+        "options": ["TXT", "PDF", "CSV", "INI"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bot Discord, sự kiện nào thường chạy khi bot vừa kết nối xong?",
+        "options": ["on_message", "on_ready", "on_member_remove", "on_reaction_add"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Good evening' thường dùng vào thời điểm nào?",
+        "options": ["Buổi sáng", "Buổi chiều muộn/buổi tối", "Nửa đêm", "Giờ nghỉ trưa"],
+        "answer": 1
+    },
+    {
+        "question": "Từ trái nghĩa với 'Big' trong tiếng Anh là gì?",
+        "options": ["Tall", "Small", "Wide", "Heavy"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Watermelon' là quả gì?",
+        "options": ["Dưa hấu", "Dưa lưới", "Đu đủ", "Mãng cầu"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Hospital' là nơi nào?",
+        "options": ["Bệnh viện", "Trường học", "Sân bay", "Ngân hàng"],
+        "answer": 0
+    },
+    {
+        "question": "Quá khứ phân từ (V3) của động từ 'go' trong tiếng Anh là gì?",
+        "options": ["went", "gone", "going", "goes"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bóng đá, khoảng thời gian thi đấu chính thức của một hiệp là bao nhiêu phút?",
+        "options": ["30 phút", "40 phút", "45 phút", "50 phút"],
+        "answer": 2
+    },
+    {
+        "question": "Trong tennis, điểm số đầu tiên sau 0 gọi là gì?",
+        "options": ["10", "15", "20", "30"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bơi lội, kiểu bơi nào thường nhanh nhất trong các cuộc thi tự do?",
+        "options": ["Bơi ếch", "Bơi ngửa", "Bơi sải (trườn sấp)", "Bơi bướm"],
+        "answer": 2
+    },
+    {
+        "question": "Trong cờ vua, nước đi đặc biệt giúp đưa Vua vào an toàn và đưa Xe ra giữa gọi là gì?",
+        "options": ["Bắt tốt qua đường", "Nhập thành", "Phong cấp", "Chiếu hết"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Liên Quân Mobile (AoG), khu vực nào nằm giữa hai nhà chính và thường có 3 đường?",
+        "options": ["Bản đồ 3 lane chính", "Bản đồ 1 lane", "Bản đồ 5 lane", "Bản đồ tự do"],
+        "answer": 0
+    },
+    {
+        "question": "Trong âm nhạc, nhịp 4/4 có bao nhiêu phách đen trong một ô nhịp?",
+        "options": ["2", "3", "4", "6"],
+        "answer": 2
+    },
+    {
+        "question": "Nhạc cụ dân tộc nào có cần đàn dài và thường dùng trong đờn ca tài tử Nam Bộ?",
+        "options": ["Đàn kìm (đàn nguyệt)", "Trống cơm", "Kèn bầu", "Thanh la"],
+        "answer": 0
+    },
+    {
+        "question": "Lễ hội Đền Hùng chính hội diễn ra vào ngày nào âm lịch?",
+        "options": ["10/3", "15/8", "9/1", "10/10"],
+        "answer": 0
+    },
+    {
+        "question": "Tết Trung Thu diễn ra vào ngày nào âm lịch?",
+        "options": ["15/1", "15/7", "15/8", "23/12"],
+        "answer": 2
+    },
+    {
+        "question": "Vật phẩm truyền thống gắn liền với Tết Trung Thu ở Việt Nam là gì?",
+        "options": ["Đèn ông sao", "Cây nêu", "Câu đối đỏ", "Hoa đào"],
+        "answer": 0
+    },
+    {
+        "question": "Món ăn nào thường được làm từ gạo nếp, đỗ xanh và thịt lợn gói lá dong?",
+        "options": ["Bánh chưng", "Bánh cuốn", "Bánh xèo", "Bánh ít"],
+        "answer": 0
+    },
+    {
+        "question": "Đồ uống truyền thống nào nổi tiếng của Việt Nam được pha từ hạt rang xay và nước nóng?",
+        "options": ["Cà phê", "Matcha", "Ca cao", "Sữa đậu nành"],
+        "answer": 0
+    },
+    {
+        "question": "Trong ẩm thực Việt, 'nước mắm' được làm chủ yếu bằng phương pháp nào?",
+        "options": ["Ép lạnh", "Chượp cá và muối lên men", "Chưng cất", "Sấy khô"],
+        "answer": 1
+    },
+    {
+        "question": "Loại gia vị nào có vị cay nồng thường dùng trong phở và bún bò Huế?",
+        "options": ["Ớt/tiêu", "Đường cát", "Muối tinh", "Bột nở"],
+        "answer": 0
+    },
+    {
+        "question": "Cố đô Huế nằm bên dòng sông nào?",
+        "options": ["Sông Hồng", "Sông Hương", "Sông Gianh", "Sông Mã"],
+        "answer": 1
+    },
+    {
+        "question": "Quần thể di tích Cố đô Huế nằm ở địa phương nào?",
+        "options": ["Quảng Trị", "Huế", "Đà Nẵng", "Quảng Bình"],
+        "answer": 1
+    },
+    {
+        "question": "Chùa Thiên Mụ là biểu tượng nổi tiếng của thành phố nào?",
+        "options": ["Huế", "Hà Nội", "Hội An", "Nha Trang"],
+        "answer": 0
+    },
+    {
+        "question": "Phố cổ Hội An nằm bên dòng sông nào?",
+        "options": ["Sông Hàn", "Sông Thu Bồn (Hoài)", "Sông Đà Rằng", "Sông Ba"],
+        "answer": 1
+    },
+    {
+        "question": "Thánh địa Mỹ Sơn thuộc địa phương nào của miền Trung Việt Nam?",
+        "options": ["Quảng Nam (Đà Nẵng mở rộng/lân cận)", "Phú Yên", "Bình Định", "Quảng Ngãi"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có đồng hồ Big Ben nổi tiếng?",
+        "options": ["Mỹ", "Anh", "Canada", "Úc"],
+        "answer": 1
+    },
+    {
+        "question": "Kim tự tháp Louvre nằm ở thành phố nào?",
+        "options": ["London", "Paris", "Madrid", "Berlin"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào nổi tiếng với lễ hội hoa tulip hàng năm?",
+        "options": ["Hà Lan", "Bỉ", "Đức", "Thụy Điển"],
+        "answer": 0
+    },
+    {
+        "question": "Ngôn ngữ chính thức phổ biến nhất ở Brazil là gì?",
+        "options": ["Tây Ban Nha", "Bồ Đào Nha", "Pháp", "Anh"],
+        "answer": 1
+    },
+    {
+        "question": "Trong thiên văn học, dải thiên hà của chúng ta có hình dạng gì?",
+        "options": ["Xoắn ốc có thanh chắn", "Elip tròn đều", "Không định hình", "Vành khuyên"],
+        "answer": 0
+    },
+    {
+        "question": "Vệ tinh tự nhiên lớn nhất của Trái Đất là gì?",
+        "options": ["Phobos", "Europa", "Mặt Trăng", "Titan"],
+        "answer": 2
+    },
+    {
+        "question": "Trong đời sống, hiện tượng nước đóng băng xảy ra ở bao nhiêu độ C (áp suất chuẩn)?",
+        "options": ["-10°C", "0°C", "4°C", "10°C"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào thường được dùng làm chất làm mát trong tủ lạnh/điều hòa hiện đại?",
+        "options": ["Môi chất lạnh (gas chuyên dụng)", "Dầu hỏa", "Nước muối đậm đặc", "Cồn 90°"],
+        "answer": 0
+    },
+    {
+        "question": "Vật liệu nào thường dùng làm lõi dây dẫn điện phổ biến vì dẫn điện tốt và rẻ hơn bạc?",
+        "options": ["Đồng", "Vàng", "Chì", "Kẽm"],
+        "answer": 0
+    },
+    {
+        "question": "Tia nào giúp tiệt trùng dụng cụ y tế nhưng có thể gây hại cho da nếu tiếp xúc lâu?",
+        "options": ["Tia tử ngoại (UV)", "Ánh sáng đỏ", "Sóng AM", "Hồng ngoại xa"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình tái chế giúp ích gì lớn nhất cho môi trường?",
+        "options": ["Tăng rác thải chôn lấp", "Giảm khai thác tài nguyên và phát thải", "Làm cạn kiệt năng lượng", "Tăng ô nhiễm không khí"],
+        "answer": 1
+    },
+        {
+        "question": "Thủ đô của Thụy Điển là thành phố nào?",
+        "options": ["Gothenburg", "Stockholm", "Malmö", "Uppsala"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có đường bờ biển dài nhất thế giới?",
+        "options": ["Nga", "Indonesia", "Canada", "Úc"],
+        "answer": 2
+    },
+    {
+        "question": "Đèo Ngang nằm giữa hai tỉnh/địa phương nào?",
+        "options": ["Nghệ An và Hà Tĩnh", "Hà Tĩnh và Quảng Bình", "Quảng Bình và Quảng Trị", "Huế và Đà Nẵng"],
+        "answer": 1
+    },
+    {
+        "question": "Hồ Dầu Tiếng nằm ở khu vực nào của miền Nam Việt Nam?",
+        "options": ["Đông Nam Bộ", "Tây Nguyên", "Đồng bằng sông Cửu Long", "Duyên hải Nam Trung Bộ"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất Trung Đông?",
+        "options": ["Iran", "Ả Rập Xê Út", "Thổ Nhĩ Kỳ", "Iraq"],
+        "answer": 1
+    },
+    {
+        "question": "Biển nào nằm ở phía đông của Việt Nam?",
+        "options": ["Biển Đông", "Biển Hoa Đông", "Biển Andaman", "Biển Java"],
+        "answer": 0
+    },
+    {
+        "question": "Dòng sông nào là phụ lưu lớn nhất của sông Hồng ở Việt Nam?",
+        "options": ["Sông Lô", "Sông Đà", "Sông Cầu", "Sông Thái Bình"],
+        "answer": 1
+    },
+    {
+        "question": "Quần đảo nào thuộc tỉnh Bà Rịa – Vũng Tàu?",
+        "options": ["Côn Đảo", "Hoàng Sa", "Phú Quốc", "Lý Sơn"],
+        "answer": 0
+    },
+    {
+        "question": "Đảo Lý Sơn thuộc tỉnh nào của Việt Nam?",
+        "options": ["Bình Định", "Quảng Ngãi", "Quảng Nam", "Khánh Hòa"],
+        "answer": 1
+    },
+    {
+        "question": "Cao nguyên nào ở Việt Nam có thành phố Đà Lạt?",
+        "options": ["Cao nguyên Lâm Viên", "Cao nguyên Di Linh", "Cao nguyên Kon Tum", "Cao nguyên M'Nông"],
+        "answer": 0
+    },
+    {
+        "question": "Eo biển nào nối liền Địa Trung Hải và Đại Tây Dương?",
+        "options": ["Eo biển Gibraltar", "Eo biển Bosporus", "Eo biển Dover", "Eo biển Hormuz"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có nhiều ngọn núi cao trên 8.000m nhất (gồm Everest)?",
+        "options": ["Ấn Độ", "Nepal", "Pakistan", "Bhutan"],
+        "answer": 1
+    },
+    {
+        "question": "Vịnh nào nổi tiếng với đảo ngọc và nằm ở phía tây nam Việt Nam?",
+        "options": ["Vịnh Hạ Long", "Vịnh Thái Lan", "Vịnh Bắc Bộ", "Vịnh Nha Trang"],
+        "answer": 1
+    },
+    {
+        "question": "Cửa khẩu quốc tế Hữu Nghị nằm ở tỉnh nào?",
+        "options": ["Cao Bằng", "Lạng Sơn", "Quảng Ninh", "Hà Giang"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có đồng bằng châu thổ sông Mê Công phần lớn nhất ở hạ lưu?",
+        "options": ["Thái Lan", "Campuchia", "Việt Nam", "Lào"],
+        "answer": 2
+    },
+    {
+        "question": "Tuyến đường bộ nối liền vùng núi phía Bắc với đồng bằng sông Hồng thường gắn với tên gọi nào?",
+        "options": ["Quốc lộ 1A", "Quốc lộ 6", "Đường Hồ Chí Minh", "Cao tốc Bắc – Nam"],
+        "answer": 1
+    },
+    {
+        "question": "Hồ nước ngọt lớn nhất theo diện tích trên thế giới là hồ nào?",
+        "options": ["Hồ Baikal", "Hồ Superior", "Hồ Victoria", "Hồ Michigan"],
+        "answer": 1
+    },
+    {
+        "question": "Đường Chí tuyến Bắc có vĩ độ xấp xỉ bao nhiêu?",
+        "options": ["0°", "23,5° Bắc", "45° Bắc", "66,5° Bắc"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có thủ đô nằm cao nhất thế giới trong các thủ đô lớn?",
+        "options": ["Bolivia (La Paz)", "Peru", "Ecuador", "Nepal"],
+        "answer": 0
+    },
+    {
+        "question": "Khu vực nào ở Việt Nam có khí hậu nhiệt đới gió mùa cận xích đạo rõ rệt nhất?",
+        "options": ["Đông Bắc Bộ", "Tây Bắc Bộ", "Nam Bộ", "Bắc Trung Bộ"],
+        "answer": 2
+    },
+    {
+        "question": "Vị vua nào của nhà Lý mở khoa thi Minh Kinh Bác Học và lập Quốc Tử Giám (1076)?",
+        "options": ["Lý Thái Tổ", "Lý Thánh Tông", "Lý Nhân Tông", "Lý Anh Tông"],
+        "answer": 2
+    },
+    {
+        "question": "Ai là danh thần nhà Lý được giao phụ chính giúp vua Lý Anh Tông khi còn nhỏ?",
+        "options": ["Lý Thường Kiệt", "Tô Hiến Thành", "Lê Văn Thịnh", "Trần Thủ Độ"],
+        "answer": 1
+    },
+    {
+        "question": "Thái sư Trần Thủ Độ gắn liền với việc lập nên triều đại nào?",
+        "options": ["Nhà Lý", "Nhà Trần", "Nhà Hồ", "Nhà Lê"],
+        "answer": 1
+    },
+    {
+        "question": "Chiến thắng Hàm Tử, Chương Dương, Tây Kết diễn ra trong cuộc kháng chiến nào?",
+        "options": ["Chống Tống (1077)", "Chống Nguyên – Mông lần 2 (1285)", "Chống Minh (1427)", "Chống Thanh (1789)"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là người soạn thảo 'Quân trung từ mệnh tập' cho nghĩa quân Lam Sơn?",
+        "options": ["Lê Lợi", "Nguyễn Trãi", "Trần Nguyên Hãn", "Phạm Ngũ Lão"],
+        "answer": 1
+    },
+    {
+        "question": "Thành nhà Hồ được xây dựng vào cuối thế kỷ nào?",
+        "options": ["Thế kỷ XIII", "Thế kỷ XIV", "Thế kỷ XV", "Thế kỷ XVI"],
+        "answer": 1
+    },
+    {
+        "question": "Tuyên ngôn Độc lập của nước Việt Nam Dân chủ Cộng hòa được đọc vào ngày nào?",
+        "options": ["19/8/1945", "2/9/1945", "20/12/1946", "7/5/1954"],
+        "answer": 1
+    },
+    {
+        "question": "Chiến dịch Biên giới thu – đông diễn ra vào năm nào?",
+        "options": ["1947", "1950", "1953", "1954"],
+        "answer": 1
+    },
+    {
+        "question": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân diễn ra vào năm nào?",
+        "options": ["1964", "1968", "1972", "1975"],
+        "answer": 1
+    },
+    {
+        "question": "Đại hội VI của Đảng Cộng sản Việt Nam khởi xướng công cuộc Đổi Mới vào năm nào?",
+        "options": ["1976", "1981", "1986", "1991"],
+        "answer": 2
+    },
+    {
+        "question": "Văn minh Ai Cập cổ đại gắn liền với lưu vực con sông nào?",
+        "options": ["Sông Tigris", "Sông Nin", "Sông Euphrates", "Sông Indus"],
+        "answer": 1
+    },
+    {
+        "question": "Văn minh Lưỡng Hà cổ đại phát triển giữa hai con sông nào?",
+        "options": ["Tigris và Euphrates", "Nin và Niger", "Hoàng Hà và Trường Giang", "Danube và Rhine"],
+        "answer": 0
+    },
+    {
+        "question": "Thời kỳ Phục hưng bắt đầu mạnh mẽ nhất ở quốc gia nào?",
+        "options": ["Pháp", "Ý", "Đức", "Anh"],
+        "answer": 1
+    },
+    {
+        "question": "Sự kiện tàu Apollo 11 đưa con người lên Mặt Trăng diễn ra vào năm nào?",
+        "options": ["1961", "1965", "1969", "1973"],
+        "answer": 2
+    },
+    {
+        "question": "Liên Xô chính thức tan rã vào năm nào?",
+        "options": ["1989", "1990", "1991", "1993"],
+        "answer": 2
+    },
+    {
+        "question": "Tác phẩm 'Tùy bút Sông Đà' là của nhà văn nào?",
+        "options": ["Nguyễn Tuân", "Tô Hoài", "Xuân Diệu", "Chế Lan Viên"],
+        "answer": 0
+    },
+    {
+        "question": "Bài thơ 'Đây thôn Vĩ Dạ' là của nhà thơ nào?",
+        "options": ["Hàn Mặc Tử", "Xuân Diệu", "Huy Cận", "Lưu Trọng Lư"],
+        "answer": 0
+    },
+    {
+        "question": "Tập thơ 'Thơ điên' gắn với tên tuổi nhà thơ nào?",
+        "options": ["Chế Lan Viên", "Hàn Mặc Tử", "Bích Khê", "Đinh Hùng"],
+        "answer": 1
+    },
+    {
+        "question": "Nhân vật ông Hai trong truyện ngắn 'Làng' là của nhà văn nào?",
+        "options": ["Kim Lân", "Nam Cao", "Tô Hoài", "Nguyễn Công Hoan"],
+        "answer": 0
+    },
+    {
+        "question": "Truyện ngắn 'Chiếc thuyền ngoài xa' là của nhà văn nào?",
+        "options": ["Nguyễn Minh Châu", "Bảo Ninh", "Ma Văn Kháng", "Lê Lựu"],
+        "answer": 0
+    },
+    {
+        "question": "Trong văn học Việt Nam, 'Tràng giang' là bài thơ nổi tiếng của ai?",
+        "options": ["Huy Cận", "Xuân Diệu", "Tế Hanh", "Chế Lan Viên"],
+        "answer": 0
+    },
+    {
+        "question": "Tác phẩm 'Đoàn thuyền đánh cá' là của nhà thơ nào?",
+        "options": ["Huy Cận", "Hữu Thỉnh", "Bằng Việt", "Thanh Thảo"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Việt, dấu câu nào dùng để ngăn cách các vế của câu ghép có quan hệ chặt chẽ?",
+        "options": ["Dấu chấm phẩy (;)", "Dấu ngoặc kép", "Dấu gạch ngang", "Dấu ba chấm"],
+        "answer": 0
+    },
+    {
+        "question": "Từ 'bàn' trong 'bàn ghế' và 'bàn bạc' có quan hệ gì?",
+        "options": ["Đồng âm", "Trái nghĩa", "Từ láy", "Từ Hán Việt"],
+        "answer": 0
+    },
+    {
+        "question": "Tác giả tiểu thuyết 'Hoàng tử bé' (The Little Prince) là ai?",
+        "options": ["Antoine de Saint-Exupéry", "Jules Verne", "Albert Camus", "Marcel Proust"],
+        "answer": 0
+    },
+    {
+        "question": "Trong cơ thể người, cơ quan nào dự trữ glucose dưới dạng glycogen hiệu quả nhất?",
+        "options": ["Gan", "Dạ dày", "Lá lách", "Phổi"],
+        "answer": 0
+    },
+    {
+        "question": "Thành phần chính tạo nên vỏ cứng của xương là gì?",
+        "options": ["Canxi photphat và collagen", "Keratin", "Chitin", "Xenlulozơ"],
+        "answer": 0
+    },
+    {
+        "question": "Huyết áp tâm thu phản ánh điều gì?",
+        "options": ["Áp lực khi tim co bóp đẩy máu", "Áp lực khi tim giãn nghỉ", "Nồng độ oxy trong máu", "Nhịp thở mỗi phút"],
+        "answer": 0
+    },
+    {
+        "question": "Vitamin nào tan trong nước và hỗ trợ tổng hợp collagen?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "answer": 1
+    },
+    {
+        "question": "Cơ quan nào đóng vai trò chính trong việc điều hòa cân bằng nước và điện giải?",
+        "options": ["Thận", "Tim", "Phổi", "Tụy"],
+        "answer": 0
+    },
+    {
+        "question": "Kháng thể (immunoglobulin) do loại tế bào miễn dịch nào tạo ra chủ yếu?",
+        "options": ["Tế bào lympho B (tương bào)", "Hồng cầu", "Tiểu cầu", "Tế bào cơ trơn"],
+        "answer": 0
+    },
+    {
+        "question": "Trong sinh học, quá trình tổng hợp protein diễn ra chủ yếu ở bào quan nào?",
+        "options": ["Ribosome", "Không bào", "Lysosome", "Nhân con"],
+        "answer": 0
+    },
+    {
+        "question": "Gen là một đoạn của phân tử nào mang thông tin mã hóa sản phẩm chức năng?",
+        "options": ["ADN (hoặc ARN ở một số virus)", "Lipid", "Tinh bột", "Xenlulozơ"],
+        "answer": 0
+    },
+    {
+        "question": "Loài vật nào thuộc lớp lưỡng cư?",
+        "options": ["Rùa biển", "Ếch đồng", "Cá sấu", "Tắc kè"],
+        "answer": 1
+    },
+    {
+        "question": "Cấu trúc nào của lá cây có chức năng thoát hơi nước và trao đổi khí chính?",
+        "options": ["Khí khổng", "Gân gỗ", "Lông hút", "Biểu bì sáp"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hệ sinh thái, sinh vật nào đứng ở bậc dinh dưỡng đầu tiên (sản xuất)?",
+        "options": ["Thực vật xanh", "Động vật ăn cỏ", "Động vật ăn thịt", "Nấm hoại sinh"],
+        "answer": 0
+    },
+    {
+        "question": "Hiện tượng ong thụ phấn cho hoa là ví dụ của mối quan hệ sinh thái nào?",
+        "options": ["Ký sinh", "Hỗ trợ / hợp tác", "Ức chế cảm nhiễm", "Cạnh tranh cùng loài"],
+        "answer": 1
+    },
+    {
+        "question": "Trong mắt người, màng nào chứa tế bào cảm thụ ánh sáng (que và nón)?",
+        "options": ["Giác mạc", "Võng mạc", "Kết mạc", "Củng mạc"],
+        "answer": 1
+    },
+    {
+        "question": "Hormone nào thường được gọi là 'hormone căng thẳng' (stress)?",
+        "options": ["Cortisol", "Melatonin", "Oxytocin", "Insulin"],
+        "answer": 0
+    },
+    {
+        "question": "Trong vật lý, định luật vạn vật hấp dẫn do ai phát biểu?",
+        "options": ["Galileo", "Isaac Newton", "Kepler", "Maxwell"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo điện dung trong hệ SI là gì?",
+        "options": ["Henry", "Farad", "Ohm", "Tesla"],
+        "answer": 1
+    },
+    {
+        "question": "Đơn vị đo cảm ứng từ trong hệ SI là gì?",
+        "options": ["Weber", "Tesla", "Volt", "Joule"],
+        "answer": 1
+    },
+    {
+        "question": "Khi ánh sáng truyền từ không khí vào nước, góc khúc xạ so với góc tới thế nào?",
+        "options": ["Lớn hơn", "Nhỏ hơn", "Luôn bằng nhau", "Bằng 0°"],
+        "answer": 1
+    },
+    {
+        "question": "Hiện tượng nước bốc hơi ở bề mặt chất lỏng xảy ra ở khoảng nhiệt độ nào?",
+        "options": ["Chỉ ở 100°C", "Ở mọi nhiệt độ", "Chỉ dưới 0°C", "Chỉ khi có ánh sáng"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cơ học, công cơ học bằng 0 khi lực vuông góc với điều gì?",
+        "options": ["Khối lượng", "Quãng đường dịch chuyển", "Gia tốc", "Thời gian"],
+        "answer": 1
+    },
+    {
+        "question": "Máy biến áp xoay chiều hoạt động dựa trên hiện tượng nào?",
+        "options": ["Cảm ứng điện từ", "Quang điện ngoài", "Hiệu ứng Doppler", "Khúc xạ âm"],
+        "answer": 0
+    },
+    {
+        "question": "Trong quang học, thấu kính hội tụ thường dùng để khắc phục tật mắt nào?",
+        "options": ["Cận thị", "Viễn thị", "Mù màu", "Đục thủy tinh thể"],
+        "answer": 1
+    },
+    {
+        "question": "Trong quang học, thấu kính phân kỳ thường dùng để khắc phục tật mắt nào?",
+        "options": ["Viễn thị", "Cận thị", "Loạn thị bẩm sinh", "Quáng gà"],
+        "answer": 1
+    },
+    {
+        "question": "Đại lượng nào đặc trưng cho mức độ dao động nhanh hay chậm của sóng âm?",
+        "options": ["Biên độ", "Tần số", "Pha ban đầu", "Bước sóng"],
+        "answer": 1
+    },
+    {
+        "question": "Trong âm học, độ to của âm phụ thuộc chủ yếu vào yếu tố nào?",
+        "options": ["Tần số", "Biên độ dao động", "Tốc độ truyền âm", "Nhiệt độ môi trường"],
+        "answer": 1
+    },
+    {
+        "question": "Nguyên tố nào là thành phần chính của kim cương và than chì?",
+        "options": ["Silic", "Carbon", "Lưu huỳnh", "Bo"],
+        "answer": 1
+    },
+    {
+        "question": "Khí nào chiếm tỷ lệ lớn nhất trong khí quyển Sao Hỏa?",
+        "options": ["Oxy", "Nitơ", "CO2", "Argon"],
+        "answer": 2
+    },
+    {
+        "question": "Chất nào là bazơ mạnh phổ biến trong phòng thí nghiệm?",
+        "options": ["NaOH", "NaCl", "HCl", "CH3COOH"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình oxi hóa là quá trình gì (theo khái niệm hóa học phổ thông)?",
+        "options": ["Nhường electron", "Nhận electron", "Giảm số oxi hóa", "Tăng khối lượng mol"],
+        "answer": 0
+    },
+    {
+        "question": "Kim loại nào dẫn nhiệt tốt nhất trong các kim loại tự nhiên?",
+        "options": ["Đồng", "Bạc", "Nhôm", "Vàng"],
+        "answer": 1
+    },
+    {
+        "question": "Hợp chất nào thường dùng làm vôi sống (CaO) được nung từ đâu?",
+        "options": ["Đá vôi (CaCO3)", "Thạch cao", "Muối mỏ", "Cát trắng"],
+        "answer": 0
+    },
+    {
+        "question": "Phản ứng tỏa nhiệt là phản ứng có đặc điểm nào?",
+        "options": ["Giải phóng năng lượng ra môi trường", "Hấp thụ nhiệt từ môi trường", "Không đổi nhiệt độ", "Chỉ xảy ra ở 0°C"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hóa hữu cơ, ankan là hiđrocacbon có đặc điểm gì?",
+        "options": ["Mạch hở, chỉ có liên kết đơn", "Có liên kết ba", "Có vòng benzen", "Chứa nhóm -OH"],
+        "answer": 0
+    },
+    {
+        "question": "Dung dịch nào làm quỳ tím hóa đỏ ở điều kiện thường?",
+        "options": ["Nước vôi trong", "Giấm ăn", "Nước cất", "Dung dịch NaOH loãng"],
+        "answer": 1
+    },
+    {
+        "question": "Nguyên tố nào cần thiết cho tuyến giáp tổng hợp hormone?",
+        "options": ["Iod", "Flo", "Clo", "Bạc"],
+        "answer": 0
+    },
+    {
+        "question": "Phép tính 13 × 13 bằng bao nhiêu?",
+        "options": ["149", "159", "169", "179"],
+        "answer": 2
+    },
+    {
+        "question": "Phép tính 2^6 bằng bao nhiêu?",
+        "options": ["32", "48", "64", "128"],
+        "answer": 2
+    },
+    {
+        "question": "Ước chung lớn nhất của 24 và 36 là bao nhiêu?",
+        "options": ["6", "8", "12", "24"],
+        "answer": 2
+    },
+    {
+        "question": "Bội chung nhỏ nhất của 5 và 8 là bao nhiêu?",
+        "options": ["13", "20", "40", "80"],
+        "answer": 2
+    },
+    {
+        "question": "Giá trị của 25% của 400 là bao nhiêu?",
+        "options": ["50", "75", "100", "125"],
+        "answer": 2
+    },
+    {
+        "question": "Số La Mã 'CD' tương ứng với giá trị nào?",
+        "options": ["400", "600", "900", "1100"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hệ nhị phân, số 8 được viết là gì?",
+        "options": ["1000", "1010", "1100", "1111"],
+        "answer": 0
+    },
+    {
+        "question": "Tổng các số nguyên từ 1 đến 20 là bao nhiêu?",
+        "options": ["190", "200", "210", "220"],
+        "answer": 2
+    },
+    {
+        "question": "Chu vi hình tròn có đường kính 10 cm (lấy π ≈ 3,14) xấp xỉ bao nhiêu?",
+        "options": ["15,7 cm", "31,4 cm", "78,5 cm", "100 cm"],
+        "answer": 1
+    },
+    {
+        "question": "Một hình thang có đáy lớn 10 cm, đáy nhỏ 6 cm, chiều cao 5 cm thì diện tích là bao nhiêu?",
+        "options": ["20 cm²", "40 cm²", "60 cm²", "80 cm²"],
+        "answer": 1
+    },
+    {
+        "question": "Trong hình học phẳng, tổng hai góc kề bù bằng bao nhiêu độ?",
+        "options": ["90°", "120°", "180°", "360°"],
+        "answer": 2
+    },
+    {
+        "question": "Giá trị của 0! (0 giai thừa) bằng bao nhiêu?",
+        "options": ["0", "1", "Không xác định", "Vô cùng"],
+        "answer": 1
+    },
+    {
+        "question": "Nếu x + 15 = 42 thì x bằng bao nhiêu?",
+        "options": ["17", "27", "37", "57"],
+        "answer": 1
+    },
+    {
+        "question": "Phân số 3/5 bằng số thập phân nào?",
+        "options": ["0,35", "0,53", "0,6", "0,75"],
+        "answer": 2
+    },
+    {
+        "question": "Trung vị của dãy số [2, 5, 7, 10, 14] là bao nhiêu?",
+        "options": ["5", "7", "8", "10"],
+        "answer": 1
+    },
+    {
+        "question": "Trong lập trình Python, hàm nào dùng để lấy độ dài của một list hoặc chuỗi?",
+        "options": ["size()", "len()", "count()", "length()"],
+        "answer": 1
+    },
+    {
+        "question": "Trong lập trình Python, phương thức nào thêm một phần tử vào cuối list?",
+        "options": ["push()", "append()", "insert_end()", "add()"],
+        "answer": 1
+    },
+    {
+        "question": "Trong SQL, mệnh đề nào dùng để lọc các bản ghi theo điều kiện?",
+        "options": ["GROUP BY", "WHERE", "ORDER BY", "HAVING"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Git, lệnh nào hiển thị trạng thái các tệp đã thay đổi trong thư mục làm việc?",
+        "options": ["git log", "git status", "git branch", "git diff"],
+        "answer": 1
+    },
+    {
+        "question": "Trong mạng máy tính, cổng mặc định của giao thức HTTPS là cổng nào?",
+        "options": ["21", "22", "80", "443"],
+        "answer": 3
+    },
+    {
+        "question": "Trong Excel, hàm nào dùng để kiểm tra điều kiện và trả về giá trị tương ứng?",
+        "options": ["IF", "SUMIF", "VLOOKUP", "AND"],
+        "answer": 0
+    },
+    {
+        "question": "Trong Excel, ký hiệu nào cố định cả hàng và cột khi sao chép công thức?",
+        "options": ["#", "$", "&", "@"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bảo mật thông tin, 'malware' là thuật ngữ chỉ điều gì?",
+        "options": ["Phần mềm độc hại", "Tường lửa phần cứng", "Trình duyệt ẩn danh", "Giao thức nén"],
+        "answer": 0
+    },
+    {
+        "question": "Trong Discord.py, lớp nào thường đại diện cho bot kế thừa từ Client?",
+        "options": ["commands.Bot", "discord.Embed", "discord.Role", "discord.Webhook"],
+        "answer": 0
+    },
+    {
+        "question": "Định dạng nào thường dùng cho bảng dữ liệu thuần văn bản phân tách bằng dấu phẩy?",
+        "options": ["CSV", "SVG", "MP4", "EXE"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Good night' thường dùng khi nào?",
+        "options": ["Khi gặp mặt buổi sáng", "Khi chào tạm biệt đi ngủ", "Khi giới thiệu tên", "Khi cảm ơn"],
+        "answer": 1
+    },
+    {
+        "question": "Từ trái nghĩa với 'Fast' trong tiếng Anh là gì?",
+        "options": ["Quick", "Slow", "Early", "Near"],
+        "answer": 1
+    },
+    {
+        "question": "Trong tiếng Anh, 'Strawberry' là quả gì?",
+        "options": ["Dâu tây", "Việt quất", "Mâm xôi", "Anh đào"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Airport' là địa điểm nào?",
+        "options": ["Ga tàu", "Sân bay", "Bến xe", "Bưu điện"],
+        "answer": 1
+    },
+    {
+        "question": "Quá khứ phân từ (V3) của động từ 'write' trong tiếng Anh là gì?",
+        "options": ["wrote", "written", "writing", "writes"],
+        "answer": 1
+    },
+    {
+        "question": "Trong bóng đá, cầu thủ đứng trong khu vực nào được dùng tay chơi bóng hợp lệ?",
+        "options": ["Vòng tròn giữa sân", "Khu vực cấm địa (thủ môn)", "Cột cờ góc", "Đường biên ngang"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cờ vua, nước đi nào cho phép Tốt ăn Tốt đối phương vừa tiến 2 ô ngay bên cạnh?",
+        "options": ["En passant (bắt tốt qua đường)", "Castling", "Promotion", "Stalemate"],
+        "answer": 0
+    },
+    {
+        "question": "Trong bóng bàn, ván đấu tiêu chuẩn thường chạm bao nhiêu điểm (cách tối thiểu 2 điểm)?",
+        "options": ["7", "11", "15", "21"],
+        "answer": 1
+    },
+    {
+        "question": "Trong golf, số gậy chuẩn (par) của một hố thường nằm trong khoảng nào?",
+        "options": ["1–2", "3–5", "6–8", "9–10"],
+        "answer": 1
+    },
+    {
+        "question": "Trong esports, thuật ngữ 'LAN' thường chỉ điều gì?",
+        "options": ["Thi đấu qua mạng cục bộ trực tiếp", "Chế độ luyện tập offline", "Bảng xếp hạng mùa giải", "Hệ thống đổi thưởng"],
+        "answer": 0
+    },
+    {
+        "question": "Trong âm nhạc, dấu thăng (♯) có tác dụng gì đối với cao độ nốt nhạc?",
+        "options": ["Hạ nửa cung", "Tăng nửa cung", "Giữ nguyên", "Tăng một quãng tám"],
+        "answer": 1
+    },
+    {
+        "question": "Nhạc cụ dân tộc Việt Nam nào làm từ ống tre/nứa và thổi ngang?",
+        "options": ["Sáo trúc", "Đàn bầu", "Đàn nhị", "Đàn tỳ bà"],
+        "answer": 0
+    },
+    {
+        "question": "Lễ hội Cồng chiêng Tây Nguyên gắn với di sản văn hóa nào?",
+        "options": ["Di sản văn hóa phi vật thể", "Di sản thiên nhiên", "Di tích khảo cổ", "Công viên địa chất"],
+        "answer": 0
+    },
+    {
+        "question": "Tết Đoan Ngọ ở Việt Nam diễn ra vào ngày nào âm lịch?",
+        "options": ["3/3", "5/5", "7/7", "10/10"],
+        "answer": 1
+    },
+    {
+        "question": "Món ăn nào thường dùng kèm với bánh tráng, rau sống và nước chấm ở miền Trung/Nam?",
+        "options": ["Bánh xèo", "Phở cuốn", "Bún riêu", "Xôi xéo"],
+        "answer": 0
+    },
+    {
+        "question": "Gia vị nào tạo màu vàng đặc trưng cho cà ri và một số món ăn Việt?",
+        "options": ["Nghệ", "Hồi", "Quế", "Thảo quả"],
+        "answer": 0
+    },
+    {
+        "question": "Bánh pía là đặc sản nổi tiếng của địa phương nào ở miền Tây?",
+        "options": ["Sóc Trăng", "Bến Tre", "Tiền Giang", "Long An"],
+        "answer": 0
+    },
+    {
+        "question": "Kẹo dừa là đặc sản nổi tiếng của tỉnh nào?",
+        "options": ["Bến Tre", "Trà Vinh", "Vĩnh Long", "Cần Thơ"],
+        "answer": 0
+    },
+    {
+        "question": "Động Phong Nha thuộc hệ thống hang động nào ở Việt Nam?",
+        "options": ["Phong Nha – Kẻ Bàng", "Tràng An", "Hương Tích", "Tam Cốc"],
+        "answer": 0
+    },
+    {
+        "question": "Quần thể danh thắng Tràng An nằm ở tỉnh nào?",
+        "options": ["Ninh Bình", "Hà Nam", "Nam Định", "Thanh Hóa"],
+        "answer": 0
+    },
+    {
+        "question": "Cầu Long Biên bắc qua sông Hồng ở Hà Nội được xây dựng vào thời kỳ nào?",
+        "options": ["Cuối thế kỷ XIX – đầu XX", "Thời nhà Lý", "Thời nhà Lê", "Sau năm 1975"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có đền Angkor Wat nổi tiếng?",
+        "options": ["Thái Lan", "Campuchia", "Lào", "Myanmar"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có nhà hát Con Sò (Sydney Opera House)?",
+        "options": ["New Zealand", "Úc", "Canada", "Anh"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có núi Kilimanjaro?",
+        "options": ["Kenya", "Tanzania", "Ethiopia", "Uganda"],
+        "answer": 1
+    },
+    {
+        "question": "Ngôn ngữ chính thức phổ biến nhất ở Argentina là gì?",
+        "options": ["Bồ Đào Nha", "Tây Ban Nha", "Ý", "Pháp"],
+        "answer": 1
+    },
+    {
+        "question": "Trong thiên văn học, sao chổi Halley quay quanh Mặt Trời với chu kỳ xấp xỉ bao nhiêu năm?",
+        "options": ["25 năm", "50 năm", "75–76 năm", "120 năm"],
+        "answer": 2
+    },
+    {
+        "question": "Hành tinh nào có số lượng vệ tinh tự nhiên lớn nhất được ghi nhận trong các thống kê gần đây?",
+        "options": ["Sao Hỏa", "Sao Thổ", "Sao Kim", "Sao Thủy"],
+        "answer": 1
+    },
+    {
+        "question": "Trong đời sống, hiện tượng sương mù hình thành chủ yếu do quá trình nào?",
+        "options": ["Ngưng tụ hơi nước gần mặt đất", "Thăng hoa băng khô", "Bay hơi nhanh ở 100°C", "Đông đặc trong mây"],
+        "answer": 0
+    },
+    {
+        "question": "Chất nào thường dùng làm chất chống dính phổ biến trên chảo?",
+        "options": ["PTFE (Teflon)", "PVC", "Silic nguyên chất", "Graphite"],
+        "answer": 0
+    },
+    {
+        "question": "Vật liệu nào cách nhiệt và cách điện tốt thường dùng làm vỏ ổ cắm?",
+        "options": ["Nhựa kỹ thuật/sứ", "Nhôm", "Đồng", "Gang"],
+        "answer": 0
+    },
+    {
+        "question": "Năng lượng mặt trời được xếp vào nhóm năng lượng nào?",
+        "options": ["Năng lượng tái tạo", "Nhiên liệu hóa thạch", "Năng lượng hạt nhân phân hạch", "Năng lượng không tái tạo"],
+        "answer": 0
+    },
+    {
+        "question": "Biện pháp nào giúp tiết kiệm điện hiệu quả nhất khi dùng điều hòa?",
+        "options": ["Mở cửa sổ liên tục", "Đặt nhiệt độ hợp lý và đóng kín phòng", "Bật tắt liên tục mỗi 2 phút", "Che kín dàn nóng"],
+        "answer": 1
+    },
+        {
+        "question": "Thủ đô của Đan Mạch là thành phố nào?",
+        "options": ["Aarhus", "Copenhagen", "Odense", "Aalborg"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Phần Lan là thành phố nào?",
+        "options": ["Tampere", "Turku", "Helsinki", "Oulu"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Bỉ là thành phố nào?",
+        "options": ["Antwerp", "Bruges", "Brussels", "Liège"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Áo là thành phố nào?",
+        "options": ["Salzburg", "Graz", "Vienna", "Innsbruck"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Ba Lan là thành phố nào?",
+        "options": ["Kraków", "Warsaw", "Gdańsk", "Wrocław"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Bồ Đào Nha là thành phố nào?",
+        "options": ["Porto", "Lisbon", "Coimbra", "Braga"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Thụy Sĩ là thành phố nào?",
+        "options": ["Zurich", "Geneva", "Bern", "Basel"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Ireland là thành phố nào?",
+        "options": ["Cork", "Galway", "Dublin", "Belfast"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Hy Lạp là thành phố nào?",
+        "options": ["Thessaloniki", "Athens", "Patras", "Rhodes"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Thổ Nhĩ Kỳ là thành phố nào?",
+        "options": ["Istanbul", "Ankara", "Izmir", "Bursa"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Hungary là thành phố nào?",
+        "options": ["Debrecen", "Budapest", "Szeged", "Pécs"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Cộng hòa Séc là thành phố nào?",
+        "options": ["Brno", "Prague", "Ostrava", "Plzeň"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Romania là thành phố nào?",
+        "options": ["Cluj-Napoca", "Bucharest", "Iași", "Timișoara"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Ukraine là thành phố nào?",
+        "options": ["Lviv", "Odesa", "Kyiv", "Kharkiv"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Maroc là thành phố nào?",
+        "options": ["Casablanca", "Marrakech", "Rabat", "Fes"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Tunisia là thành phố nào?",
+        "options": ["Sfax", "Tunis", "Sousse", "Bizerte"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Nigeria là thành phố nào?",
+        "options": ["Lagos", "Abuja", "Kano", "Ibadan"],
+        "answer": 1
+    },
+    {
+        "question": "Thủ đô của Ethiopia là thành phố nào?",
+        "options": ["Addis Ababa", "Gondar", "Mekelle", "Dire Dawa"],
+        "answer": 0
+    },
+    {
+        "question": "Thủ đô của Colombia là thành phố nào?",
+        "options": ["Medellín", "Cali", "Bogotá", "Cartagena"],
+        "answer": 2
+    },
+    {
+        "question": "Thủ đô của Venezuela là thành phố nào?",
+        "options": ["Maracaibo", "Caracas", "Valencia", "Barquisimeto"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có nhiều ngôn ngữ chính thức nhất ở châu Âu (thường kể đến Thụy Sĩ)?",
+        "options": ["Thụy Sĩ", "Bỉ", "Luxembourg", "Áo"],
+        "answer": 0
+    },
+    {
+        "question": "Vịnh Vân Phong thuộc tỉnh nào của Việt Nam?",
+        "options": ["Phú Yên", "Khánh Hòa", "Bình Định", "Ninh Thuận"],
+        "answer": 1
+    },
+    {
+        "question": "Hồ Lak nổi tiếng thuộc tỉnh nào của Tây Nguyên?",
+        "options": ["Gia Lai", "Kon Tum", "Đắk Lắk", "Lâm Đồng"],
+        "answer": 2
+    },
+    {
+        "question": "Mũi Cà Mau nằm ở cực nào của đất liền Việt Nam?",
+        "options": ["Cực Bắc", "Cực Nam", "Cực Đông", "Cực Tây"],
+        "answer": 1
+    },
+    {
+        "question": "Mũi Đôi (Hòn Đôi) gắn với cực nào của đất liền Việt Nam?",
+        "options": ["Cực Bắc", "Cực Nam", "Cực Đông", "Cực Tây"],
+        "answer": 2
+    },
+    {
+        "question": "Cột cờ Lũng Cú gắn với cực nào của đất liền Việt Nam?",
+        "options": ["Cực Bắc", "Cực Nam", "Cực Đông", "Cực Tây"],
+        "answer": 0
+    },
+    {
+        "question": "Khu vực nào ở Việt Nam có đồng bằng phù sa sông Hồng?",
+        "options": ["Bắc Bộ", "Trung Bộ", "Nam Bộ", "Tây Nguyên"],
+        "answer": 0
+    },
+    {
+        "question": "Dòng sông nào chảy qua thành phố Cần Thơ?",
+        "options": ["Sông Tiền", "Sông Hậu", "Sông Vàm Cỏ", "Sông Bé"],
+        "answer": 1
+    },
+    {
+        "question": "Eo biển nào nằm giữa bán đảo Mã Lai và đảo Sumatra?",
+        "options": ["Eo biển Malacca", "Eo biển Sunda", "Eo biển Lombok", "Eo biển Taiwan"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc đảo nào nằm ở phía đông nam châu Á gồm hơn 7.000 đảo?",
+        "options": ["Indonesia", "Philippines", "Nhật Bản", "Sri Lanka"],
+        "answer": 1
+    },
+    {
+        "question": "Khu vực nào được gọi là 'Vòng lửa Thái Bình Dương'?",
+        "options": ["Vành đai động đất và núi lửa quanh Thái Bình Dương", "Vùng biển nóng nhất Ấn Độ Dương", "Quần đảo Hawaii", "Eo biển Bering"],
+        "answer": 0
+    },
+    {
+        "question": "Tuyến đường biển nào rút ngắn quãng đường từ châu Âu sang châu Á qua Địa Trung Hải?",
+        "options": ["Kênh đào Panama", "Kênh đào Suez", "Eo biển Magellan", "Eo biển Drake"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào có diện tích lớn nhất khu vực Trung Mỹ?",
+        "options": ["Costa Rica", "Nicaragua", "Panama", "Belize"],
+        "answer": 1
+    },
+    {
+        "question": "Quốc gia nào nằm ở phía bắc của Hoa Kỳ trên lục địa Bắc Mỹ?",
+        "options": ["México", "Canada", "Cuba", "Bahamas"],
+        "answer": 1
+    },
+    {
+        "question": "Đồng bằng nào lớn nhất Việt Nam?",
+        "options": ["Đồng bằng sông Hồng", "Đồng bằng sông Cửu Long", "Đồng bằng Thanh Hóa", "Đồng bằng Tuy Hòa"],
+        "answer": 1
+    },
+    {
+        "question": "Khởi nghĩa Lam Sơn bắt đầu vào năm nào?",
+        "options": ["1407", "1418", "1427", "1442"],
+        "answer": 1
+    },
+    {
+        "question": "Sự kiện 'Bình minh trên quê hương' hay 'Khởi nghĩa Yên Thế' gắn với thủ lĩnh nào?",
+        "options": ["Phan Đình Phùng", "Hoàng Hoa Thám", "Trương Định", "Nguyễn Trung Trực"],
+        "answer": 1
+    },
+    {
+        "question": "Phong trào Cần Vương bùng nổ vào cuối thế kỷ nào?",
+        "options": ["Thế kỷ XVIII", "Thế kỷ XIX", "Thế kỷ XX", "Thế kỷ XVII"],
+        "answer": 1
+    },
+    {
+        "question": "Vị vua nào của nhà Nguyễn ban chiếu Cần Vương (1885)?",
+        "options": ["Vua Tự Đức", "Vua Hàm Nghi", "Vua Thành Thái", "Vua Khải Định"],
+        "answer": 1
+    },
+    {
+        "question": "Đảng Cộng sản Việt Nam được thành lập vào năm nào?",
+        "options": ["1925", "1930", "1941", "1945"],
+        "answer": 1
+    },
+    {
+        "question": "Chiến dịch Tây Nguyên mở màn cuộc Tổng tiến công và nổi dậy mùa Xuân 1975 bắt đầu ở đâu?",
+        "options": ["Buôn Ma Thuột", "Huế", "Đà Nẵng", "Sài Gòn"],
+        "answer": 0
+    },
+    {
+        "question": "Hội nghị thành lập ASEAN diễn ra tại thành phố nào năm 1967?",
+        "options": ["Jakarta", "Bangkok", "Manila", "Singapore"],
+        "answer": 1
+    },
+    {
+        "question": "Việt Nam gia nhập ASEAN vào năm nào?",
+        "options": ["1991", "1995", "1997", "1999"],
+        "answer": 1
+    },
+    {
+        "question": "Tòa nhà Quốc hội cổ đại nổi tiếng gắn với nền dân chủ Hy Lạp là gì?",
+        "options": ["Parthenon", "Colosseum", "Pantheon", "Acropolis (quần thể)"],
+        "answer": 0
+    },
+    {
+        "question": "Cuộc Chiến tranh Lạnh chủ yếu diễn ra giữa hai cực nào?",
+        "options": ["Mỹ và Liên Xô", "Anh và Đức", "Pháp và Tây Ban Nha", "Nhật và Trung Quốc"],
+        "answer": 0
+    },
+    {
+        "question": "Nhà toán học Hy Lạp cổ đại nào nổi tiếng với định lý về tam giác vuông?",
+        "options": ["Euclid", "Pythagoras", "Archimedes", "Thales"],
+        "answer": 1
+    },
+    {
+        "question": "Nhà bác học nào nổi tiếng với tiếng kêu 'Eureka' khi phát hiện lực đẩy chất lỏng?",
+        "options": ["Archimedes", "Pascal", "Torricelli", "Boyle"],
+        "answer": 0
+    },
+    {
+        "question": "Trong lịch sử khoa học, người lập bảng tuần hoàn các nguyên tố hóa học nổi tiếng nhất là ai?",
+        "options": ["Antoine Lavoisier", "Dmitri Mendeleev", "Robert Boyle", "John Dalton"],
+        "answer": 1
+    },
+    {
+        "question": "Ai là người phát minh ra điện thoại (được cấp bằng sáng chế phổ biến năm 1876)?",
+        "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Heinrich Hertz"],
+        "answer": 1
+    },
+    {
+        "question": "Cuộc cách mạng công nghiệp lần thứ hai gắn liền với sự bùng nổ của yếu tố nào?",
+        "options": ["Điện năng và sản xuất dây chuyền", "Hơi nước và dệt may", "Máy tính cá nhân", "Trí tuệ nhân tạo"],
+        "answer": 0
+    },
+    {
+        "question": "Tác phẩm 'Túp lều bác Tom' do nhà văn nào sáng tác?",
+        "options": ["Mark Twain", "Harriet Beecher Stowe", "Ernest Hemingway", "Jack London"],
+        "answer": 1
+    },
+    {
+        "question": "Tiểu thuyết 'Ông già và biển cả' là của nhà văn nào?",
+        "options": ["Ernest Hemingway", "Gabriel García Márquez", "Franz Kafka", "George Orwell"],
+        "answer": 0
+    },
+    {
+        "question": "Tác phẩm '1984' là tiểu thuyết phản địa đàng nổi tiếng của ai?",
+        "options": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "H.G. Wells"],
+        "answer": 1
+    },
+    {
+        "question": "Trong văn học Việt Nam, 'Bếp lửa' là bài thơ của tác giả nào?",
+        "options": ["Bằng Việt", "Chính Hữu", "Tế Hanh", "Lưu Quang Vũ"],
+        "answer": 0
+    },
+    {
+        "question": "Bài thơ 'Quê hương' với hình ảnh con thuyền và cánh buồm là của ai?",
+        "options": ["Tế Hanh", "Huy Cận", "Xuân Diệu", "Nguyễn Bính"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Việt, dấu thanh nào đặt trên hoặc dưới nguyên âm có tên gọi là dấu sắc?",
+        "options": ["Dấu huyền", "Dấu sắc", "Dấu hỏi", "Dấu ngã"],
+        "answer": 1
+    },
+    {
+        "question": "Câu nào sau đây là câu nghi vấn trong tiếng Việt?",
+        "options": ["Trời hôm nay đẹp quá!", "Bạn đã làm bài tập chưa?", "Hãy mở cửa sổ ra.", "Tôi đang đọc sách."],
+        "answer": 1
+    },
+    {
+        "question": "Từ 'mùa thu' trong 'Mùa thu năm ấy thật đẹp' giữ chức vụ ngữ pháp nào (nếu làm chủ ngữ)?",
+        "options": ["Chủ ngữ", "Vị ngữ", "Trạng ngữ", "Định ngữ"],
+        "answer": 0
+    },
+    {
+        "question": "Biện pháp tu từ 'Gió thổi rì rào như hát' sử dụng biện pháp gì?",
+        "options": ["So sánh", "Hoán dụ", "Nói quá", "Chơi chữ"],
+        "answer": 0
+    },
+    {
+        "question": "Thành ngữ 'Một nắng hai sương' gợi tả điều gì?",
+        "options": ["Sự vất vả, lam lũ của lao động", "Thời tiết ấm áp quanh năm", "Du lịch biển đảo", "Thói quen ngủ muộn"],
+        "answer": 0
+    },
+    {
+        "question": "Trong cơ thể người, phần nào của não điều phối giữ thăng bằng và độ chính xác vận động?",
+        "options": ["Tiểu não", "Đại não", "Vỏ thị giác", "Hồi hải mã"],
+        "answer": 0
+    },
+    {
+        "question": "Tế bào thần kinh còn được gọi là gì?",
+        "options": ["Neuron", "Nephron", "Osteon", "Alveolus"],
+        "answer": 0
+    },
+    {
+        "question": "Đơn vị cấu tạo chức năng cơ bản của thận là gì?",
+        "options": ["Neuron", "Nephron", "Sacromere", "Axon"],
+        "answer": 1
+    },
+    {
+        "question": "Trong hệ tiêu hóa, chất dinh dưỡng được hấp thụ chủ yếu ở đâu?",
+        "options": ["Dạ dày", "Ruột non", "Ruột già", "Thực quản"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào giúp nhũ tương hóa chất béo trong ruột non?",
+        "options": ["Dịch mật", "Nước bọt", "Dịch vị", "Mồ hôi"],
+        "answer": 0
+    },
+    {
+        "question": "Vắc-xin hoạt động chủ yếu theo cơ chế nào?",
+        "options": ["Kích thích hệ miễn dịch ghi nhớ kháng nguyên", "Tiêu diệt trực tiếp vi khuẩn như kháng sinh", "Thay thế hồng cầu", "Hạ thân nhiệt tức thì"],
+        "answer": 0
+    },
+    {
+        "question": "Kháng sinh có tác dụng điều trị bệnh do tác nhân nào?",
+        "options": ["Vi khuẩn", "Virus cúm thông thường", "Chấn thương cơ", "Thiếu vitamin"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tế bào thực vật, bào quan nào chứa diệp lục?",
+        "options": ["Lục lạp", "Ti thể", "Không bào trung tâm", "Bộ máy Golgi"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình trao đổi khí ở cấp độ tế bào tạo ra năng lượng chủ yếu dưới dạng phân tử nào?",
+        "options": ["ATP", "ADN", "Xenlulozơ", "Cholesterol"],
+        "answer": 0
+    },
+    {
+        "question": "Trong di truyền học, kiểu gen Aa gọi là gì?",
+        "options": ["Đồng hợp trội", "Đồng hợp lặn", "Dị hợp", "Đột biến đa bội"],
+        "answer": 2
+    },
+    {
+        "question": "Loài sinh vật nào thường được dùng làm sinh vật mô hình trong nghiên cứu di truyền cổ điển của Mendel?",
+        "options": ["Đậu Hà Lan", "Ngô ngọt", "Lúa nước", "Dâu tây"],
+        "answer": 0
+    },
+    {
+        "question": "Trong động vật, nhóm nào có thân nhiệt biến đổi theo môi trường?",
+        "options": ["Động vật biến nhiệt (như bò sát, lưỡng cư)", "Động vật hằng nhiệt", "Thú có vú", "Chim"],
+        "answer": 0
+    },
+    {
+        "question": "Loài chim nào có thể bay giật lùi?",
+        "options": ["Chim ruồi", "Chim bồ câu", "Chim yến", "Chim ưng"],
+        "answer": 0
+    },
+    {
+        "question": "Hiện tượng rừng ngập mặn ven biển có tác dụng gì nổi bật?",
+        "options": ["Chắn sóng, chống xói lở và giữ đa dạng sinh học", "Tăng độ mặn đất liền", "Ngăn mưa tự nhiên", "Làm cạn kiệt thủy sản"],
+        "answer": 0
+    },
+    {
+        "question": "Trong vật lý, động năng của một vật phụ thuộc vào đại lượng nào?",
+        "options": ["Khối lượng và vận tốc", "Độ cao và áp suất", "Nhiệt độ và điện trở", "Tần số và bước sóng"],
+        "answer": 0
+    },
+    {
+        "question": "Thế năng trọng trường của vật gần mặt đất tăng khi nào?",
+        "options": ["Độ cao tăng", "Khối lượng giảm", "Vận tốc bằng 0", "Nhiệt độ giảm"],
+        "answer": 0
+    },
+    {
+        "question": "Định luật bảo toàn năng lượng phát biểu rằng năng lượng có thể làm gì?",
+        "options": ["Chuyển hóa từ dạng này sang dạng khác nhưng không tự sinh ra hay mất đi", "Tự sinh ra vô hạn", "Biến mất hoàn toàn sau va chạm", "Chỉ tồn tại ở nhiệt năng"],
+        "answer": 0
+    },
+    {
+        "question": "Trong điện học, công thức tính điện trở tương đương của hai điện trở R1, R2 mắc nối tiếp là gì?",
+        "options": ["R1 + R2", "(R1 × R2)/(R1 + R2)", "R1 - R2", "R1 / R2"],
+        "answer": 0
+    },
+    {
+        "question": "Trong điện học, công thức định luật Ohm cho đoạn mạch thuần trở là gì?",
+        "options": ["I = U / R", "I = U × R", "R = I / U", "U = I / R"],
+        "answer": 0
+    },
+    {
+        "question": "Hiện tượng cầu chì đứt khi chập mạch nhằm mục đích gì?",
+        "options": ["Ngắt mạch bảo vệ thiết bị và chống cháy", "Tăng điện áp", "Tăng công suất", "Lưu trữ điện năng"],
+        "answer": 0
+    },
+    {
+        "question": "Tốc độ truyền âm trong không khí ở điều kiện thường xấp xỉ bao nhiêu?",
+        "options": ["340 m/s", "3.000 m/s", "300.000 m/s", "100 m/s"],
+        "answer": 0
+    },
+    {
+        "question": "Trong quang học, gương phẳng tạo ảnh của vật thật có tính chất nào?",
+        "options": ["Ảnh ảo, cùng chiều, lớn bằng vật", "Ảnh thật, ngược chiều", "Ảnh ảo, nhỏ hơn vật", "Ảnh thật, cùng chiều"],
+        "answer": 0
+    },
+    {
+        "question": "Tia X thường được ứng dụng nổi bật trong lĩnh vực nào?",
+        "options": ["Chẩn đoán hình ảnh y tế", "Nấu ăn gia đình", "Đo độ ẩm đất", "Phát sóng FM dân dụng"],
+        "answer": 0
+    },
+    {
+        "question": "Trọng lượng của một vật trên Mặt Trăng so với trên Trái Đất thế nào?",
+        "options": ["Nhỏ hơn (khoảng 1/6)", "Lớn hơn (khoảng 6 lần)", "Bằng nhau", "Bằng 0"],
+        "answer": 0
+    },
+    {
+        "question": "Nguyên tố hóa học nào có ký hiệu 'Mg' đã nhắc ở đợt trước—còn nguyên tố có số hiệu 26 là gì?",
+        "options": ["Sắt (Fe)", "Đồng (Cu)", "Kẽm (Zn)", "Nhôm (Al)"],
+        "answer": 0
+    },
+    {
+        "question": "Liên kết hóa học hình thành do dùng chung cặp electron gọi là gì?",
+        "options": ["Liên kết cộng hóa trị", "Liên kết ion", "Liên kết kim loại", "Liên kết hiđro"],
+        "answer": 0
+    },
+    {
+        "question": "Phân tử ozon gồm bao nhiêu nguyên tử oxy?",
+        "options": ["2", "3", "4", "1"],
+        "answer": 1
+    },
+    {
+        "question": "Chất nào thường được dùng làm chất hút ẩm phổ biến trong gói chống ẩm?",
+        "options": ["Silica gel", "Natri clorua", "Etanol", "Axit axetic"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình quang hợp diễn ra chủ yếu ở phần nào của thực vật?",
+        "options": ["Lá xanh", "Rễ cọc", "Vỏ thân già", "Hoa khô"],
+        "answer": 0
+    },
+    {
+        "question": "Khi pha loãng axit sunfuric đặc trong phòng thí nghiệm, nguyên tắc an toàn đúng là gì?",
+        "options": ["Rót từ từ axit vào nước và khuấy nhẹ", "Rót nhanh nước vào axit", "Đun sôi axit trước khi pha", "Không cần đeo kính bảo hộ"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hóa học, pH = 7 biểu thị môi trường gì ở 25°C?",
+        "options": ["Trung tính", "Axit mạnh", "Bazơ mạnh", "Không xác định"],
+        "answer": 0
+    },
+    {
+        "question": "Hợp chất nào là thành phần chính của khí gây hiệu ứng nhà kính metan?",
+        "options": ["CH4", "CO", "SO2", "NO2"],
+        "answer": 0
+    },
+    {
+        "question": "Quá trình đông đặc là sự chuyển thể từ đâu sang đâu?",
+        "options": ["Lỏng sang rắn", "Rắn sang lỏng", "Khí sang lỏng", "Lỏng sang khí"],
+        "answer": 0
+    },
+    {
+        "question": "Kim loại nào được sử dụng rộng rãi nhất trong xây dựng (dưới dạng hợp kim thép)?",
+        "options": ["Sắt", "Vàng", "Bạc", "Titan"],
+        "answer": 0
+    },
+    {
+        "question": "Trong toán học, 10% của 500 bằng bao nhiêu?",
+        "options": ["25", "50", "75", "100"],
+        "answer": 1
+    },
+    {
+        "question": "Số nào là số chia hết cho cả 2 và 5 nhỏ nhất (nguyên dương)?",
+        "options": ["5", "10", "15", "20"],
+        "answer": 1
+    },
+    {
+        "question": "Trong dãy số chẵn liên tiếp bắt đầu từ 2, số thứ 5 là bao nhiêu?",
+        "options": ["8", "10", "12", "14"],
+        "answer": 1
+    },
+    {
+        "question": "Một hình lập phương có cạnh 3 cm thì thể tích bằng bao nhiêu?",
+        "options": ["9 cm³", "18 cm³", "27 cm³", "36 cm³"],
+        "answer": 2
+    },
+    {
+        "question": "Phép tính 1/2 × 1/3 bằng bao nhiêu?",
+        "options": ["1/5", "1/6", "2/3", "3/2"],
+        "answer": 1
+    },
+    {
+        "question": "Giá trị của (-2)^3 bằng bao nhiêu?",
+        "options": ["-8", "8", "-6", "6"],
+        "answer": 0
+    },
+    {
+        "question": "Trong hình học, tổng ba góc ngoài của một tam giác lồi (mỗi đỉnh một góc) bằng bao nhiêu độ?",
+        "options": ["180°", "270°", "360°", "540°"],
+        "answer": 2
+    },
+    {
+        "question": "Số La Mã 'CM' tương ứng với giá trị nào?",
+        "options": ["400", "900", "1100", "1900"],
+        "answer": 1
+    },
+    {
+        "question": "Trong hệ thập phân, 0,75 bằng phân số tối giản nào?",
+        "options": ["1/4", "2/3", "3/4", "4/5"],
+        "answer": 2
+    },
+    {
+        "question": "Nếu một tam giác có hai cạnh bằng nhau thì gọi là tam giác gì?",
+        "options": ["Tam giác vuông", "Tam giác cân", "Tam giác tù", "Tam giác nhọn"],
+        "answer": 1
+    },
+    {
+        "question": "Giá trị của 3! (3 giai thừa) bằng bao nhiêu?",
+        "options": ["3", "6", "9", "12"],
+        "answer": 1
+    },
+    {
+        "question": "Trong lập trình, kiểu dữ liệu `bool` thường có những giá trị nào?",
+        "options": ["True và False", "0 và 100", "Yes và No", "Null và Void"],
+        "answer": 0
+    },
+    {
+        "question": "Trong HTML, thẻ nào thường dùng để tạo liên kết?",
+        "options": ["<a>", "<p>", "<div>", "<img>"],
+        "answer": 0
+    },
+    {
+        "question": "Trong CSS, thuộc tính nào dùng để đổi màu chữ?",
+        "options": ["background-color", "color", "font-size", "margin"],
+        "answer": 1
+    },
+    {
+        "question": "Trong Git, lệnh nào chuyển sang nhánh khác hoặc tạo nhánh mới (phiên bản hiện đại)?",
+        "options": ["git switch", "git merge", "git rebase", "git clone"],
+        "answer": 0
+    },
+    {
+        "question": "Trong Excel, hàm nào dùng để đếm số ô thỏa mãn một điều kiện?",
+        "options": ["COUNTIF", "SUMIF", "AVERAGEIF", "MAX"],
+        "answer": 0
+    },
+    {
+        "question": "Trong an ninh mạng, mật khẩu mạnh nên có đặc điểm nào?",
+        "options": ["Dài, kết hợp chữ hoa/thường, số, ký tự đặc biệt và không dùng lại", "Trùng ngày sinh", "Chỉ gồm 4 chữ số", "Dùng chung cho mọi tài khoản"],
+        "answer": 0
+    },
+    {
+        "question": "Trong mạng máy tính, 'LAN' là viết tắt của gì?",
+        "options": ["Local Area Network", "Large Access Node", "Linear Audio Net", "Link Allocation Name"],
+        "answer": 0
+    },
+    {
+        "question": "Định dạng nào thường dùng để lưu trữ văn bản bảng tính của Microsoft Excel?",
+        "options": [".xlsx", ".mp3", ".png", ".html"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Library' khác 'Bookstore' ở điểm nào?",
+        "options": ["Thư viện chủ yếu cho mượn/đọc, hiệu sách bán sách", "Thư viện chỉ bán báo", "Hiệu sách không có sách", "Không khác nhau"],
+        "answer": 0
+    },
+    {
+        "question": "Từ trái nghĩa với 'Clean' trong tiếng Anh là gì?",
+        "options": ["Dirty", "Clear", "Bright", "Soft"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Pineapple' là quả gì?",
+        "options": ["Quả dứa (thơm)", "Quả táo", "Quả lê", "Quả đào"],
+        "answer": 0
+    },
+    {
+        "question": "Trong tiếng Anh, 'Station' thường chỉ địa điểm nào?",
+        "options": ["Nhà ga/trạm", "Rạp chiếu", "Bể bơi", "Công viên"],
+        "answer": 0
+    },
+    {
+        "question": "Quá khứ phân từ (V3) của động từ 'see' trong tiếng Anh là gì?",
+        "options": ["saw", "seen", "seeing", "sees"],
+        "answer": 1
+    },
+    {
+        "question": "Trong thể thao, huy chương cao nhất ở Thế vận hội có màu gì?",
+        "options": ["Vàng", "Bạc", "Đồng", "Bạch kim"],
+        "answer": 0
+    },
+    {
+        "question": "Trong cờ vua, quân nào chỉ có thể di chuyển theo đường chéo?",
+        "options": ["Xe", "Tượng", "Mã", "Tốt"],
+        "answer": 1
+    },
+    {
+        "question": "Trong cầu lông, điểm kết thúc một séc thông thường (khi không hòa 20-20) là bao nhiêu?",
+        "options": ["15", "21", "25", "30"],
+        "answer": 1
+    },
+    {
+        "question": "Trong âm nhạc, dấu giáng (♭) có tác dụng gì?",
+        "options": ["Hạ nửa cung", "Tăng nửa cung", "Tăng một quãng năm", "Ngân gấp đôi"],
+        "answer": 0
+    },
+    {
+        "question": "Lễ hội Ok Om Bok gắn với văn hóa dân tộc nào ở Nam Bộ Việt Nam?",
+        "options": ["Khmer", "Chăm", "Hoa", "Mường"],
+        "answer": 0
+    },
+    {
+        "question": "Món ăn nào thường được làm từ bột gạo tráng mỏng, cuộn nhân thịt/mộc nhĩ?",
+        "options": ["Bánh cuốn", "Bánh căn", "Bánh ít trần", "Bánh tét"],
+        "answer": 0
+    },
+    {
+        "question": "Đảo Côn Sơn là đảo lớn nhất trong quần đảo nào?",
+        "options": ["Côn Đảo", "Cát Bà", "Lý Sơn", "Thổ Chu"],
+        "answer": 0
+    },
+    {
+        "question": "Quốc gia nào có đền Parthenon cổ đại?",
+        "options": ["Hy Lạp", "Ý", "Ai Cập", "Tây Ban Nha"],
+        "answer": 0
+    },
+    {
+        "question": "Trong thiên văn học, sao nào gần Trái Đất nhất (ngoài Mặt Trời)?",
+        "options": ["Proxima Centauri", "Sirius", "Polaris", "Betelgeuse"],
+        "answer": 0
+    },
+    {
+        "question": "Trong đời sống, hiện tượng nước ngưng tụ thường thấy trên mặt ngoài ly nước đá vào ngày nóng là do đâu?",
+        "options": ["Hơi nước trong không khí gặp bề mặt lạnh", "Nước thấm qua thủy tinh", "Ánh sáng làm tan băng", "Áp suất khí quyển bằng 0"],
+        "answer": 0
     }
 ]
